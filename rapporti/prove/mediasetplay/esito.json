@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 127
+   "voci": 129
   },
   {
    "passo": "findvideos su \"Xxx - Il ritorno di Xander Cage - XXX - \"",
@@ -20,10 +20,10 @@
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 20
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"Annabelle\"",
+   "passo": "findvideos su \"Dr. Knock\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Sicilia express - Sicilia Express\"",
+   "passo": "findvideos su \"Tolo tolo\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 58
+   "titoli": 60
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 19,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "Viola come il mare - Terza stagione",
@@ -123,13 +123,13 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     },
     {
-     "voce": "I Simpson",
+     "voce": "Will & Grace 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     }
    ]
   },
@@ -166,22 +166,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Forbidden Fruit 4",
+     "voce": "La promessa",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 7
+    },
+    {
+     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
     },
     {
-     "voce": "Beautiful",
+     "voce": "Forbidden Fruit 4",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
-    },
-    {
-     "voce": "Tempesta d'amore",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
+     "titoli": 4
     }
    ]
   },
@@ -213,7 +213,7 @@
      "voce": "Dragon Ball Daima",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 17
+     "titoli": 20
     }
    ]
   },
@@ -233,13 +233,13 @@
      "voce": "Law & Order: Unità speciale 16",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 11
+     "titoli": 9
     },
     {
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     }
    ]
   },
@@ -250,16 +250,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "My Sweet Lie",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
+    },
+    {
+     "voce": "My Sweet Lie",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
     },
     {
      "voce": "Love For Rent",
@@ -302,16 +302,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Ore 11",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "La ruota della fortuna 2025/2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
+    },
+    {
+     "voce": "Realpolitik 2026/2027",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     },
     {
      "voce": "Caduta libera 2026/2027",
@@ -363,16 +363,16 @@
      "titoli": 7
     },
     {
+     "voce": "Teen Titans Go!",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
+    },
+    {
      "voce": "Captain Tsubasa 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 36
-    },
-    {
-     "voce": "Teen Titans Go!",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
     }
    ]
   },
@@ -395,10 +395,10 @@
      "titoli": 5
     },
     {
-     "voce": "Hey Duggee",
+     "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 20
     }
    ]
   },
@@ -406,7 +406,7 @@
    "voce": "•• Kids Evergreen",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 7,
+   "sottovoci": 8,
    "figli": [
     {
      "voce": "Pollyanna",
@@ -447,22 +447,22 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Prove sepolte - Le avventure dell'archeologia",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 8
     },
     {
-     "voce": "Enigmi alieni 10",
+     "voce": "Predatori e prede - L'eterna sfida",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
-    },
-    {
-     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
+     "titoli": 5
     }
    ]
   },
