@@ -122,7 +122,7 @@
   "dettagli": [
    "OK: peliculas /filter?sort= | 40 risultati",
    "OK: peliculas /ongoing | 40 risultati",
-   "OK: peliculas /updated | 79 risultati",
+   "OK: peliculas /updated | 78 risultati",
    "OK: peliculas /newest | 40 risultati"
   ],
   "correzione": false,
@@ -273,10 +273,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -382,21 +382,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spare-me-great-lord-3.T4xDw/d5q4tlLrv7",
-      "thumb": "https://img.animeworld.ac/locandine/T4xDw.jpg",
-      "title": "Spare Me, Great Lord! 3",
+      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
+      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "lang": null
      },
      {
-      "url": "/play/onegai-aipri.xMK9p/eRkDQlr9nS",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
+      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
+      "title": "Uncle&#x27;s Obsession with Cute Things",
       "lang": null
      },
      {
-      "url": "/play/a-wild-last-boss-appeared-2.tf6DO/7l1qv6lWnk",
-      "thumb": "https://img.animeworld.ac/locandine/tf6DO.jpg",
-      "title": "A Wild Last Boss Appeared! 2",
+      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
+      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
+      "title": "Ace of Diamond Act II 2 Part 2",
       "lang": null
      }
     ],
@@ -411,21 +411,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spare-me-great-lord-3.T4xDw/d5q4tlLrv7",
-      "thumb": "https://img.animeworld.ac/locandine/T4xDw.jpg",
-      "title": "Spare Me, Great Lord! 3",
+      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
+      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "lang": null
      },
      {
-      "url": "/play/onegai-aipri.xMK9p/eRkDQlr9nS",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
+      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
+      "title": "Uncle&#x27;s Obsession with Cute Things",
       "lang": null
      },
      {
-      "url": "/play/a-wild-last-boss-appeared-2.tf6DO/7l1qv6lWnk",
-      "thumb": "https://img.animeworld.ac/locandine/tf6DO.jpg",
-      "title": "A Wild Last Boss Appeared! 2",
+      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
+      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
+      "title": "Ace of Diamond Act II 2 Part 2",
       "lang": null
      }
     ],
@@ -440,21 +440,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spare-me-great-lord-3.T4xDw/d5q4tlLrv7",
-      "thumb": "https://img.animeworld.ac/locandine/T4xDw.jpg",
-      "title": "Spare Me, Great Lord! 3",
+      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
+      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "lang": null
      },
      {
-      "url": "/play/onegai-aipri.xMK9p/eRkDQlr9nS",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
+      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
+      "title": "Uncle&#x27;s Obsession with Cute Things",
       "lang": null
      },
      {
-      "url": "/play/a-wild-last-boss-appeared-2.tf6DO/7l1qv6lWnk",
-      "thumb": "https://img.animeworld.ac/locandine/tf6DO.jpg",
-      "title": "A Wild Last Boss Appeared! 2",
+      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
+      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
+      "title": "Ace of Diamond Act II 2 Part 2",
       "lang": null
      }
     ],
@@ -469,21 +469,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spare-me-great-lord-3.T4xDw/d5q4tlLrv7",
-      "thumb": "https://img.animeworld.ac/locandine/T4xDw.jpg",
-      "title": "Spare Me, Great Lord! 3",
+      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
+      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "lang": null
      },
      {
-      "url": "/play/onegai-aipri.xMK9p/eRkDQlr9nS",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
+      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
+      "title": "Uncle&#x27;s Obsession with Cute Things",
       "lang": null
      },
      {
-      "url": "/play/a-wild-last-boss-appeared-2.tf6DO/7l1qv6lWnk",
-      "thumb": "https://img.animeworld.ac/locandine/tf6DO.jpg",
-      "title": "A Wild Last Boss Appeared! 2",
+      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
+      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
+      "title": "Ace of Diamond Act II 2 Part 2",
       "lang": null
      }
     ],
@@ -500,7 +500,7 @@
   "dettagli": [
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.beer/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
@@ -881,7 +881,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
+   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -899,7 +899,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27461 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27596 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
