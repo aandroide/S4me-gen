@@ -6,12 +6,12 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 129 voci
+   -> 126 voci
+      findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
       findvideos | Xxx - Il ritorno di Xander Cage - XXX - Il ritorno di Xander | https://mediasetinfinity.mediaset.it/movie/xxxilritornodixandercage/xxx-il-ritorno-di-xander-cage_F3
+      findvideos | Transformers - Il risveglio | https://mediasetinfinity.mediaset.it/movie/transformersilrisveglio/transformers-il-risveglio_F312514
       findvideos | The reunion | https://mediasetinfinity.mediaset.it/movie/thereunion/the-reunion_F309237601000102
-      findvideos | Retribution (di n. antal) - Retribution | https://mediasetinfinity.mediaset.it/movie/retributiondinantal/retribution_F312216901000102
-      findvideos | King Arthur (di a. fuqua) - King Arthur | https://mediasetinfinity.mediaset.it/movie/kingarthurdiafuqua/king-arthur_F011654001000102
-== findvideos su "Xxx - Il ritorno di Xander Cage - XXX - "
+== findvideos su "Red"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | Dr. Knock | https://mediasetinfinity.mediaset.it/movie/drknock/dr-knock_F308509901000104
-      findvideos | L'uomo del labirinto | https://mediasetinfinity.mediaset.it/movie/luomodellabirinto/luomo-del-labirinto_F309513201000101
-      findvideos | Ma che bella sorpresa | https://mediasetinfinity.mediaset.it/movie/machebellasorpresa/ma-che-bella-sorpresa_F306206901000101
-      findvideos | Harry Potter e il calice di fuoco | https://mediasetinfinity.mediaset.it/movie/harrypottereilcalicedifuoco/harry-potter-e-il-calice-di-f
-== findvideos su "Dr. Knock"
+      findvideos | Transformers - Il risveglio | https://mediasetinfinity.mediaset.it/movie/transformersilrisveglio/transformers-il-risveglio_F312514
+      findvideos | C'era un cinese in coma | https://mediasetinfinity.mediaset.it/movie/cerauncineseincoma/cera-un-cinese-in-coma_F01053910100010
+      findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
+      findvideos | La signora in giallo: la ballata del ragazzo perduto | https://mediasetinfinity.mediaset.it/movie/lasignoraingiallolaballatadelragazzoperduto/la-signora-in
+== findvideos su "Transformers - Il risveglio"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -46,9 +46,9 @@ KeyError: 'response'
 == lista "•• Film più visti del giorno"
    -> 21 voci
       findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
+      findvideos | Harry Potter e il calice di fuoco | https://mediasetinfinity.mediaset.it/movie/harrypottereilcalicedifuoco/harry-potter-e-il-calice-di-f
+      findvideos | Il diavolo veste Prada | https://mediasetinfinity.mediaset.it/movie/ildiavolovesteprada/il-diavolo-veste-prada_F0124664010001
       findvideos | Sicilia express - Sicilia Express | https://mediasetinfinity.mediaset.it/movie/siciliaexpress/sicilia-express_F314565003000101
-      findvideos | Harry Potter e il prigioniero di Azkaban | https://mediasetinfinity.mediaset.it/movie/harrypottereilprigionierodiazkaban/harry-potter-e-il-prig
-      findvideos | Santocielo | https://mediasetinfinity.mediaset.it/movie/santocielo/santocielo_F307705401000101
 == findvideos su "Tolo tolo"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -90,7 +90,7 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 46 
    SEZIONE Replay -> OK 23 
-   SEZIONE •• Tutti i Film -> OK 60 
+   SEZIONE •• Tutti i Film -> OK 62 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
@@ -104,56 +104,56 @@ Nessuna voce da riprodurre trovata
    SEZIONE Innocence -> OK 5 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
    SEZIONE La promessa -> OK 7 
-   SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE Forbidden Fruit 4 -> OK 4 
+   SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
-   SEZIONE One Piece 18 -> OK 2 
    SEZIONE Captain Tsubasa 2 -> OK 36 
    SEZIONE Dragon Ball Daima -> OK 20 
+   SEZIONE One Piece 18 -> OK 2 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE I Simpson -> OK 5 
    SEZIONE Law & Order: Unità speciale 16 -> OK 9 
-   SEZIONE NCIS - Unità anticrimine 14 -> OK 7 
+   SEZIONE Law & Order: i due volti della giustizia 24 -> OK 2 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
-   SEZIONE My Sweet Lie -> OK 5 
+   SEZIONE Forbidden Fruit 4 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
    SEZIONE •• Serie Turche -> SOTTOMENU  
+   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Grande Fratello VIP - Autunno 2026 -> OK 6 
    SEZIONE Le Iene 2026/2027 -> OK 6 
-   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
    SEZIONE La ruota della fortuna 2025/2026 -> OK 5 
    SEZIONE Realpolitik 2026/2027 -> OK 2 
    SEZIONE Caduta libera 2026/2027 -> OK 4 
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
+   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Grande Fratello VIP - Autunno 2026 -> OK 6 
    SEZIONE Amici 26 -> OK 10 
-   SEZIONE Uomini e Donne 2026/2027 -> OK 10 
    SEZIONE •• Talent e reality -> SOTTOMENU  
-   SEZIONE Lo straordinario mondo di Gumball -> OK 7 
    SEZIONE Teen Titans Go! -> OK 10 
+   SEZIONE Lo straordinario mondo di Gumball -> OK 7 
    SEZIONE Captain Tsubasa 2 -> OK 36 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
+   SEZIONE Simone -> OK 20 
    SEZIONE La casa delle bambole di Gabby -> OK 5 
    SEZIONE Paw Patrol -> OK 5 
-   SEZIONE Simone -> OK 20 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
-   SEZIONE Pollyanna -> OK 30 
    SEZIONE C'era una volta... Pollon -> OK 51 
+   SEZIONE Pollyanna -> OK 30 
    SEZIONE Holly e Benji Forever -> OK 52 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 18 
+   SEZIONE •• Tutti i Documentari -> OK 17 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE L'Egitto dei faraoni: ascesa e caduta di una civiltà -> OK 6 
+   SEZIONE I grandi enigmi della storia 2 -> OK 8 
+   SEZIONE Enigmi alieni 5 -> OK 6 
    SEZIONE Prove sepolte - Le avventure dell'archeologia -> OK 8 
-   SEZIONE Predatori e prede - L'eterna sfida -> OK 5 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE txt70741 … -> OK 20 
 SEZIONI: 24 ok su 24
-VERDETTO: SI FERMA A: findvideos su "Xxx - Il ritorno di Xander Cage - XXX - "
+VERDETTO: SI FERMA A: findvideos su "Red"

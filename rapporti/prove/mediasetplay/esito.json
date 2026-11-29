@@ -10,10 +10,10 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 129
+   "voci": 126
   },
   {
-   "passo": "findvideos su \"Xxx - Il ritorno di Xander Cage - XXX - \"",
+   "passo": "findvideos su \"Red\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -23,7 +23,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Dr. Knock\"",
+   "passo": "findvideos su \"Transformers - Il risveglio\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 60
+   "titoli": 62
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -172,13 +172,13 @@
      "titoli": 7
     },
     {
-     "voce": "Tutto per la mia famiglia 2",
+     "voce": "Forbidden Fruit 4",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
     },
     {
-     "voce": "Forbidden Fruit 4",
+     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -198,12 +198,6 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "One Piece 18",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
-    },
-    {
      "voce": "Captain Tsubasa 2",
      "azione": "epmenu",
      "esito": "OK",
@@ -214,6 +208,12 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 20
+    },
+    {
+     "voce": "One Piece 18",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     }
    ]
   },
@@ -236,10 +236,10 @@
      "titoli": 9
     },
     {
-     "voce": "NCIS - Unità anticrimine 14",
+     "voce": "Law & Order: i due volti della giustizia 24",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 2
     }
    ]
   },
@@ -256,10 +256,10 @@
      "titoli": 4
     },
     {
-     "voce": "My Sweet Lie",
+     "voce": "Forbidden Fruit 4",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 4
     },
     {
      "voce": "Love For Rent",
@@ -276,6 +276,12 @@
    "sottovoci": 14,
    "figli": [
     {
+     "voce": "Tu Si Que Vales 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
@@ -283,12 +289,6 @@
     },
     {
      "voce": "Le Iene 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
-    },
-    {
-     "voce": "Tu Si Que Vales 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
@@ -328,6 +328,12 @@
    "sottovoci": 100,
    "figli": [
     {
+     "voce": "Tu Si Que Vales 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
@@ -335,12 +341,6 @@
     },
     {
      "voce": "Amici 26",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
-    },
-    {
-     "voce": "Uomini e Donne 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
@@ -357,16 +357,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Lo straordinario mondo di Gumball",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
-    },
-    {
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
+    },
+    {
+     "voce": "Lo straordinario mondo di Gumball",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 7
     },
     {
      "voce": "Captain Tsubasa 2",
@@ -383,6 +383,12 @@
    "sottovoci": 16,
    "figli": [
     {
+     "voce": "Simone",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 20
+    },
+    {
      "voce": "La casa delle bambole di Gabby",
      "azione": "epmenu",
      "esito": "OK",
@@ -393,12 +399,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
-    },
-    {
-     "voce": "Simone",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 20
     }
    ]
   },
@@ -409,16 +409,16 @@
    "sottovoci": 8,
    "figli": [
     {
-     "voce": "Pollyanna",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 30
-    },
-    {
      "voce": "C'era una volta... Pollon",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 51
+    },
+    {
+     "voce": "Pollyanna",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 30
     },
     {
      "voce": "Holly e Benji Forever",
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 18
+   "titoli": 17
   },
   {
    "voce": "•• Documentari più visti",
@@ -447,7 +447,13 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
+     "voce": "I grandi enigmi della storia 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 8
+    },
+    {
+     "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
@@ -457,12 +463,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 8
-    },
-    {
-     "voce": "Predatori e prede - L'eterna sfida",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
     }
    ]
   },
@@ -484,5 +484,5 @@
  ],
  "sezioni_riepilogo": "24 ok su 24",
  "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"Xxx - Il ritorno di Xander Cage - XXX - \""
+ "verdetto": "SI FERMA A: findvideos su \"Red\""
 }
