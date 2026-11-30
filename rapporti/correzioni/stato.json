@@ -13,12 +13,10 @@
  },
  {
   "canale": "accuradio",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "ROTTO: peliculas / | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /"
+   "OK: peliculas / | 48 risultati"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -49,13 +47,13 @@
   "stato": "OK",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.stream (in channels.json c'e https://altadefinizionex.ink)",
+   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.pro (in channels.json c'e https://altadefinizionex.ink)",
    "OK: peliculas /film/ | 30 risultati",
    "OK: peliculas /serie-tv/ | 30 risultati"
   ],
   "correzione": false,
   "host": "https://altadefinizionex.ink",
-  "nuovo_host": "https://altadefinizionex.stream"
+  "nuovo_host": "https://altadefinizionex.pro"
  },
  {
   "canale": "altadefinizionecommunity",
@@ -273,10 +271,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -382,21 +380,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
-      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/QGjqFsK53q",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
-      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
-      "title": "Uncle&#x27;s Obsession with Cute Things",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/oLtxnvEi5O",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      },
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/star-detective-precure.quYaR/gT42C3zLUf",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -411,21 +409,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
-      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/QGjqFsK53q",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
-      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
-      "title": "Uncle&#x27;s Obsession with Cute Things",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/oLtxnvEi5O",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      },
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/star-detective-precure.quYaR/gT42C3zLUf",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -440,21 +438,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
-      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/QGjqFsK53q",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
-      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
-      "title": "Uncle&#x27;s Obsession with Cute Things",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/oLtxnvEi5O",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      },
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/star-detective-precure.quYaR/gT42C3zLUf",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -469,21 +467,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S/DIymmvZmaF",
-      "thumb": "https://img.animeworld.ac/locandine/Brg2S.png",
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/QGjqFsK53q",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/uncles-obsession-with-cute-things.XThk0/jHMCrN13dO",
-      "thumb": "https://img.animeworld.ac/locandine/XThk0.png",
-      "title": "Uncle&#x27;s Obsession with Cute Things",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/oLtxnvEi5O",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      },
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/EXbZSuKeo7",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/star-detective-precure.quYaR/gT42C3zLUf",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -500,7 +498,7 @@
   "dettagli": [
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.beer/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 93 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
@@ -533,17 +531,17 @@
       "lang": null
      },
      {
-      "url": "https://guardaseriex.help/animazione/5918-adventure-time-missioni-leggendarie-streaming.html",
-      "thumb": "/uploads/immagini/tt32603995.webp",
-      "year": "2026",
-      "title": "Adventure Time: Missioni Leggendarie",
-      "lang": null
-     },
-     {
       "url": "https://guardaseriex.help/animazione/4249-miraculous-le-storie-di-ladybug-e-chat-noir-streaming.html",
       "thumb": "/uploads/immagini/tt2580046.webp",
       "year": "2015",
       "title": "Miraculous - Le storie di Ladybug e Chat Noir",
+      "lang": null
+     },
+     {
+      "url": "https://guardaseriex.help/animazione/5918-adventure-time-missioni-leggendarie-streaming.html",
+      "thumb": "/uploads/immagini/tt32603995.webp",
+      "year": "2026",
+      "title": "Adventure Time: Missioni Leggendarie",
       "lang": null
      }
     ],
@@ -881,7 +879,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en",
+   "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -899,7 +897,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27596 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27308 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
