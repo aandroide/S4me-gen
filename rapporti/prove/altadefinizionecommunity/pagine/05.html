@@ -299,8 +299,20 @@
         var el = document.documentElement;
 
         // --- TV auto-detection ---
+        // Firme UA misurate sui log V4 del 15-29/11/2026. Test: npm run test:tv-rilevamento.
+        // Restano fuori di proposito i Linux aarch64 generici e Silk con UA da PC:
+        // la stessa firma arriva anche da computer e tablet.
         var ua = navigator.userAgent || '';
-        var tvRx = /SmartTV|Tizen|WebOS|web0s|VIDAA|Hisense|HbbTV|FireTV|AFT[TMB]|PlayStation|Xbox|Roku|Viera|NetCast|BRAVIA/i;
+        // SMART-TV solo come piattaforma «(SMART-TV; …»: in un suffisso può essere un'app.
+        var tvRx = /SmartTV|\(SMART-TV;|Tizen|WebOS|web0s|NetCast|VIDAA|Hisense|HbbTV|FireTV|GoogleTV|PlayStation|Xbox|Roku|Viera|BRAVIA|NETTV|Saphi|Andr0id|\bOMI\/|Opera TV|Vewd|TiVoOS|TitanOS|\(TV;|TvBrowser|Odin\//i;
+        // Android: le firme di box e TV valgono solo nel campo modello (Fire TV AFT…,
+        // «Thomson TV», MatrixTV, SWTV, TIMVISION, Philips TPM…), così il nome di un'app o
+        // un telefono Sharp AQUOS non portano su /tv. La WebView di questi box dice «Mobile».
+        // «TV» conta da parola o dopo una minuscola: BTV-W09 (tablet Huawei), STV100
+        // (BlackBerry) e BNTV (Nook) restano fuori. Senza modello non si legge la build.
+        var mod = /\(Linux; (?:U; )?Android [^;)]*; (?:[a-zA-Z]{2}[-_][a-zA-Z]{2}; )?(?!Build\/)([^;)]+?)(?: Build\/[^;)]*)?(?:;|\))/.exec(ua);
+        var modello = mod ? mod[1] : '';
+        var modelloTv = /\bTV\b|[a-z]TV|ATV(?:\d|\b)|^SWTV|4KTV|UHDTV|AKAITV|AQUOS_TV|SMART_TV|TVBOX|TIMVISION|Chromecast|MIBOX|^AFT[A-Z0-9]+$|^TPM\d/.test(modello);
         var forceTv = /[?&]tv=1/.test(location.search);
         var forceNo = /[?&]tv=0/.test(location.search);
         var ck = '; ' + document.cookie + ';';
@@ -308,7 +320,7 @@
         var noCookie = ck.indexOf('; tf_tv=0;') !== -1;
 
         var isTV = !forceNo && !noCookie && (
-          forceTv || hasCookie || tvRx.test(ua) ||
+          forceTv || hasCookie || tvRx.test(ua) || modelloTv ||
           typeof window.tizen !== 'undefined' ||
           typeof window.webOS !== 'undefined' ||
           (/Linux armv7l/i.test(ua) && !/Mobile/i.test(ua))
@@ -358,7 +370,7 @@
         el.classList.add('screen-' + bp);
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-DWiiXMPD.js"></script>
+    <script type="module" crossorigin src="/assets/index-BsQ0BEna.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-preact-C4sQgyYV.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-icons-Bbz6pVvA.js">
     <link rel="stylesheet" crossorigin href="/assets/index-bs4AW8t3.css">
@@ -369,7 +381,7 @@
             if (location.pathname !== '/' || /altaregistrazione/.test(location.hostname)) return;
             var probe = document.createElement('link');
             if (!probe.relList || !probe.relList.supports('modulepreload')) return;
-            ["assets/Home-CKAvZakd.js","assets/vendor-preact-C4sQgyYV.js","assets/index-DWiiXMPD.js","assets/vendor-icons-Bbz6pVvA.js","assets/righePersonali-CzeQELH-.js","assets/Badge-C1Gaq24P.js","assets/qualita-CX-HlkBw.js","assets/Carousel-C78avReI.js","assets/prefetchPreview-uTEFvEIZ.js","assets/clicLink-CEjDQp2W.js","assets/cardLayout-DG3WoZgr.js","assets/playbackAction-j9kub_T4.js","assets/tipologiaContenuto-C8ZSyAPT.js","assets/responsiveImages-BrvwIdVT.js","assets/ContentCard-RlWhcWMm.js","assets/CardBadge-5zze8WoB.js","assets/cwRemoval-I4Z9bsDF.js","assets/SkeletonLoader-DnZbb-o5.js","assets/righeInEvidenza-CJwrln-K.js","assets/useRotellaOrizzontale-CE39I_iU.js","assets/gusti-BU5q7dOn.js"].forEach(function (file) {
+            ["assets/Home-CGVbLiEX.js","assets/vendor-preact-C4sQgyYV.js","assets/index-BsQ0BEna.js","assets/vendor-icons-Bbz6pVvA.js","assets/righePersonali-Dlbb2XaW.js","assets/Badge-C1Gaq24P.js","assets/qualita-CX-HlkBw.js","assets/Carousel-Bp0R6zMG.js","assets/prefetchPreview-DaZ3pSES.js","assets/clicLink-CEjDQp2W.js","assets/cardLayout-BS8zglbE.js","assets/playbackAction-HrG49UDt.js","assets/tipologiaContenuto-0VcJ2K0a.js","assets/responsiveImages-BrvwIdVT.js","assets/ContentCard-C7JDU71x.js","assets/CardBadge-5zze8WoB.js","assets/cwRemoval-BvxVetjd.js","assets/SkeletonLoader-DnZbb-o5.js","assets/righeInEvidenza-DBtmBk0d.js","assets/useRotellaOrizzontale-CE39I_iU.js","assets/gusti-Dm-aavUh.js"].forEach(function (file) {
               var href = '/' + file;
               if (document.querySelector('link[rel="modulepreload"][href="' + href + '"]')) return;
               var link = document.createElement('link');
@@ -392,7 +404,7 @@
     <style>@keyframes tfboot{to{transform:rotate(360deg)}}</style>
     <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
     <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-CKSpZkv2.js"></script>
-    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-CoD9BnfB.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-D79sFE6E.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"387fd2a3371e4afa8ec2d4722c8d6360","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

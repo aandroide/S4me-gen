@@ -63,7 +63,7 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 16
+   "titoli": 15
   },
   {
    "voce": "Replay",
@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str17 29 str31",
+     "voce": "str11 30 str31",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -81,13 +81,13 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 24
+       "titoli": 22
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 20
+       "titoli": 21
       },
       {
        "voce": "Rai 3",
@@ -96,44 +96,45 @@
        "pagine": []
       }
      ]
+    },
+    {
+     "voce": "str17 29 str31",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ],
+     "pagine": []
     },
     {
      "voce": "str16 28 str31",
      "azione": "replayChannels",
-     "esito": "SOTTOMENU",
+     "esito": "SOTTOMENU SENZA TITOLI",
      "sottovoci": 15,
      "figli": [
       {
        "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 35
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
-      },
-      {
-       "voce": "Rai 3",
        "azione": "replay",
        "esito": "ERRORE JSONDecodeError",
        "pagine": []
-      }
-     ]
-    },
-    {
-     "voce": "str15 27 str31",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 29
       },
       {
        "voce": "Rai 2",
@@ -144,10 +145,11 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 32
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       }
-     ]
+     ],
+     "pagine": []
     }
    ]
   },
@@ -213,7 +215,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 26
     },
     {
      "voce": "Drama",
@@ -265,7 +267,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 23
     },
     {
      "voce": "Docu-serie Original",
@@ -291,7 +293,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Cinema bambini",
@@ -303,7 +305,7 @@
      "voce": "Esclusive RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 31
+     "titoli": 27
     }
    ]
   },
@@ -447,7 +449,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.5,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

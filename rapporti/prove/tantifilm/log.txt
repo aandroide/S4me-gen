@@ -7,20 +7,20 @@ Canale tantifilm | indirizzo https://tanti-film.my
       search | txt70741 … | https://tanti-film.my
 == lista "Generi"
    -> 40 voci
-      peliculas | Animazione | https://tanti-film.my/animazione/
-      peliculas | Avventura | https://tanti-film.my/avventura/
-      peliculas | Biografico | https://tanti-film.my/biografico/
-      peliculas | Commedia | https://tanti-film.my/commedia/
+      peliculas | Animazione | https://tanti-film.blog/animazione/
+      peliculas | Avventura | https://tanti-film.blog/avventura/
+      peliculas | Biografico | https://tanti-film.blog/biografico/
+      peliculas | Commedia | https://tanti-film.blog/commedia/
 == peliculas su "Prossimamente"
    -> 26 voci
-      check | Rammstein: Live in Mexico City  | https://tanti-film.my/guarda/35817-rammstein-live-in-mexico-city-streaming-streaming-hd.html
-      check | Good Luck, Have Fun, Don't Die  | https://tanti-film.my/guarda/35808-good-luck-have-fun-don-t-die-streaming-streaming-hd.html
-      check | Primetime Preacher$: Storia di un telepredicatore  | https://tanti-film.my/guarda/35807-primetime-preacher-storia-di-un-telepredicatore-streaming-streami
-      check | Profumo di bergamotto  | https://tanti-film.my/guarda/35803-profumo-di-bergamotto-streaming-streaming-hd.html
+      check | Rammstein: Live in Mexico City  | https://tanti-film.blog/guarda/35817-rammstein-live-in-mexico-city-streaming-streaming-hd.html
+      check | Good Luck, Have Fun, Don't Die  | https://tanti-film.blog/guarda/35808-good-luck-have-fun-don-t-die-streaming-streaming-hd.html
+      check | Primetime Preacher$: Storia di un telepredicatore  | https://tanti-film.blog/guarda/35807-primetime-preacher-storia-di-un-telepredicatore-streaming-strea
+      check | Profumo di bergamotto  | https://tanti-film.blog/guarda/35803-profumo-di-bergamotto-streaming-streaming-hd.html
 == check su "Rammstein: Live in Mexico City "
    -> 2 voci
       play | Rammstein: Live in Mexico City  | https://v.vidxgo.co/46000907
-      add_pelicula_to_library | txt30161 %s | https://tanti-film.my/guarda/35817-rammstein-live-in-mexico-city-streaming-streaming-hd.html
+      add_pelicula_to_library | txt30161 %s | https://tanti-film.blog/guarda/35817-rammstein-live-in-mexico-city-streaming-streaming-hd.html
 == risoluzione vidxgo https://v.vidxgo.co/46000907
    api /t/ 46000907 referer https://v.vidxgo.co/46000907 -> 404 {"error":"not found"}
    api /t/ 46000907 referer https://tanti-film.my/ -> 404 {"error":"not found"}
@@ -35,7 +35,7 @@ Canale tantifilm | indirizzo https://tanti-film.my
    SEZIONE Biografico -> OK 20 
    SEZIONE Generi -> SOTTOMENU  
    SEZIONE • Film -> OK 20 
-   SEZIONE • Serie TV -> OK 6 
+   SEZIONE • Serie TV -> OK 16 
    SEZIONE txt70741 … -> OK 11 
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Wizards

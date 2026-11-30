@@ -9,25 +9,21 @@
   },
   {
    "passo": "lista \"• Film\"",
-   "esito": "OK",
-   "voci": 21
+   "esito": "ERRORE",
+   "errore": "s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/streamingcommunity.py\", line 121, in peliculas\n    records = data_page['props']['sliders'][item.args]['titles']\n              ~~~~~~~~~^^^^^^^^^\nKeyError: 'props'\n"
   },
   {
-   "passo": "findvideos su \"Chiara \"",
-   "esito": "OK",
-   "voci": 2
-  }
- ],
- "video": [
+   "passo": "lista \"•• Aggiunti di recente\"",
+   "esito": "ERRORE",
+   "errore": "s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/streamingcommunity.py\", line 121, in peliculas\n    records = data_page['props']['sliders'][item.args]['titles']\n              ~~~~~~~~~^^^^^^^^^\nKeyError: 'props'\n"
+  },
   {
-   "server": "streamingcommunityws",
-   "url": "https://streamingcommunityz.mov/it/iframe/66660",
-   "tipo": "film",
-   "finale": "https://vixcloud.cc/playlist/801846?token=7ec8704101a6c974b89b211d242ff6ba&expires=1801146857&asn=",
-   "esito": "VIDEO OK",
-   "dettaglio": "m3u8 200"
+   "passo": "lista \"•• Top 10 film di oggi\"",
+   "esito": "ERRORE",
+   "errore": "s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/streamingcommunity.py\", line 121, in peliculas\n    records = data_page['props']['sliders'][item.args]['titles']\n              ~~~~~~~~~^^^^^^^^^\nKeyError: 'props'\n"
   }
  ],
+ "video": [],
  "menu_dichiarato": [
   "film | '/it/movies'",
   "film | ('Aggiunti di recente', ['/it/movies', 'peliculas', 1])",
@@ -49,298 +45,591 @@
   {
    "voce": "• Film",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/movies",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/movies",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Aggiunti di recente",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/movies",
+     "status": 200,
+     "byte": 305525,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/movies",
+     "status": 200,
+     "byte": 305525,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "•• Top 10 film di oggi",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 10
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/movies",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/movies",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Aggiunti di recente",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Top 10 serie TV di oggi",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 10
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/tv-shows",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "Generi",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 26,
-   "figli": [
+   "esito": "ERRORE KeyError",
+   "pagine": [
     {
-     "voce": "Azione",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 20
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
+     "status": 200,
+     "byte": 324037,
+     "titolo_pagina": ""
     },
     {
-     "voce": "Action & Adventure",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 20
-    },
-    {
-     "voce": "Avventura",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 20
+     "url": "https://streamingcommunityz.mov",
+     "status": 200,
+     "byte": 324037,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "Archivio",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Archivio Film",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?type=movie",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?type=movie",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Archivio Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive?type=tv",
+     "status": 200,
+     "byte": 226407,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?type=tv",
+     "status": 200,
+     "byte": 226407,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "•• Archivio per data aggiornamento",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?sort=last_air_date",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?sort=last_air_date",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Archivio per data aggiunta",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/archive?sort=created_at",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?sort=created_at",
+     "status": 403,
+     "byte": 6563,
+     "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+    }
+   ]
   },
   {
    "voce": "•• Archivio per valutazione",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive?sort=score",
+     "status": 200,
+     "byte": 263529,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?sort=score",
+     "status": 200,
+     "byte": 263529,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "•• Archivio per numero visioni",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/archive?sort=views",
+     "status": 200,
+     "byte": 290337,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?sort=views",
+     "status": 200,
+     "byte": 290337,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "•• Archivio per nome",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?sort=name",
+     "status": 200,
+     "byte": 272571,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/archive?sort=name",
+     "status": 200,
+     "byte": 272571,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "OK",
-   "titoli": 10
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/search?q=avatar",
+     "status": 200,
+     "byte": 88502,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://streamingcommunityz.mov/it/search?q=avatar",
+     "status": 200,
+     "byte": 88502,
+     "titolo_pagina": ""
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "16 ok su 16",
+ "sezioni_riepilogo": "0 ok su 16",
  "rete": [
   {
-   "url": "https://streamingcommunityz.mov/it/movies",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/movies",
    "status": 200,
-   "byte": 299011,
-   "secondi": 0.6,
+   "byte": 305525,
+   "secondi": 1.1,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/iframe/66660",
+   "url": "https://streamingcommunityz.mov/it/movies",
    "status": 200,
-   "byte": 1766,
-   "secondi": 0.4,
+   "byte": 305525,
+   "secondi": 1.3,
    "titolo_pagina": "",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/iframe/66660",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/movies",
    "status": 200,
-   "byte": 1766,
-   "secondi": 0.2,
+   "byte": 305525,
+   "secondi": 1.1,
    "titolo_pagina": "",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://vixcloud.cc/embed/801846?token=57e710d24b4fb4b37a8e6821d6577efd&t=Q2hpYXJh&referer=1&expires=1795962866&lang=it&scz=1",
+   "url": "https://streamingcommunityz.mov/it/movies",
    "status": 200,
-   "byte": 7726,
-   "secondi": 0.2,
-   "titolo_pagina": "801846",
+   "byte": 305525,
+   "secondi": 1.1,
+   "titolo_pagina": "",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/movies",
-   "status": 200,
-   "byte": 299011,
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/movies",
+   "status": 403,
+   "byte": 6563,
    "secondi": 0.6,
-   "titolo_pagina": "",
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/05.html"
   },
   {
    "url": "https://streamingcommunityz.mov/it/movies",
-   "status": 200,
-   "byte": 299011,
-   "secondi": 0.6,
-   "titolo_pagina": "",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.7,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/movies",
-   "status": 200,
-   "byte": 299011,
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/movies",
+   "status": 403,
+   "byte": 6563,
    "secondi": 0.6,
-   "titolo_pagina": "",
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/tv-shows",
-   "status": 200,
-   "byte": 317092,
+   "url": "https://streamingcommunityz.mov/it/movies",
+   "status": 403,
+   "byte": 6563,
    "secondi": 0.7,
-   "titolo_pagina": "",
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/08.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/tv-shows",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/movies",
    "status": 200,
-   "byte": 317092,
-   "secondi": 0.6,
+   "byte": 305525,
+   "secondi": 1.3,
    "titolo_pagina": "",
    "file": "pagine/09.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/tv-shows",
+   "url": "https://streamingcommunityz.mov/it/movies",
    "status": 200,
-   "byte": 317092,
-   "secondi": 0.5,
+   "byte": 305525,
+   "secondi": 1.4,
    "titolo_pagina": "",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://streamingcommunityz.mov",
-   "status": 200,
-   "byte": 321311,
-   "secondi": 0.7,
-   "titolo_pagina": "",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/movies",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.8,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/archive?genre[]=4",
-   "status": 200,
-   "byte": 230318,
-   "secondi": 0.7,
-   "titolo_pagina": "",
+   "url": "https://streamingcommunityz.mov/it/movies",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.9,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/archive?genre[]=13",
-   "status": 200,
-   "byte": 237176,
-   "secondi": 0.9,
-   "titolo_pagina": "",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.5,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/13.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/archive?genre[]=11",
-   "status": 200,
-   "byte": 235885,
-   "secondi": 0.6,
-   "titolo_pagina": "",
+   "url": "https://streamingcommunityz.mov/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.7,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/14.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/archive",
-   "status": 200,
-   "byte": 222271,
-   "secondi": 0.6,
-   "titolo_pagina": "",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str",
    "file": "pagine/15.html"
   },
   {
-   "url": "https://streamingcommunityz.mov/it/archive?type=movie",
-   "status": 200,
-   "byte": 222574,
+   "url": "https://streamingcommunityz.mov/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
    "secondi": 0.6,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.5,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://streamingcommunityz.mov/it/tv-shows",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.7,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
+   "status": 200,
+   "byte": 324037,
+   "secondi": 1.2,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://streamingcommunityz.mov",
+   "status": 200,
+   "byte": 324037,
+   "secondi": 1.3,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://streamingcommunityz.mov/it/archive",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?type=movie",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://streamingcommunityz.mov/it/archive?type=movie",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.5,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive?type=tv",
+   "status": 200,
+   "byte": 226407,
+   "secondi": 1.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?type=tv",
    "status": 200,
-   "byte": 221801,
-   "secondi": 0.6,
+   "byte": 226407,
+   "secondi": 1.2,
    "titolo_pagina": ""
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?sort=last_air_date",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.8,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?sort=last_air_date",
-   "status": 200,
-   "byte": 238771,
-   "secondi": 0.6,
-   "titolo_pagina": ""
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.9,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/archive?sort=created_at",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.8,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?sort=created_at",
+   "status": 403,
+   "byte": 6563,
+   "secondi": 0.9,
+   "titolo_pagina": "Access denied | streamingcommunityz.mov used Cloudflare to restrict access | str"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/it/archive?sort=score",
    "status": 200,
-   "byte": 223606,
-   "secondi": 0.6,
+   "byte": 263529,
+   "secondi": 1.4,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?sort=score",
    "status": 200,
-   "byte": 258549,
-   "secondi": 0.7,
+   "byte": 263529,
+   "secondi": 1.4,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/archive?sort=views",
+   "status": 200,
+   "byte": 290337,
+   "secondi": 1.2,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?sort=views",
    "status": 200,
-   "byte": 285747,
-   "secondi": 0.8,
+   "byte": 290337,
+   "secondi": 1.3,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/it/archive?sort=name",
+   "status": 200,
+   "byte": 272571,
+   "secondi": 1.2,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.mov/it/archive?sort=name",
    "status": 200,
-   "byte": 267949,
+   "byte": 272571,
+   "secondi": 1.3,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/it/search?q=avatar",
+   "status": 200,
+   "byte": 88502,
    "secondi": 0.7,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.mov/it/search?q=avatar",
    "status": 200,
-   "byte": 83718,
-   "secondi": 0.4,
+   "byte": 88502,
+   "secondi": 0.9,
    "titolo_pagina": ""
   }
  ],
- "verdetto": "ARRIVA AL VIDEO"
+ "verdetto": "SI FERMA A: lista \"• Film\""
 }

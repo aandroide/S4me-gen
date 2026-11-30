@@ -7,17 +7,15 @@ Canale eurostreaming | indirizzo https://eurostream.beer
       peliculas | • Archivio | https://eurostream.beer/category/serie-tv-archive/
 == lista "• Serie TV"
    -> 19 voci
-      episodios | 100 Days of Deception | https://eurostream.beer/100-days-deception/
-      episodios | Helluva Boss | https://eurostream.beer/helluva-boss/
-      episodios | GET JIRO | https://eurostream.beer/get-jiro/
-      episodios | S.W.A.T. Exiles | https://eurostream.beer/s-w-t-exiles/
-== episodios su "100 Days of Deception"
-   -> 16 voci
-      findvideos | 1x01 - Episode 1  | https://eurostream.beer/100-days-deception/
-      findvideos | 1x02 - Episode 2  | https://eurostream.beer/100-days-deception/
-      findvideos | 1x03 - Episode 3  | https://eurostream.beer/100-days-deception/
-      findvideos | 1x04 - Episode 4  | https://eurostream.beer/100-days-deception/
-== findvideos su "1x01 - Episode 1 "
+      episodios | The Puzzle Lady | https://eurostream.beer/the-puzzle-lady/
+      episodios | The Gilded Age | https://eurostream.beer/the-gilded-age-5/
+      episodios | The Chosen | https://eurostream.beer/the-chosen/
+      episodios | The Assassin | https://eurostream.beer/the-assassin/
+== episodios su "The Puzzle Lady"
+   -> 2 voci
+      findvideos | 1x01 - Episodio 1  | https://eurostream.beer/the-puzzle-lady/
+      add_serie_to_library | txt30161 %s | https://eurostream.beer/the-puzzle-lady/
+== findvideos su "1x01 - Episodio 1 "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -34,7 +32,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/delta/w1nc9stui06g
+Exception: Not un-shortened link: https://clicka.cc/mix/lpkxea53
 
 == lista "• Anime"
    -> 19 voci
@@ -69,17 +67,15 @@ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty
 
 == lista "• Aggiornamenti"
    -> 21 voci
-      episodios | 3x06 - Helluva Boss - Ritorno a Loo Loo Land , 3x07 Sì/no | https://eurostream.beer/helluva-boss/
-      episodios | 1x10 - GET JIRO - Complimenti per il pranzo | https://eurostream.beer/get-jiro/
-      episodios | 1x09 - S.W.A.T. Exiles - Il caveau , 1x10 La ritirata | https://eurostream.beer/s-w-t-exiles/
-      episodios | 4x07 - Tracker (2024) - That's The Job  | https://eurostream.beer/tracker-2024-e/
-== episodios su "3x06 - Helluva Boss - Ritorno a Loo Loo "
-   -> 57 voci
-      findvideos | 1x00 - Missione: Zero  | https://eurostream.beer/helluva-boss/
-      findvideos | 1x01 - Una famiglia di assassini  | https://eurostream.beer/helluva-boss/
-      findvideos | 1x02 - Una giornata a Loo Loo Land  | https://eurostream.beer/helluva-boss/
-      findvideos | 1x03 - Per un parcheggio  | https://eurostream.beer/helluva-boss/
-== findvideos su "1x00 - Missione: Zero "
+      episodios | 1x01 - The Puzzle Lady - Episodio 1 | https://eurostream.beer/the-puzzle-lady/
+      episodios | 4x05 - The Gilded Age - La cena è servita | https://eurostream.beer/the-gilded-age-5/
+      episodios | 6x05 - The Chosen - Episodio 5 | https://eurostream.beer/the-chosen/
+      episodios | 2x06 - The Assassin - Episode 6  | https://eurostream.beer/the-assassin/
+== episodios su "1x01 - The Puzzle Lady - Episodio 1"
+   -> 2 voci
+      findvideos | 1x01 - Episodio 1  | https://eurostream.beer/the-puzzle-lady/
+      add_serie_to_library | txt30161 %s | https://eurostream.beer/the-puzzle-lady/
+== findvideos su "1x01 - Episodio 1 "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -96,7 +92,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/delta/3nrud15q0lu6
+Exception: Not un-shortened link: https://clicka.cc/mix/lpkxea53
 
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
@@ -110,4 +106,4 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Archivio -> OK 18 
    SEZIONE txt70741 … -> OK 11 
 SEZIONI: 5 ok su 5
-VERDETTO: SI FERMA A: findvideos su "1x01 - Episode 1 "
+VERDETTO: SI FERMA A: findvideos su "1x01 - Episodio 1 "

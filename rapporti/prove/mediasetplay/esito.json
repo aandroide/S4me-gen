@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 126
+   "voci": 125
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Transformers - Il risveglio\"",
+   "passo": "findvideos su \"Cash out 2: high rollers\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 62
+   "titoli": 61
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 17,
    "figli": [
     {
      "voce": "Viola come il mare - Terza stagione",
@@ -126,10 +126,10 @@
      "titoli": 7
     },
     {
-     "voce": "Will & Grace 5",
+     "voce": "Una mamma per amica 7",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     }
    ]
   },
@@ -166,10 +166,10 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "La promessa",
+     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 4
     },
     {
      "voce": "Forbidden Fruit 4",
@@ -178,10 +178,10 @@
      "titoli": 4
     },
     {
-     "voce": "Tutto per la mia famiglia 2",
+     "voce": "Beautiful",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 6
     }
    ]
   },
@@ -204,10 +204,10 @@
      "titoli": 36
     },
     {
-     "voce": "Dragon Ball Daima",
+     "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 20
+     "titoli": 28
     },
     {
      "voce": "One Piece 18",
@@ -233,13 +233,13 @@
      "voce": "Law & Order: Unità speciale 16",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 9
+     "titoli": 10
     },
     {
-     "voce": "Law & Order: i due volti della giustizia 24",
+     "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 7
     }
    ]
   },
@@ -273,14 +273,8 @@
    "voce": "•• Programmi TV Prima serata",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 14,
+   "sottovoci": 16,
    "figli": [
-    {
-     "voce": "Tu Si Que Vales 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
-    },
     {
      "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
@@ -288,7 +282,13 @@
      "titoli": 6
     },
     {
-     "voce": "Le Iene 2026/2027",
+     "voce": "Le Iene presentano: Inside Autunno 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
+    {
+     "voce": "Tu Si Que Vales 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
@@ -302,22 +302,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "La ruota della fortuna 2025/2026",
+     "voce": "OK, il prezzo è giusto!",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 1
     },
     {
-     "voce": "Realpolitik 2026/2027",
+     "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 10
     },
     {
-     "voce": "Caduta libera 2026/2027",
+     "voce": "Uomini e Donne 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 10
     }
    ]
   },
@@ -328,16 +328,16 @@
    "sottovoci": 100,
    "figli": [
     {
-     "voce": "Tu Si Que Vales 2026",
+     "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
     },
     {
-     "voce": "Grande Fratello VIP - Autunno 2026",
+     "voce": "The Perfect Pitch",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 2
     },
     {
      "voce": "Amici 26",
@@ -380,7 +380,7 @@
    "voce": "•• Kids Cartoonito",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 16,
+   "sottovoci": 17,
    "figli": [
     {
      "voce": "Simone",
@@ -389,16 +389,16 @@
      "titoli": 20
     },
     {
-     "voce": "La casa delle bambole di Gabby",
+     "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
     },
     {
-     "voce": "Paw Patrol",
+     "voce": "La casa delle bambole di Gabby",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 17
+   "titoli": 14
   },
   {
    "voce": "•• Documentari più visti",
@@ -447,16 +447,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "I grandi enigmi della storia 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 8
-    },
-    {
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
+    },
+    {
+     "voce": "Enigmi alieni 9",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     },
     {
      "voce": "Prove sepolte - Le avventure dell'archeologia",
