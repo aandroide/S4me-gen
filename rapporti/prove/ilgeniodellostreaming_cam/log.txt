@@ -1,0 +1,82 @@
+Canale ilgeniodellostreaming_cam | indirizzo https://il-geniodellostreaming.one
+== mainlist
+   -> 6 voci
+      peliculas | Tutti  | https://il-geniodellostreaming.one/catalog/all
+      genres | •• Generi | https://il-geniodellostreaming.one
+      genres | •• Per Lettera | https://il-geniodellostreaming.one/catalog/all
+      peliculas | Serie Tv  | https://il-geniodellostreaming.one/serie-tv/
+== lista "Tutti "
+   -> 21 voci
+      check | Trinity | https://il-geniodellostreaming.one/film/35848-trinity-streaming.html
+      check | Tony - Diario di un giovane cuoco | https://il-geniodellostreaming.one/film/35821-tony-diario-di-un-giovane-cuoco-streaming.html
+      check | Always on Call | https://il-geniodellostreaming.one/film/35832-always-on-call-streaming.html
+      check | Topolino, ho perso l'aereo | https://il-geniodellostreaming.one/film/35822-topolino-ho-perso-l-aereo-streaming.html
+== check su "Trinity"
+   -> 1 voci
+      play | Trinity | https://v.vidxgo.co/37433759
+== risoluzione vidxgo https://v.vidxgo.co/37433759
+   api /t/ 37433759 referer https://v.vidxgo.co/37433759 -> 404 {"error":"not found"}
+   api /t/ 37433759 referer https://il-geniodellostreaming.one/ -> 404 {"error":"not found"}
+   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
+== voci dichiarate in mainlist (4)
+    menu | ('Tutti', ['/catalog/all', 'peliculas', 'template-az', 'undefined'])
+    menu | ('Generi {submenu}', ['', 'genres', 'genres', 'undefined'])
+    menu | ('Per Lettera {submenu}', ['/catalog/all', 'genres', 'template-az', 'undefined'])
+    menu | ('Serie Tv', ['/serie-tv/', 'peliculas', '', 'tvshow'])
+== controllo di tutte le sezioni
+   SEZIONE Tutti -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Tony - Diario di un giovane cuoco
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Always on Call
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Dalle 9 alle 18
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: E vissero felici e contenti: un sogno chiamato Dis
+   SEZIONE Serie TV -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Always on Call
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Dalle 9 alle 18
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Blade Runner 2099
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: OOBAH: L'arte dell'inganno
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Vienna Game
+   SEZIONE Animazione -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Steps
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Bass X Machina
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: L'isola dei ricordi
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi
+   SEZIONE Avventura -> OK 19 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: 12 12 12
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Steps
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Bagarre
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Allen
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Azzurrina - Oltre il tempo
+   SEZIONE •• Generi -> SOTTOMENU  
+   SEZIONE 0-9 -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Tony - Diario di un giovane cuoco
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Always on Call
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Dalle 9 alle 18
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: E vissero felici e contenti: un sogno chiamato Dis
+   SEZIONE A -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Tony - Diario di un giovane cuoco
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Always on Call
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Dalle 9 alle 18
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: E vissero felici e contenti: un sogno chiamato Dis
+   SEZIONE B -> OK 20 
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Tony - Diario di un giovane cuoco
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Always on Call
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Dalle 9 alle 18
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: E vissero felici e contenti: un sogno chiamato Dis
+   SEZIONE •• Per Lettera -> SOTTOMENU  
+   SEZIONE Serie Tv -> OK 20 
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/?s=avatar', 'status': 200, 'byte': 34832, 'titolo_pagina': 'Site search &raquo; IlGenioDelloStreaming - Esprimi un Film Streaming Gratis'}
+SEZIONI: 4 ok su 5
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)

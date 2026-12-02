@@ -50,29 +50,29 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> OK 22 
-   SEZIONE Rai 2 -> OK 21 
+   SEZIONE Rai 1 -> VUOTA  
+   SEZIONE Rai 2 -> VUOTA  
+   SEZIONE Rai 3 -> OK 1 
+   SEZIONE str13 02 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> OK 31 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> OK 31 
+   SEZIONE str12 01 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> OK 31 
+   SEZIONE Rai 2 -> OK 31 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str11 30 str31 -> SOTTOMENU  
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str17 29 str31 -> SOTTOMENU SENZA TITOLI  
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str16 28 str31 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Replay -> SOTTOMENU  
    SEZIONE Novità -> OK 21 
-   SEZIONE Da non perdere -> OK 23 
+   SEZIONE Da non perdere -> OK 25 
    SEZIONE Film al Torino Film Festival -> OK 22 
    SEZIONE Film -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 26 
    SEZIONE Serie Original RaiPlay -> OK 24 
    SEZIONE Serie tratte da libri -> OK 25 
    SEZIONE Serie italiane -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 26 
-   SEZIONE Drama -> OK 14 
+   SEZIONE Da non perdere -> OK 24 
+   SEZIONE Drama -> OK 13 
    SEZIONE Serie Original RaiPlay -> OK 24 
    SEZIONE Serie Internazionali -> SOTTOMENU  
    SEZIONE Intrattenimento -> OK 25 
@@ -81,17 +81,17 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Programmi TV -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 23 
    SEZIONE Docu-serie Original -> OK 29 
-   SEZIONE Documentari Original -> OK 25 
+   SEZIONE Documentari Original -> OK 23 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 26 
-   SEZIONE Cinema bambini -> OK 24 
-   SEZIONE Esclusive RaiPlay Bambini -> OK 27 
+   SEZIONE Da non perdere -> OK 27 
+   SEZIONE Popcorn & Slitte -> OK 42 
+   SEZIONE Esclusive RaiPlay Bambini -> OK 29 
    SEZIONE Bambini -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 36 
+   SEZIONE Da non perdere -> OK 37 
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Coming of age Stories -> OK 29 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 26 
+   SEZIONE Da non perdere -> OK 25 
    SEZIONE Il teatro di Eduardo -> OK 25 
    SEZIONE Musica classica -> OK 25 
    SEZIONE Musica e Teatro -> SOTTOMENU  

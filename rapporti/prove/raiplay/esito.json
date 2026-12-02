@@ -72,6 +72,58 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str13 02 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "VUOTA",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "VUOTA",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 1
+      }
+     ]
+    },
+    {
+     "voce": "str12 01 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 31
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 31
+      }
+     ]
+    },
+    {
      "voce": "str11 30 str31",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -81,13 +133,13 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 22
+       "titoli": 31
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 21
+       "titoli": 31
       },
       {
        "voce": "Rai 3",
@@ -96,60 +148,6 @@
        "pagine": []
       }
      ]
-    },
-    {
-     "voce": "str17 29 str31",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
-    },
-    {
-     "voce": "str16 28 str31",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
     }
    ]
   },
@@ -169,7 +167,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 25
     },
     {
      "voce": "Film al Torino Film Festival",
@@ -189,7 +187,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Serie Original RaiPlay",
@@ -215,13 +213,13 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 24
     },
     {
      "voce": "Drama",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 14
+     "titoli": 13
     },
     {
      "voce": "Serie Original RaiPlay",
@@ -279,7 +277,7 @@
      "voce": "Documentari Original",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 23
     }
    ]
   },
@@ -287,25 +285,25 @@
    "voce": "Bambini",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 10,
+   "sottovoci": 9,
    "figli": [
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 27
     },
     {
-     "voce": "Cinema bambini",
+     "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 42
     },
     {
      "voce": "Esclusive RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 29
     }
    ]
   },
@@ -319,7 +317,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 36
+     "titoli": 37
     },
     {
      "voce": "Un mondo di fumetti",
@@ -345,7 +343,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 25
     },
     {
      "voce": "Il teatro di Eduardo",
@@ -449,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.4,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

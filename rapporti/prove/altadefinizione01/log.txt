@@ -6,22 +6,20 @@ Canale altadefinizione01 | indirizzo https://altadefinizione-01.ws
       peliculas | •• Ultimi Aggiornati-Aggiunti | https://altadefinizione-01.ws
       genres | •• Generi | https://altadefinizione-01.ws
 == lista "Tutti "
-   -> 29 voci
-      check | Rammstein: Live in Mexico City  | https://altadefinizione-01.ws/35817-rammstein-live-in-mexico-city-streaming.html
-      check | Primetime Preacher$: Storia di un telepredicatore  | https://altadefinizione-01.ws/35807-primetime-preacher-storia-di-un-telepredicatore-streaming.html
-      check | Profumo di bergamotto  | https://altadefinizione-01.ws/35803-profumo-di-bergamotto-streaming.html
-      check | Sierra Madre - Linea di fuoco  | https://altadefinizione-01.ws/35800-sierra-madre-linea-di-fuoco-streaming.html
-== check su "Rammstein: Live in Mexico City "
+   -> 31 voci
+      check | Tony - Diario di un giovane cuoco  | https://altadefinizione-01.ws/35821-tony-diario-di-un-giovane-cuoco-streaming.html
+      check | Topolino, ho perso l'aereo  | https://altadefinizione-01.ws/35822-topolino-ho-perso-l-aereo-streaming.html
+      check | E vissero felici e contenti: un sogno chiamato Disney World  | https://altadefinizione-01.ws/35823-e-vissero-felici-e-contenti-un-sogno-chiamato-disney-world-strea
+      check | Fulmine, una renna speciale  | https://altadefinizione-01.ws/35825-fulmine-una-renna-speciale-streaming.html
+== check su "Tony - Diario di un giovane cuoco "
    -> 3 voci
-      play | Rammstein: Live in Mexico City  | https://v.vidxgo.co/46000907
-      play | Rammstein: Live in Mexico City  | https://vixsrc.to/movie/tt46000907
-      add_pelicula_to_library | txt30161 %s | https://altadefinizione-01.ws/35817-rammstein-live-in-mexico-city-streaming.html
-== risoluzione vidxgo https://v.vidxgo.co/46000907
-   api /t/ 46000907 referer https://v.vidxgo.co/46000907 -> 404 {"error":"not found"}
-   api /t/ 46000907 referer https://altadefinizione-01.ws/ -> 404 {"error":"not found"}
-   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
-== risoluzione vixsrc https://vixsrc.to/movie/tt46000907
-   -> VIDEO NON RAGGIUNGIBILE HTTP 403 
+      play | Tony - Diario di un giovane cuoco  | https://v.vidxgo.co/33095251
+      play | Tony - Diario di un giovane cuoco  | https://vixsrc.to/movie/tt33095251
+      add_pelicula_to_library | txt30161 %s | https://altadefinizione-01.ws/35821-tony-diario-di-un-giovane-cuoco-streaming.html
+== risoluzione vidxgo https://v.vidxgo.co/33095251
+   -> VIDEO OK m3u8 200 
+== risoluzione vixsrc https://vixsrc.to/movie/tt33095251
+   -> VIDEO OK m3u8 200 
 == voci dichiarate in mainlist (8)
     menu | ('Tutti', ['/lastnews/', 'peliculas', '', 'undefined'])
     menu | ('Al Cinema {submenu}', ['/cinema/', 'peliculas', '', 'undefined'])
@@ -32,9 +30,9 @@ Canale altadefinizione01 | indirizzo https://altadefinizione-01.ws
     menu | ('Sub-ITA {submenu}', ['/sub-ita/', 'peliculas', '', 'undefined'])
     menu | ('Serie TV', ['/serie-tv/', 'peliculas', '', 'tvshow'])
 == controllo di tutte le sezioni
-   SEZIONE Tutti -> OK 28 
+   SEZIONE Tutti -> OK 30 
    SEZIONE •• Al Cinema -> OK 30 
-   SEZIONE •• Ultimi Aggiornati-Aggiunti -> OK 40 
+   SEZIONE •• Ultimi Aggiornati-Aggiunti -> OK 42 
    SEZIONE Azione -> OK 29 
    SEZIONE Animazione -> OK 27 
    SEZIONE Avventura -> OK 30 
@@ -52,4 +50,4 @@ Canale altadefinizione01 | indirizzo https://altadefinizione-01.ws
    SEZIONE txt70741 … -> OK 6 
 SEZIONI: 8 ok su 9
    SEZIONE SENZA TITOLI: •• Anni | SOTTOMENU SENZA TITOLI
-VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+VERDETTO: ARRIVA AL VIDEO

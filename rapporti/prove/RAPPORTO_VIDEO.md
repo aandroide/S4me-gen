@@ -1,8 +1,13 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 10, SI FERMA AL SERVER O AL VIDEO 6, SI FERMA PRIMA DEL VIDEO 39, SENZA ESITO 3
+Riepilogo: ARRIVA AL VIDEO 13, SI FERMA AL SERVER O AL VIDEO 5, SI FERMA PRIMA DEL VIDEO 38, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (10)
+## ARRIVA AL VIDEO (13)
+
+### altadefinizione01
+Sito: https://altadefinizione-01.ws | verdetto: ARRIVA AL VIDEO
+- server vidxgo: VIDEO OK m3u8 200
+- server vixsrc: VIDEO OK m3u8 200
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink | verdetto: ARRIVA AL VIDEO
@@ -12,25 +17,25 @@ Sito: https://altadefinizionex.ink | verdetto: ARRIVA AL VIDEO
 Sito: https://www.animesaturn.net | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
+### animeunity
+Sito: https://animeunity.cv | verdetto: ARRIVA AL VIDEO
+- server streamingcommunityws: VIDEO OK m3u8 200
+
 ### animeworld
 Sito: https://www.animeworld.ac | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
 ### casacinema
-Sito: https://casa-cinema.xyz | verdetto: ARRIVA AL VIDEO
+Sito: https://casa-cinema.best | verdetto: ARRIVA AL VIDEO
+- server vidxgo: VIDEO OK m3u8 200
+
+### cineblog001
+Sito: https://cine-blog01.one | verdetto: ARRIVA AL VIDEO
 - server vidxgo: VIDEO OK m3u8 200
 
 ### cinetecadibologna
 Sito: http://cinestore.cinetecadibologna.it | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/x-flv
-
-### guardaseriecam
-Sito: https://guardaseriex.help | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
-
-### guardaserieicu
-Sito:  | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
 
 ### la7
 Sito:  | verdetto: ARRIVA AL VIDEO
@@ -40,38 +45,43 @@ Sito:  | verdetto: ARRIVA AL VIDEO
 Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
+### streamingcommunity
+Sito: https://streamingcommunityz.racing | verdetto: ARRIVA AL VIDEO
+- server streamingcommunityws: VIDEO OK m3u8 200
+
+### tantifilm
+Sito: https://tanti-film.blog | verdetto: ARRIVA AL VIDEO
+- server vidxgo: VIDEO OK m3u8 200
+
 ### toonitalia
 Sito: https://toonitalia.xyz | verdetto: ARRIVA AL VIDEO
 - server voe: VIDEO OK m3u8 200
 
-## SI FERMA AL SERVER O AL VIDEO (6)
-
-### altadefinizione01
-Sito: https://altadefinizione-01.ws | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
-- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
-- server vixsrc: VIDEO NON RAGGIUNGIBILE HTTP 403
-
-### animeunity
-Sito: https://animeunity.cx | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
-- server streamingcommunityws: VIDEO NON RAGGIUNGIBILE HTTP 403
-
-### cineblog001
-Sito: https://cine-blog01.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
-- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
+## SI FERMA AL SERVER O AL VIDEO (5)
 
 ### cineblog01
 Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
+- passo "findvideos su "NEW INFO: Come accedere al sito"": VUOTO 
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
+- server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
+
+### guardaseriecam
+Sito: https://guardaseriex.bid | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
+
+### guardaserieicu
+Sito:  | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
 
 ### hd4me
 Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
 - server mega: SERVER NON RISOLVE 
 
-### tantifilm
-Sito: https://tanti-film.my | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+### ilgeniodellostreaming_cam
+Sito: https://il-geniodellostreaming.one | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
 - server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
 
-## SI FERMA PRIMA DEL VIDEO (39)
+## SI FERMA PRIMA DEL VIDEO (38)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -81,8 +91,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 ### accuradio
 Sito:  | verdetto: SI FERMA A: lista "Most Popular "
 - passo "lista "Most Popular "": VUOTO 
-- passo "lista ""Classic Rock 50" — Music so powerful, i"": VUOTO 
-- passo "lista "Anniversary: The Supremes hit #1 (11/30/"": VUOTO 
+- passo "lista ""Best of 2026" channels "": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -146,13 +155,13 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 1 "
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/lpkxea53 
-- passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty 
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/lpkxea53 
+Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Episode 1 "
+- passo "findvideos su "1x01 - Episode 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/8kiohaj1 
+- passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
+- passo "findvideos su "1x01 - Episode 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/w1598fzt4ctg 
 
 ### eurostreaming_actor
-Sito: https://guardaseriex.help | verdetto: SI FERMA A: lista "• Aggiornamenti"
+Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
 - passo "lista "• Aggiornamenti"": VUOTO 
 
 ### filmpertutti
@@ -209,14 +218,14 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
 - passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Cash out 2: high rollers"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+- passo "findvideos su "Mamma ho perso l'aereo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Tolo tolo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "
-- passo "lista "Generi "": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
-- passo "lista "Ultimi Video "": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
-- passo "lista "Top Video "": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
+- passo "lista "Generi "": VUOTO 
+- passo "lista "Ultimi Video "": VUOTO 
+- passo "lista "Top Video "": VUOTO 
 
 ### mondoserietv
 Sito: http://ww25.mondoserietv.club/?subid1=20230304-0434-261c-9cb0-a0044930e0a9 | verdetto: SI FERMA A: lista "• Film"
@@ -238,12 +247,6 @@ Sito: http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1 | verd
 - passo "lista "• Serie TV"": VUOTO 
 - passo "lista "•• Ultimi episodi"": VUOTO 
 - passo "lista "•• Generi"": VUOTO 
-
-### streamingcommunity
-Sito: https://streamingcommunityz.mov | verdetto: SI FERMA A: lista "• Film"
-- passo "lista "• Film"": ERRORE eamingcommunity.py", line 121, in peliculas     records = data_page['props']['sliders'][item.args]['titles']               ~~~~~~~~~^^^^^^^^^ KeyError: 'props' 
-- passo "lista "•• Aggiunti di recente"": ERRORE eamingcommunity.py", line 121, in peliculas     records = data_page['props']['sliders'][item.args]['titles']               ~~~~~~~~~^^^^^^^^^ KeyError: 'props' 
-- passo "lista "•• Top 10 film di oggi"": ERRORE eamingcommunity.py", line 121, in peliculas     records = data_page['props']['sliders'][item.args]['titles']               ~~~~~~~~~^^^^^^^^^ KeyError: 'props' 
 
 ### streamingita
 Sito: https://streamingita.homes | verdetto: SI FERMA A: lista "Generi"
@@ -276,6 +279,6 @@ Sito:  | verdetto: SI FERMA A: lista "Visibile solo dall'Italia"
 Sito:  | verdetto: SI FERMA A: mainlist
 - passo "mainlist": ERRORE annel=nome, action='mainlist')))                                      ^^^^^^^^^^^ AttributeError: module 'channels.youtube_channel' has no attribute 'mainlist' 
 
-## SENZA ESITO (3)
+## SENZA ESITO (2)
 
-Il tempo e finito prima di concludere: discoveryplus ilgeniodellostreaming_cam paramount
+Il tempo e finito prima di concludere: discoveryplus paramount

@@ -7,28 +7,30 @@ Canale guardaserieicu | indirizzo
       channel_config | txt60587 %s | 
 == lista "• Serie TV"
    -> 19 voci
-      episodios | I 12 segni di Valentina | https://guardaseriex.bid/commedia/5907-i-12-segni-di-valentina-streaming.html
-      episodios | 177 Giorni. Il rapimento di Farouk | https://guardaseriex.bid/5905-177-giorni-il-rapimento-di-farouk-streaming.html
-      episodios | Sacrifice | https://guardaseriex.bid/dramma/5796-sacrifice-streaming.html
-      episodios | Dov’è Wanda? | https://guardaseriex.bid/commedia/3314-dove-wanda.html
-== episodios su "I 12 segni di Valentina"
+      episodios | Private Eyes: West Coast | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
+      episodios | OOBAH: L'arte dell'inganno | https://guardaseriex.bid/commedia/5925-oobah-l-arte-dell-inganno-streaming.html
+      episodios | L'ultimo piatto | https://guardaseriex.bid/dramma/5877-l-ultimo-piatto-streaming.html
+      episodios | City of God - The Fight Rages On | https://guardaseriex.bid/crime/5455-cidade-de-deus-a-luta-nao-para-streaming.html
+== episodios su "Private Eyes: West Coast"
    -> 2 voci
-      findvideos | 1x01 - Inferno Astrale | https://guardaseriex.bid/commedia/5907-i-12-segni-di-valentina-streaming.html
-      addToLibrary | Aggiungi alla Videoteca | https://guardaseriex.bid/commedia/5907-i-12-segni-di-valentina-streaming.html
-== findvideos su "1x01 - Inferno Astrale"
+      findvideos | 1x01 | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
+      addToLibrary | Aggiungi alla Videoteca | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
+== findvideos su "1x01"
    -> 1 voci
-      play | 1x01 - Inferno Astrale | https://v.vidxgo.co/39161219/1/1
-== risoluzione vidxgo https://v.vidxgo.co/39161219/1/1
-   -> VIDEO OK m3u8 200 
+      play | 1x01 | https://v.vidxgo.co/36235895/1/1
+== risoluzione vidxgo https://v.vidxgo.co/36235895/1/1
+   api /t/ 36235895/1/1 referer https://v.vidxgo.co/36235895/1/1 -> 404 {"error":"not found"}
+   api /t/ 36235895/1/1 referer / -> 404 {"error":"not found"}
+   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
 == voci dichiarate in mainlist (2)
     tvshow | '/serietv-streaming/page/1/'
     tvshow | ('Generi', ['/serietv-streaming/page/1/', 'genres', 'genres'])
 == controllo di tutte le sezioni
    SEZIONE • Serie TV -> OK 18 
    SEZIONE Biografico -> OK 128 
-   SEZIONE Commedia -> OK 1539 
-   SEZIONE Crime -> OK 856 
+   SEZIONE Commedia -> OK 1540 
+   SEZIONE Crime -> OK 857 
    SEZIONE •• Generi -> SOTTOMENU  
    SEZIONE •• txt70741 Serie TV… -> OK 4 
 SEZIONI: 3 ok su 3
-VERDETTO: ARRIVA AL VIDEO
+VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)

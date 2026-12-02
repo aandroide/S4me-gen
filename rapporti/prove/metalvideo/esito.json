@@ -9,18 +9,18 @@
   },
   {
    "passo": "lista \"Generi \"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
    "passo": "lista \"Ultimi Video \"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
    "passo": "lista \"Top Video \"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
  "video": [],
@@ -34,39 +34,39 @@
   {
    "voce": "Generi",
    "azione": "genres",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "https://metalvideo.com",
-     "status": "'NoneType' object has no attribute 'elapsed'",
-     "byte": 0,
-     "titolo_pagina": ""
+     "status": 200,
+     "byte": 101944,
+     "titolo_pagina": "Metal Video"
     }
    ]
   },
   {
    "voce": "Ultimi Video",
    "azione": "peliculas",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "https://metalvideo.com/videos/latest",
-     "status": "'NoneType' object has no attribute 'elapsed'",
-     "byte": 0,
-     "titolo_pagina": ""
+     "status": 404,
+     "byte": 43677,
+     "titolo_pagina": "Metal Video"
     }
    ]
   },
   {
    "voce": "Top Video",
    "azione": "peliculas",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "https://metalvideo.com/videos/top",
-     "status": "'NoneType' object has no attribute 'elapsed'",
-     "byte": 0,
-     "titolo_pagina": ""
+     "status": 404,
+     "byte": 43677,
+     "titolo_pagina": "Metal Video"
     }
    ]
   },
@@ -77,9 +77,9 @@
    "pagine": [
     {
      "url": "https://metalvideo.com/search?keyword=avatar",
-     "status": "'NoneType' object has no attribute 'elapsed'",
-     "byte": 0,
-     "titolo_pagina": ""
+     "status": 404,
+     "byte": 43677,
+     "titolo_pagina": "Metal Video"
     }
    ]
   }
@@ -88,58 +88,58 @@
  "rete": [
   {
    "url": "https://metalvideo.com",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.1,
-   "titolo_pagina": "",
+   "status": 200,
+   "byte": 101944,
+   "secondi": 0.2,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/01.html"
   },
   {
    "url": "https://metalvideo.com/videos/latest",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 404,
+   "byte": 43677,
+   "secondi": 0.3,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/02.html"
   },
   {
    "url": "https://metalvideo.com/videos/top",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 404,
+   "byte": 43677,
+   "secondi": 0.3,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/03.html"
   },
   {
    "url": "https://metalvideo.com",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 200,
+   "byte": 101944,
+   "secondi": 0.3,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/04.html"
   },
   {
    "url": "https://metalvideo.com/videos/latest",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 404,
+   "byte": 43677,
+   "secondi": 0.2,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/05.html"
   },
   {
    "url": "https://metalvideo.com/videos/top",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 404,
+   "byte": 43677,
+   "secondi": 0.2,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/06.html"
   },
   {
    "url": "https://metalvideo.com/search?keyword=avatar",
-   "status": "'NoneType' object has no attribute 'elapsed'",
-   "byte": 0,
-   "secondi": 0.0,
-   "titolo_pagina": "",
+   "status": 404,
+   "byte": 43677,
+   "secondi": 0.2,
+   "titolo_pagina": "Metal Video",
    "file": "pagine/07.html"
   }
  ],

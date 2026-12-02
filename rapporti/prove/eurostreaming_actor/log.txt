@@ -1,13 +1,13 @@
-Canale eurostreaming_actor | indirizzo https://guardaseriex.help
+Canale eurostreaming_actor | indirizzo https://guardaseriex.bid
 == mainlist
    -> 5 voci
-      peliculas | • Serie TV | https://guardaseriex.help
-      peliculas | • Anime | https://guardaseriex.help/animazione/
-      peliculas | • Aggiornamenti | https://guardaseriex.help/aggiornamento-episodi/
-      search | txt70741 … | https://guardaseriex.help
+      peliculas | • Serie TV | https://guardaseriex.bid
+      peliculas | • Anime | https://guardaseriex.bid/animazione/
+      peliculas | • Aggiornamenti | https://guardaseriex.bid/aggiornamento-episodi/
+      search | txt70741 … | https://guardaseriex.bid
 == lista "• Serie TV"
    -> 1 voci
-      peliculas | txt30992 %s > | https://guardaseriex.help/i-titoli-del-momento/
+      peliculas | txt30992 %s > | https://guardaseriex.bid/i-titoli-del-momento/
    la lista non ha titoli: c e solo la pagina successiva
 == lista "• Anime"
    -> 1 voci
@@ -20,10 +20,10 @@ Nessuna voce da riprodurre trovata
     anime | '/animazione/'
     mix | ('Aggiornamenti {bullet bold} {TV}', ['/aggiornamento-episodi/', 'peliculas', 'newest'])
 == controllo di tutte le sezioni
-   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.help', 'status': 200, 'byte': 108200, 'titolo_pagina': 'Guardaserie - Serie TV Streaming Complete GRATIS'}
-   SEZIONE • Anime -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.help/animazione/', 'status': 200, 'byte': 1531538, 'titolo_pagina': 'Animazione streaming | Guardaserie'}
-   SEZIONE • Aggiornamenti -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.help/aggiornamento-episodi/', 'status': 404, 'byte': 764, 'titolo_pagina': '404 | Not Found'}
-   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.help/index.php?story=avatar&do=search&subaction=search', 'status': 200, 'byte': 38193, 'titolo_pagina': 'Site search &raquo; Guardaserie - Serie TV Streaming Complete GRATIS'}
+   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid', 'status': 200, 'byte': 108905, 'titolo_pagina': 'Guardaserie - Serie TV Streaming Complete GRATIS'}
+   SEZIONE • Anime -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/animazione/', 'status': 200, 'byte': 1532104, 'titolo_pagina': 'Animazione streaming | Guardaserie'}
+   SEZIONE • Aggiornamenti -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/aggiornamento-episodi/', 'status': 404, 'byte': 764, 'titolo_pagina': '404 | Not Found'}
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search', 'status': 200, 'byte': 38185, 'titolo_pagina': 'Site search &raquo; Guardaserie - Serie TV Streaming Complete GRATIS'}
 SEZIONI: 0 ok su 4
    SEZIONE SENZA TITOLI: • Serie TV | VUOTA
    SEZIONE SENZA TITOLI: • Anime | VUOTA
