@@ -72,6 +72,32 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str14 03 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 3
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 6
+      }
+     ]
+    },
+    {
      "voce": "str13 02 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -80,20 +106,20 @@
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "VUOTA",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 31
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
-       "esito": "VUOTA",
+       "esito": "ERRORE JSONDecodeError",
        "pagine": []
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 1
+       "titoli": 30
       }
      ]
     },
@@ -107,7 +133,7 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 31
+       "titoli": 32
       },
       {
        "voce": "Rai 2",
@@ -120,32 +146,6 @@
        "azione": "replay",
        "esito": "OK",
        "titoli": 31
-      }
-     ]
-    },
-    {
-     "voce": "str11 30 str31",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
       }
      ]
     }
@@ -161,13 +161,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 21
+     "titoli": 22
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Film al Torino Film Festival",
@@ -251,7 +251,7 @@
      "voce": "Approfondimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 31
+     "titoli": 32
     }
    ]
   },
@@ -277,7 +277,7 @@
      "voce": "Documentari Original",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 24
     }
    ]
   },
@@ -285,13 +285,13 @@
    "voce": "Bambini",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 9,
+   "sottovoci": 13,
    "figli": [
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 28
     },
     {
      "voce": "Popcorn & Slitte",
@@ -300,10 +300,10 @@
      "titoli": 42
     },
     {
-     "voce": "Esclusive RaiPlay Bambini",
+     "voce": "Hello Kids - Da vedere anche in inglese",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 70
     }
    ]
   },
@@ -447,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.7,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

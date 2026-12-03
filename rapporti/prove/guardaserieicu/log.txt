@@ -7,21 +7,19 @@ Canale guardaserieicu | indirizzo
       channel_config | txt60587 %s | 
 == lista "• Serie TV"
    -> 19 voci
-      episodios | Private Eyes: West Coast | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
-      episodios | OOBAH: L'arte dell'inganno | https://guardaseriex.bid/commedia/5925-oobah-l-arte-dell-inganno-streaming.html
-      episodios | L'ultimo piatto | https://guardaseriex.bid/dramma/5877-l-ultimo-piatto-streaming.html
-      episodios | City of God - The Fight Rages On | https://guardaseriex.bid/crime/5455-cidade-de-deus-a-luta-nao-para-streaming.html
-== episodios su "Private Eyes: West Coast"
+      episodios | Stick | https://guardaseriex.bid/commedia/3919-stick.html
+      episodios | All's Fair | https://guardaseriex.bid/commedia/4585-alls-fair-streaming.html
+      episodios | Dov’è Wanda? | https://guardaseriex.bid/commedia/3314-dove-wanda.html
+      episodios | World War II: Behind Enemy Lines | https://guardaseriex.bid/documentario/5941-la-seconda-guerra-mondiale-dietro-le-linee-nemiche-stream
+== episodios su "Stick"
    -> 2 voci
-      findvideos | 1x01 | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
-      addToLibrary | Aggiungi alla Videoteca | https://guardaseriex.bid/commedia/5933-private-eyes-west-coast-streaming.html
-== findvideos su "1x01"
+      findvideos | 1x01 - Pilota | https://guardaseriex.bid/commedia/3919-stick.html
+      addToLibrary | Aggiungi alla Videoteca | https://guardaseriex.bid/commedia/3919-stick.html
+== findvideos su "1x01 - Pilota"
    -> 1 voci
-      play | 1x01 | https://v.vidxgo.co/36235895/1/1
-== risoluzione vidxgo https://v.vidxgo.co/36235895/1/1
-   api /t/ 36235895/1/1 referer https://v.vidxgo.co/36235895/1/1 -> 404 {"error":"not found"}
-   api /t/ 36235895/1/1 referer / -> 404 {"error":"not found"}
-   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
+      play | 1x01 - Pilota | https://v.vidxgo.co/31710249/1/1
+== risoluzione vidxgo https://v.vidxgo.co/31710249/1/1
+   -> VIDEO OK m3u8 200 
 == voci dichiarate in mainlist (2)
     tvshow | '/serietv-streaming/page/1/'
     tvshow | ('Generi', ['/serietv-streaming/page/1/', 'genres', 'genres'])
@@ -33,4 +31,4 @@ Canale guardaserieicu | indirizzo
    SEZIONE •• Generi -> SOTTOMENU  
    SEZIONE •• txt70741 Serie TV… -> OK 4 
 SEZIONI: 3 ok su 3
-VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+VERDETTO: ARRIVA AL VIDEO

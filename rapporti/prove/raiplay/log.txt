@@ -50,21 +50,21 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> VUOTA  
-   SEZIONE Rai 2 -> VUOTA  
-   SEZIONE Rai 3 -> OK 1 
-   SEZIONE str13 02 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> OK 3 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> OK 6 
+   SEZIONE str14 03 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> OK 31 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> OK 30 
+   SEZIONE str13 02 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> OK 32 
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> OK 31 
    SEZIONE str12 01 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> OK 31 
-   SEZIONE Rai 2 -> OK 31 
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str11 30 str31 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 21 
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Novità -> OK 22 
+   SEZIONE Da non perdere -> OK 26 
    SEZIONE Film al Torino Film Festival -> OK 22 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 26 
@@ -77,15 +77,15 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Serie Internazionali -> SOTTOMENU  
    SEZIONE Intrattenimento -> OK 25 
    SEZIONE Territori e itinerari -> OK 34 
-   SEZIONE Approfondimento -> OK 31 
+   SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 23 
    SEZIONE Docu-serie Original -> OK 29 
-   SEZIONE Documentari Original -> OK 23 
+   SEZIONE Documentari Original -> OK 24 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 27 
+   SEZIONE Da non perdere -> OK 28 
    SEZIONE Popcorn & Slitte -> OK 42 
-   SEZIONE Esclusive RaiPlay Bambini -> OK 29 
+   SEZIONE Hello Kids - Da vedere anche in inglese -> OK 70 
    SEZIONE Bambini -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 37 
    SEZIONE Un mondo di fumetti -> OK 12 
