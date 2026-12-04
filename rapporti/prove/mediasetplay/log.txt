@@ -6,7 +6,7 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 121 voci
+   -> 122 voci
       findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
       findvideos | Xxx - Il ritorno di Xander Cage - XXX - Il ritorno di Xander | https://mediasetinfinity.mediaset.it/movie/xxxilritornodixandercage/xxx-il-ritorno-di-xander-cage_F3
       findvideos | Cash out 2: high rollers | https://mediasetinfinity.mediaset.it/movie/cashout2highrollers/cash-out-2-high-rollers_F312802401000
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | Youth | https://mediasetinfinity.mediaset.it/movie/youth/youth_F305767101000103
-      findvideos | Wolfhound | https://mediasetinfinity.mediaset.it/movie/wolfhound/wolfhound_F012878301000101
-      findvideos | Natale a Bramble house | https://mediasetinfinity.mediaset.it/movie/nataleabramblehouse/natale-a-bramble-house_F3097131010001
-      findvideos | Inga Lindstrom collection - Sommerlund per sempre - Inga lin | https://mediasetinfinity.mediaset.it/movie/ingalindstromcollectionsommerlundpersempre/inga-lindstrom
-== findvideos su "Youth"
+      findvideos | Il grande sogno | https://mediasetinfinity.mediaset.it/movie/ilgrandesogno/il-grande-sogno_F301418601000101
+      findvideos | Nightmare (di s. bayer) - Nightmare | https://mediasetinfinity.mediaset.it/movie/nightmaredisbayer/nightmare_F302671601000102
+      findvideos | Inga Lindstrom - Sven, amore mio | https://mediasetinfinity.mediaset.it/movie/ingalindstromsvenamoremio/inga-lindstrom-sven-amore-mio_F
+      findvideos | Volesse il cielo | https://mediasetinfinity.mediaset.it/movie/volesseilcielo/volesse-il-cielo_F011063301000101
+== findvideos su "Il grande sogno"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -41,15 +41,15 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos
     res = session.post(
           ^^^^^^^^^^^^^
-KeyError: 'response'
+KeyError: 'mediaSelector'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
+      findvideos | Mamma ho perso l'aereo | https://mediasetinfinity.mediaset.it/movie/mammahopersolaereo/mamma-ho-perso-laereo_F004384701000103
       findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
       findvideos | Harry Potter e il calice di fuoco | https://mediasetinfinity.mediaset.it/movie/harrypottereilcalicedifuoco/harry-potter-e-il-calice-di-f
       findvideos | La preda perfetta - A walk among the tombstones | https://mediasetinfinity.mediaset.it/movie/lapredaperfetta/la-preda-perfetta-a-walk-among-the-tombst
-      findvideos | Sicilia express - Sicilia Express | https://mediasetinfinity.mediaset.it/movie/siciliaexpress/sicilia-express_F314565003000101
-== findvideos su "Tolo tolo"
+== findvideos su "Mamma ho perso l'aereo"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -88,24 +88,24 @@ Nessuna voce da riprodurre trovata
     menu | ('Documentari più visti {submenu}', ['/documentari', 'peliculas', {'uxReference': 'documentariPiuVisti24H'}, '
     menu | ('Film Documentari di Focus {submenu}', ['/documentari', 'peliculas', {'uxReference': 'filmDocumentari'}, 'und
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 42 
-   SEZIONE Replay -> OK 21 
-   SEZIONE •• Tutti i Film -> OK 56 
+   SEZIONE Dirette -> OK 40 
+   SEZIONE Replay -> OK 20 
+   SEZIONE •• Tutti i Film -> OK 57 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
    SEZIONE •• Tutte le Serie TV -> OK 6 
    SEZIONE Viola come il mare - Terza stagione -> OK 4 
-   SEZIONE NCIS - Unità anticrimine 14 -> OK 6 
+   SEZIONE NCIS - Unità anticrimine 14 -> OK 5 
    SEZIONE I Simpson -> OK 5 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
-   SEZIONE Love For Rent -> OK 3 
    SEZIONE My Sweet Lie -> OK 5 
+   SEZIONE Love For Rent -> OK 3 
    SEZIONE Segreti di famiglia 3 -> OK 5 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
+   SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
    SEZIONE My Sweet Lie -> OK 5 
-   SEZIONE La promessa -> OK 7 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE One Piece 18 -> OK 2 
@@ -113,12 +113,12 @@ Nessuna voce da riprodurre trovata
    SEZIONE Captain Tsubasa 2 -> OK 36 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE I Simpson -> OK 5 
-   SEZIONE NCIS - Unità anticrimine 14 -> OK 6 
-   SEZIONE Law & Order: Unità speciale 16 -> OK 5 
+   SEZIONE NCIS - Unità anticrimine 14 -> OK 5 
+   SEZIONE NCIS: Los Angeles 7 -> OK 5 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
+   SEZIONE Love For Rent -> OK 3 
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE My Sweet Lie -> OK 5 
-   SEZIONE Love For Rent -> OK 3 
    SEZIONE •• Serie Turche -> SOTTOMENU  
    SEZIONE Grande Fratello VIP - Autunno 2026 -> OK 6 
    SEZIONE Le Iene presentano: Inside Autunno 2026 -> OK 2 
@@ -134,22 +134,22 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Teen Titans Go! -> OK 10 
    SEZIONE Lo straordinario mondo di Gumball -> OK 7 
-   SEZIONE Captain Tsubasa 2 -> OK 36 
+   SEZIONE Adventure Time: missioni leggendarie -> OK 6 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Hey Duggee -> OK 10 
    SEZIONE Simone -> OK 20 
-   SEZIONE Paw Patrol -> OK 6 
+   SEZIONE Paw Patrol -> OK 7 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE Pollyanna -> OK 30 
    SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Holly e Benji Forever -> OK 52 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 18 
+   SEZIONE •• Tutti i Documentari -> OK 14 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Enigmi alieni 5 -> OK 8 
    SEZIONE Enigmi alieni 9 -> OK 2 
-   SEZIONE Prove sepolte - Le avventure dell'archeologia -> OK 6 
+   SEZIONE L'Egitto dei faraoni: ascesa e caduta di una civiltà -> OK 6 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 

@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 121
+   "voci": 122
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Youth\"",
+   "passo": "findvideos su \"Il grande sogno\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Tolo tolo\"",
+   "passo": "findvideos su \"Mamma ho perso l'aereo\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -69,19 +69,19 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 42
+   "titoli": 40
   },
   {
    "voce": "Replay",
    "azione": "restart",
    "esito": "OK",
-   "titoli": 21
+   "titoli": 20
   },
   {
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 56
+   "titoli": 57
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -123,7 +123,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 5
     },
     {
      "voce": "I Simpson",
@@ -140,16 +140,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "My Sweet Lie",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
+    },
+    {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     },
     {
      "voce": "Segreti di famiglia 3",
@@ -166,6 +166,12 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Tutto per la mia famiglia 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
+    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
@@ -176,12 +182,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
-    },
-    {
-     "voce": "La promessa",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
     }
    ]
   },
@@ -233,10 +233,10 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 5
     },
     {
-     "voce": "Law & Order: Unità speciale 16",
+     "voce": "NCIS: Los Angeles 7",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -250,6 +250,12 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
+    },
+    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
@@ -260,12 +266,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
-    },
-    {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
     }
    ]
   },
@@ -369,10 +369,10 @@
      "titoli": 7
     },
     {
-     "voce": "Captain Tsubasa 2",
+     "voce": "Adventure Time: missioni leggendarie",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 36
+     "titoli": 6
     }
    ]
   },
@@ -398,7 +398,7 @@
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 18
+   "titoli": 14
   },
   {
    "voce": "•• Documentari più visti",
@@ -459,7 +459,7 @@
      "titoli": 2
     },
     {
-     "voce": "Prove sepolte - Le avventure dell'archeologia",
+     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6

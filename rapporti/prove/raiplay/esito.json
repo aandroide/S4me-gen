@@ -10,7 +10,7 @@
   {
    "passo": "lista \"Film\"",
    "esito": "OK",
-   "voci": 15
+   "voci": 14
   },
   {
    "passo": "menu su \"Generi\"",
@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str14 03 str32",
+     "voce": "str15 04 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -86,14 +86,40 @@
       {
        "voce": "Rai 2",
        "azione": "replay",
+       "esito": "OK",
+       "titoli": 7
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
        "esito": "ERRORE JSONDecodeError",
        "pagine": []
+      }
+     ]
+    },
+    {
+     "voce": "str14 03 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 33
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 34
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 6
+       "titoli": 31
       }
      ]
     },
@@ -112,40 +138,14 @@
       {
        "voce": "Rai 2",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 34
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
        "titoli": 30
-      }
-     ]
-    },
-    {
-     "voce": "str12 01 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 32
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
       }
      ]
     }
@@ -155,7 +155,7 @@
    "voce": "Film",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 15,
+   "sottovoci": 14,
    "figli": [
     {
      "voce": "Novità",
@@ -167,13 +167,13 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 24
     },
     {
-     "voce": "Film al Torino Film Festival",
+     "voce": "Film in esclusiva",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 32
     }
    ]
   },
@@ -193,7 +193,7 @@
      "voce": "Serie Original RaiPlay",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     },
     {
      "voce": "Serie tratte da libri",
@@ -213,7 +213,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     },
     {
      "voce": "Drama",
@@ -225,7 +225,7 @@
      "voce": "Serie Original RaiPlay",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     }
    ]
   },
@@ -268,16 +268,16 @@
      "titoli": 23
     },
     {
+     "voce": "Disabilità e inclusione",
+     "azione": "peliculas",
+     "esito": "OK",
+     "titoli": 21
+    },
+    {
      "voce": "Docu-serie Original",
      "azione": "peliculas",
      "esito": "OK",
      "titoli": 29
-    },
-    {
-     "voce": "Documentari Original",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 24
     }
    ]
   },
@@ -288,10 +288,10 @@
    "sottovoci": 13,
    "figli": [
     {
-     "voce": "Da non perdere",
+     "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 29
     },
     {
      "voce": "Popcorn & Slitte",
@@ -343,7 +343,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Il teatro di Eduardo",
@@ -422,7 +422,7 @@
      "voce": "L'offerta",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 47
+     "titoli": 46
     }
    ]
   },
@@ -447,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.4,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

@@ -13,12 +13,12 @@
    "voci": 19
   },
   {
-   "passo": "episodios su \"Stick\"",
+   "passo": "episodios su \"Comedy Match\"",
    "esito": "OK",
-   "voci": 20
+   "voci": 24
   },
   {
-   "passo": "findvideos su \"1x01 - Pilota\"",
+   "passo": "findvideos su \"1x01 - Episodio 1\"",
    "esito": "OK",
    "voci": 1
   }
@@ -26,9 +26,9 @@
  "video": [
   {
    "server": "vidxgo",
-   "url": "https://v.vidxgo.co/31710249/1/1",
+   "url": "https://v.vidxgo.co/32293149/1/1",
    "tipo": "film",
-   "finale": "http://127.0.0.1:43611/hls/tv/31710249/1/1/master.m3u8",
+   "finale": "http://127.0.0.1:45661/hls/tv/32293149/1/1/master.m3u8",
    "esito": "VIDEO OK",
    "dettaglio": "m3u8 200"
   }
@@ -89,17 +89,17 @@
   {
    "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 100328,
-   "secondi": 0.5,
+   "byte": 100307,
+   "secondi": 0.6,
    "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://guardaseriex.bid/commedia/3919-stick.html",
+   "url": "https://guardaseriex.bid/commedia/3120-comedy-match.html",
    "status": 200,
-   "byte": 61929,
-   "secondi": 0.2,
-   "titolo_pagina": "Stick streaming - Guardaserie",
+   "byte": 62137,
+   "secondi": 0.3,
+   "titolo_pagina": "Comedy Match streaming - Guardaserie",
    "file": "pagine/02.html"
   },
   {
@@ -111,127 +111,155 @@
    "file": "pagine/03.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/find/tt31710249?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://api.themoviedb.org/3/find/tt32293149?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 749,
+   "byte": 557,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
+   "url": "https://api.themoviedb.org/3/tv/254674/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
    "status": 200,
-   "byte": 2328,
+   "byte": 75,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=images,videos,external_ids,credits&include_image_language=it,en,null",
+   "url": "https://api.themoviedb.org/3/tv/254674?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=images,videos,external_ids,credits&include_image_language=it,en,null",
    "status": 200,
-   "byte": 41157,
-   "secondi": 0.1,
+   "byte": 5296,
+   "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
+   "url": "https://api.themoviedb.org/3/tv/254674/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
    "status": 200,
-   "byte": 2328,
+   "byte": 75,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://api.themoviedb.org/3/tv/254674?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 3660,
+   "byte": 3571,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/08.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://api.themoviedb.org/3/tv/254674/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 67783,
+   "byte": 11238,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/09.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/season/2?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://api.themoviedb.org/3/tv/254674/season/2?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 36555,
+   "byte": 2440,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "url": "https://api.themoviedb.org/3/tv/254674/season/3?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 92568,
-   "secondi": 0.0,
+   "byte": 3010,
+   "secondi": 0.1,
    "titolo_pagina": "",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/248830/season/2?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "url": "https://api.themoviedb.org/3/tv/254674/season/4?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
    "status": 200,
-   "byte": 66432,
+   "byte": 2321,
    "secondi": 0.0,
    "titolo_pagina": "",
    "file": "pagine/12.html"
   },
   {
+   "url": "https://api.themoviedb.org/3/tv/254674/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "status": 200,
+   "byte": 13208,
+   "secondi": 0.1,
+   "titolo_pagina": "",
+   "file": "pagine/13.html"
+  },
+  {
+   "url": "https://api.themoviedb.org/3/tv/254674/season/2?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "status": 200,
+   "byte": 3609,
+   "secondi": 0.0,
+   "titolo_pagina": "",
+   "file": "pagine/14.html"
+  },
+  {
+   "url": "https://api.themoviedb.org/3/tv/254674/season/3?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "status": 200,
+   "byte": 4679,
+   "secondi": 0.0,
+   "titolo_pagina": "",
+   "file": "pagine/15.html"
+  },
+  {
+   "url": "https://api.themoviedb.org/3/tv/254674/season/4?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
+   "status": 200,
+   "byte": 3107,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
    "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 100328,
-   "secondi": 0.3,
-   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
-   "file": "pagine/13.html"
+   "byte": 100307,
+   "secondi": 0.4,
+   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/serietv-popolari/",
    "status": 200,
-   "byte": 402746,
+   "byte": 402760,
    "secondi": 0.3,
-   "titolo_pagina": "Serie tv Popolari in Italia - Guardaserie",
-   "file": "pagine/14.html"
+   "titolo_pagina": "Serie tv Popolari in Italia - Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 100328,
-   "secondi": 0.3,
-   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
-   "file": "pagine/15.html"
+   "byte": 100307,
+   "secondi": 0.4,
+   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/biografico/",
    "status": 200,
-   "byte": 219953,
-   "secondi": 0.2,
+   "byte": 219967,
+   "secondi": 0.6,
    "titolo_pagina": "Biografico streaming | Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/commedia/",
    "status": 200,
-   "byte": 2268406,
-   "secondi": 0.5,
+   "byte": 2268500,
+   "secondi": 3.2,
    "titolo_pagina": "Commedia streaming | Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/crime/",
    "status": 200,
-   "byte": 1264093,
-   "secondi": 0.4,
+   "byte": 1264164,
+   "secondi": 0.7,
    "titolo_pagina": "Crime streaming | Guardaserie"
   },
   {
    "url": "https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search",
    "status": 200,
-   "byte": 38138,
-   "secondi": 0.1,
+   "byte": 38152,
+   "secondi": 0.2,
    "titolo_pagina": "Site search &raquo; Guardaserie - Serie TV Streaming Complete GRATIS"
   }
  ],
