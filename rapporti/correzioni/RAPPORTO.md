@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 4, CORRETTO IN PARTE 1, ROTTO 6, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 21, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 4, CORRETTO IN PARTE 1, ROTTO 8, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
 
 ## CORRETTO (4)
 
@@ -56,7 +56,16 @@ Sito: http://cinestore.cinetecadibologna.it
 - file corretto scritto in rapporti/correzioni/cinetecadibologna: 3 pagine su 4 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 
-## ROTTO (6)
+## ROTTO (8)
+
+### 1337x
+Sito: https://1337x.to
+- indirizzo scritto nel canale: https://1337x.to
+- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
+- ROTTO: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | patron non trova titoli
+-   campione della pagina salvato in rapporti/correzioni/1337x/pagina_peliculas_movie_lib_sort_all_it_popularity_desc_al.html
+-   nessuna regex sostitutiva trovata automaticamente in /movie-lib-sort/all/it/popularity/desc/all/1/
+- OK: peliculas /movie-library/1/ | 25 risultati
 
 ### accuradio
 Sito: https://www.accuradio.com
@@ -115,6 +124,21 @@ Sito: https://il-geniodellostreaming.one
 -   regex proposta: 20 titoli su 20 card | gruppi persi: categories, plot, quality, rating
 -   non applicata al file: la funzione ha piu varianti di regex
 
+### italiafilm
+Sito: https://italia-film.lifestyle
+- ROTTO: list /film/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_film.html
+-   nessuna regex sostitutiva trovata automaticamente in /film/
+- ROTTO: list /cinema/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_cinema.html
+-   nessuna regex sostitutiva trovata automaticamente in /cinema/
+- ROTTO: list /sub-ita/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_sub_ita.html
+-   nessuna regex sostitutiva trovata automaticamente in /sub-ita/
+- ROTTO: list /top-del-mese.html | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_top_del_mese_html.html
+-   nessuna regex sostitutiva trovata automaticamente in /top-del-mese.html
+
 ### metalvideo
 Sito: https://metalvideo.com
 - indirizzo scritto nel canale: https://metalvideo.com
@@ -125,15 +149,11 @@ Sito: https://metalvideo.com
 -   campione della pagina salvato in rapporti/correzioni/metalvideo/pagina_peliculas_videos_top.html
 -   nessuna regex sostitutiva trovata automaticamente in /videos/top
 
-## DOMINIO PARCHEGGIATO (4)
+## DOMINIO PARCHEGGIATO (3)
 
 ### animealtadefinizione
 Sito: https://www.domainname.de
 - la home di https://www.domainname.de sembra un dominio in vendita o vuoto | motivo: frase "Domainname.de" | link: 23 | dimensione: 25306 | titolo: Buy & sell domains safely | Domainname.de
-
-### italiafilm
-Sito: https://italia-film.lifestyle
-- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 182 | titolo: italia-film.lifestyle
 
 ### lordchannel
 Sito: https://lordchannel.net
@@ -141,14 +161,14 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27570 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27583 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
 - peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5634 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
 - peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5662 byte): non e un cambio di struttura
 - peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5655 byte): non e un cambio di struttura
 
@@ -215,14 +235,7 @@ Sito: https://streamingita.homes
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (21)
-
-### 1337x
-Sito: https://1337x.to
-- indirizzo scritto nel canale: https://1337x.to
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati
-- OK: peliculas /movie-library/1/ | 25 risultati
+## OK (20)
 
 ### altadefinizione01
 Sito: https://altadefinizione-01.ws
