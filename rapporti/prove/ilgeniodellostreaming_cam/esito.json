@@ -13,7 +13,7 @@
    "voci": 20
   },
   {
-   "passo": "check su \"Foto di classe\"",
+   "passo": "check su \"Orgoglio e pregiudizio\"",
    "esito": "OK",
    "voci": 1
   }
@@ -21,11 +21,27 @@
  "video": [
   {
    "server": "vidxgo",
-   "url": "https://v.vidxgo.co/39461765",
+   "url": "https://v.vidxgo.co/36475261",
    "tipo": "film",
-   "finale": "http://127.0.0.1:42625/hls/39461765/master.m3u8",
-   "esito": "VIDEO OK",
-   "dettaglio": "m3u8 200"
+   "nota": "il server non risponde entro 90 secondi",
+   "modulo_server": true,
+   "esito": "NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)",
+   "pagina_server": {
+    "status": 403,
+    "inizio": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>403</title><link rel=\"icon\" type=\"image/png\" href=\"/fav.png\"><link rel=\"apple-touch-icon\" href=\"/fav.png\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><l"
+   },
+   "api_t": [
+    {
+     "referer": "https://v.vidxgo.co/36475261",
+     "status": 404,
+     "inizio": "{\"error\":\"not found\"}"
+    },
+    {
+     "referer": "https://il-geniodellostreaming.one/",
+     "status": 404,
+     "inizio": "{\"error\":\"not found\"}"
+    }
+   ]
   }
  ],
  "menu_dichiarato": [
@@ -39,12 +55,12 @@
    "voce": "Tutti",
    "azione": "peliculas",
    "problemi": [
-    "tipo undefined, in Kodi appare come cartella: Foto di classe",
-    "tipo undefined, in Kodi appare come cartella: My Crazy Feminist Girlfriend",
+    "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio",
+    "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
     "tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk",
-    "tipo undefined, in Kodi appare come cartella: Greta e le favole vere",
+    "tipo undefined, in Kodi appare come cartella: Salvando Bella",
     "tipo undefined, in Kodi appare come cartella: Il capo perfetto",
-    "tipo undefined, in Kodi appare come cartella: Marcos: un altro mondo è possibile"
+    "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo"
    ],
    "esito": "OK",
    "titoli": 19
@@ -73,11 +89,11 @@
      "voce": "Animazione",
      "azione": "peliculas",
      "problemi": [
+      "tipo undefined, in Kodi appare come cartella: Diario di una schiappa a Natale: Una vacanza da pa",
       "tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo",
       "tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale",
       "tipo undefined, in Kodi appare come cartella: Steps",
       "tipo undefined, in Kodi appare come cartella: Bass X Machina",
-      "tipo undefined, in Kodi appare come cartella: L'isola dei ricordi",
       "tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi"
      ],
      "esito": "OK",
@@ -87,8 +103,8 @@
      "voce": "Avventura",
      "azione": "peliculas",
      "problemi": [
-      "tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale",
       "tipo undefined, in Kodi appare come cartella: 12 12 12",
+      "tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale",
       "tipo undefined, in Kodi appare come cartella: Steps",
       "tipo undefined, in Kodi appare come cartella: Bagarre",
       "tipo undefined, in Kodi appare come cartella: Allen",
@@ -109,12 +125,12 @@
      "voce": "0-9",
      "azione": "peliculas",
      "problemi": [
-      "tipo undefined, in Kodi appare come cartella: Foto di classe",
-      "tipo undefined, in Kodi appare come cartella: My Crazy Feminist Girlfriend",
+      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio",
+      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
       "tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk",
-      "tipo undefined, in Kodi appare come cartella: Greta e le favole vere",
+      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
       "tipo undefined, in Kodi appare come cartella: Il capo perfetto",
-      "tipo undefined, in Kodi appare come cartella: Marcos: un altro mondo è possibile"
+      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo"
      ],
      "esito": "OK",
      "titoli": 19
@@ -123,12 +139,12 @@
      "voce": "A",
      "azione": "peliculas",
      "problemi": [
-      "tipo undefined, in Kodi appare come cartella: Foto di classe",
-      "tipo undefined, in Kodi appare come cartella: My Crazy Feminist Girlfriend",
+      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio",
+      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
       "tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk",
-      "tipo undefined, in Kodi appare come cartella: Greta e le favole vere",
+      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
       "tipo undefined, in Kodi appare come cartella: Il capo perfetto",
-      "tipo undefined, in Kodi appare come cartella: Marcos: un altro mondo è possibile"
+      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo"
      ],
      "esito": "OK",
      "titoli": 19
@@ -137,12 +153,12 @@
      "voce": "B",
      "azione": "peliculas",
      "problemi": [
-      "tipo undefined, in Kodi appare come cartella: Foto di classe",
-      "tipo undefined, in Kodi appare come cartella: My Crazy Feminist Girlfriend",
+      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio",
+      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
       "tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk",
-      "tipo undefined, in Kodi appare come cartella: Greta e le favole vere",
+      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
       "tipo undefined, in Kodi appare come cartella: Il capo perfetto",
-      "tipo undefined, in Kodi appare come cartella: Marcos: un altro mondo è possibile"
+      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo"
      ],
      "esito": "OK",
      "titoli": 19
@@ -174,55 +190,55 @@
   {
    "url": "https://il-geniodellostreaming.one/catalog/all",
    "status": 200,
-   "byte": 38416,
-   "secondi": 0.3,
+   "byte": 38106,
+   "secondi": 0.6,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/film/35891-foto-di-classe-streaming.html",
+   "url": "https://il-geniodellostreaming.one/film/35890-orgoglio-e-pregiudizio-streaming.html",
    "status": 200,
-   "byte": 30559,
-   "secondi": 0.2,
-   "titolo_pagina": "Foto di classe Streaming HD Gratis - ilGenioDelloStreaming",
+   "byte": 30708,
+   "secondi": 0.4,
+   "titolo_pagina": "Orgoglio e pregiudizio Streaming - Serie TV - ilGenioDelloStreaming",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/film/35891-foto-di-classe-streaming.html",
+   "url": "https://il-geniodellostreaming.one/film/35890-orgoglio-e-pregiudizio-streaming.html",
    "status": 200,
-   "byte": 30559,
-   "secondi": 0.4,
-   "titolo_pagina": "Foto di classe Streaming HD Gratis - ilGenioDelloStreaming",
+   "byte": 30708,
+   "secondi": 0.2,
+   "titolo_pagina": "Orgoglio e pregiudizio Streaming - Serie TV - ilGenioDelloStreaming",
    "file": "pagine/03.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/catalog/all",
    "status": 200,
-   "byte": 38416,
-   "secondi": 0.3,
+   "byte": 38106,
+   "secondi": 0.5,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/04.html"
   },
   {
    "url": "https://il-geniodellostreaming.one",
    "status": 200,
-   "byte": 101733,
-   "secondi": 0.3,
+   "byte": 79719,
+   "secondi": 0.2,
    "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
    "file": "pagine/05.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/serie-tv/",
    "status": 200,
-   "byte": 86330,
-   "secondi": 0.2,
+   "byte": 86337,
+   "secondi": 0.5,
    "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming",
    "file": "pagine/06.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/animazione/",
    "status": 200,
-   "byte": 85961,
+   "byte": 86082,
    "secondi": 0.2,
    "titolo_pagina": "Animazione Archivi - ilGenioDelloStreaming",
    "file": "pagine/07.html"
@@ -230,15 +246,15 @@
   {
    "url": "https://il-geniodellostreaming.one/avventura/",
    "status": 200,
-   "byte": 85512,
-   "secondi": 0.3,
+   "byte": 85536,
+   "secondi": 0.2,
    "titolo_pagina": "Avventura Archivi - ilGenioDelloStreaming",
    "file": "pagine/08.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/catalog/all",
    "status": 200,
-   "byte": 38416,
+   "byte": 38106,
    "secondi": 0.3,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/09.html"
@@ -246,32 +262,32 @@
   {
    "url": "https://il-geniodellostreaming.one/catalog/0",
    "status": 200,
-   "byte": 38743,
-   "secondi": 0.6,
+   "byte": 38433,
+   "secondi": 0.3,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/10.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/catalog/a",
    "status": 200,
-   "byte": 38781,
-   "secondi": 0.5,
+   "byte": 37986,
+   "secondi": 0.3,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/11.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/catalog/b",
    "status": 200,
-   "byte": 38779,
-   "secondi": 0.5,
+   "byte": 37984,
+   "secondi": 0.4,
    "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
    "file": "pagine/12.html"
   },
   {
    "url": "https://il-geniodellostreaming.one/serie-tv/",
    "status": 200,
-   "byte": 86330,
-   "secondi": 0.1,
+   "byte": 86337,
+   "secondi": 0.2,
    "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming",
    "file": "pagine/13.html"
   },
@@ -279,10 +295,10 @@
    "url": "https://il-geniodellostreaming.one/?s=avatar",
    "status": 200,
    "byte": 34832,
-   "secondi": 3.9,
+   "secondi": 2.3,
    "titolo_pagina": "Site search &raquo; IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
    "file": "pagine/14.html"
   }
  ],
- "verdetto": "ARRIVA AL VIDEO"
+ "verdetto": "SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)"
 }

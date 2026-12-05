@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 122
+   "voci": 119
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Il grande sogno\"",
+   "passo": "findvideos su \"Harry Potter e l'ordine della fenice\"",
    "esito": "ERRORE",
-   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
+   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 57
+   "titoli": 51
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 17,
+   "sottovoci": 20,
    "figli": [
     {
      "voce": "Viola come il mare - Terza stagione",
@@ -120,13 +120,13 @@
      "titoli": 4
     },
     {
-     "voce": "NCIS - Unità anticrimine 14",
+     "voce": "Il Gattopardo",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 2
     },
     {
-     "voce": "I Simpson",
+     "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -166,22 +166,22 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Beautiful",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
+     "voce": "La promessa",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 7
+    },
+    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
-     "voce": "My Sweet Lie",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
     }
    ]
   },
@@ -207,13 +207,13 @@
      "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 15
     },
     {
-     "voce": "Captain Tsubasa 2",
+     "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 36
+     "titoli": 24
     }
    ]
   },
@@ -230,13 +230,13 @@
      "titoli": 5
     },
     {
-     "voce": "NCIS - Unità anticrimine 14",
+     "voce": "NCIS: Los Angeles 7",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
     },
     {
-     "voce": "NCIS: Los Angeles 7",
+     "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -276,6 +276,12 @@
    "sottovoci": 15,
    "figli": [
     {
+     "voce": "This is me 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
+    {
      "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
@@ -285,13 +291,7 @@
      "voce": "Le Iene presentano: Inside Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
-    },
-    {
-     "voce": "Tu Si Que Vales 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     }
    ]
   },
@@ -308,16 +308,16 @@
      "titoli": 5
     },
     {
+     "voce": "Realpolitik 2026/2027",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
+    {
      "voce": "Caduta libera 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Amici 26",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
     }
    ]
   },
@@ -366,13 +366,13 @@
      "voce": "Lo straordinario mondo di Gumball",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 11
     },
     {
      "voce": "Adventure Time: missioni leggendarie",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 5
     }
    ]
   },
@@ -389,16 +389,16 @@
      "titoli": 10
     },
     {
-     "voce": "Simone",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 20
-    },
-    {
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 7
+    },
+    {
+     "voce": "Simone",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 20
     }
    ]
   },
@@ -412,7 +412,7 @@
      "voce": "Pollyanna",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 30
+     "titoli": 29
     },
     {
      "voce": "C'era una volta... Pollon",

@@ -63,7 +63,7 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 15
+   "titoli": 16
   },
   {
    "voce": "Replay",
@@ -71,6 +71,32 @@
    "esito": "SOTTOMENU",
    "sottovoci": 7,
    "figli": [
+    {
+     "voce": "str16 05 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 25
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 16
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 20
+      }
+     ]
+    },
     {
      "voce": "str15 04 str32",
      "azione": "replayChannels",
@@ -81,19 +107,19 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 3
+       "titoli": 29
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 7
+       "titoli": 38
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 34
       }
      ]
     },
@@ -122,32 +148,6 @@
        "titoli": 31
       }
      ]
-    },
-    {
-     "voce": "str13 02 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 34
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 30
-      }
-     ]
     }
    ]
   },
@@ -167,13 +167,13 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 26
     },
     {
      "voce": "Film in esclusiva",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 32
+     "titoli": 33
     }
    ]
   },
@@ -239,7 +239,7 @@
      "voce": "Intrattenimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Territori e itinerari",
@@ -265,19 +265,19 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
-    },
-    {
-     "voce": "Disabilità e inclusione",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 21
+     "titoli": 24
     },
     {
      "voce": "Docu-serie Original",
      "azione": "peliculas",
      "esito": "OK",
      "titoli": 29
+    },
+    {
+     "voce": "Documentari Original",
+     "azione": "peliculas",
+     "esito": "OK",
+     "titoli": 25
     }
    ]
   },
@@ -285,25 +285,25 @@
    "voce": "Bambini",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 13,
+   "sottovoci": 15,
    "figli": [
     {
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 32
+    },
+    {
+     "voce": "4 Dicembre - Questo l'ho letto io! - Più Libri Più Liberi",
+     "azione": "peliculas",
+     "esito": "OK",
+     "titoli": 36
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
      "titoli": 42
-    },
-    {
-     "voce": "Hello Kids - Da vedere anche in inglese",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 70
     }
    ]
   },
@@ -311,25 +311,25 @@
    "voce": "Teen",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 13,
+   "sottovoci": 14,
    "figli": [
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 37
+     "titoli": 39
     },
     {
-     "voce": "Un mondo di fumetti",
+     "voce": "Dal libro allo schermo",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 47
     },
     {
-     "voce": "Coming of age Stories",
+     "voce": "Se guardi meglio cosa vedi?",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 23
     }
    ]
   },

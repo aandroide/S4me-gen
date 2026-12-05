@@ -9,18 +9,18 @@
   },
   {
    "passo": "lista \"• Serie TV\"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
    "passo": "lista \"•• Ultimi episodi\"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
    "passo": "lista \"•• Generi\"",
-   "esito": "ERRORE",
-   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
  "video": [],
@@ -33,12 +33,12 @@
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv",
-     "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf326f0>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-     "byte": 0,
+     "status": 200,
+     "byte": 28068,
      "titolo_pagina": ""
     }
    ]
@@ -46,12 +46,12 @@
   {
    "voce": "•• Ultimi episodi",
    "azione": "peliculas",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/",
-     "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4cce0>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-     "byte": 0,
+     "status": 200,
+     "byte": 27834,
      "titolo_pagina": ""
     }
    ]
@@ -59,12 +59,12 @@
   {
    "voce": "•• Generi",
    "azione": "genres",
-   "esito": "ERRORE WebErrorException",
+   "esito": "VUOTA",
    "pagine": [
     {
      "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1",
-     "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4d700>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-     "byte": 0,
+     "status": 200,
+     "byte": 27942,
      "titolo_pagina": ""
     }
    ]
@@ -76,8 +76,8 @@
    "pagine": [
     {
      "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/?s=avatar",
-     "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/?s=avatar (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4e420>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-     "byte": 0,
+     "status": 200,
+     "byte": 27792,
      "titolo_pagina": ""
     }
    ]
@@ -87,57 +87,57 @@
  "rete": [
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bef4140>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.1,
+   "status": 200,
+   "byte": 28006,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0c909b50>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.3,
+   "status": 200,
+   "byte": 28094,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/02.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4cf20>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.1,
+   "status": 200,
+   "byte": 27864,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/03.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/category/serie-tv (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf326f0>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.3,
+   "status": 200,
+   "byte": 28068,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/04.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/ultimi-episodi/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4cce0>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.3,
+   "status": 200,
+   "byte": 27834,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/05.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4d700>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.1,
+   "status": 200,
+   "byte": 27942,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/06.html"
   },
   {
    "url": "http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/?s=avatar",
-   "status": "HTTPConnectionPool(host='ww1.serietvu.live', port=80): Max retries exceeded with url: /?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1/?s=avatar (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x72fa0bf4e420>, 'Connection to ww1.serietvu.live timed out. (connect timeout=5)'))",
-   "byte": 0,
-   "secondi": 5.4,
+   "status": 200,
+   "byte": 27792,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/07.html"
   }
