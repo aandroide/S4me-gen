@@ -6,30 +6,33 @@ Canale cineblog001 | indirizzo https://cine-blog01.one
       peliculas | Sub-ITA | https://cineblog001.center/sub-ita/
       genres | Generi | https://cineblog001.center
 == lista "Film"
-   -> 19 voci
-      findvideos | Penny Lane Is Dead | https://cine-blog01.one/cb01-streaming/35904-penny-lane-is-dead-streaming-cb01.html
-      findvideos | Salvando Bella | https://cine-blog01.one/cb01-streaming/35905-salvando-bella-streaming-cb01.html
-      findvideos | Ultimo schiaffo | https://cine-blog01.one/cb01-streaming/35906-ultimo-schiaffo-streaming-cb01.html
-      findvideos | Diario di una schiappa a Natale: Una vacanza da panico | https://cine-blog01.one/cb01-streaming/35898-diario-di-una-schiappa-a-natale-una-vacanza-da-panico-s
-== findvideos su "Penny Lane Is Dead"
-   -> 2 voci
-      play | Penny Lane Is Dead | https://v.vidxgo.co/35670732
-      add_pelicula_to_library | txt30161 %s | https://cine-blog01.one/cb01-streaming/35904-penny-lane-is-dead-streaming-cb01.html
-== risoluzione vidxgo https://v.vidxgo.co/35670732
-   -> VIDEO OK m3u8 200 
+   -> 0 voci
+== lista "Serie TV"
+   -> 0 voci
+== lista "Sub-ITA"
+   -> 0 voci
+Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (4)
     top | ('Film', ['/film/', 'peliculas', ''])
     top | ('Serie TV', ['/serie-tv/', 'peliculas', ''])
     top | ('Sub-ITA', ['/sub-ita/', 'peliculas', ''])
     top | ('Generi', ['', 'genres', ''])
 == controllo di tutte le sezioni
-   SEZIONE Film -> OK 18 
-   SEZIONE Serie TV -> OK 18 
-   SEZIONE Sub-ITA -> OK 18 
-   SEZIONE Azione -> OK 14 
-   SEZIONE Animazione -> OK 15 
-   SEZIONE Avventura -> OK 17 
-   SEZIONE Generi -> SOTTOMENU  
-   SEZIONE txt70741 … -> OK 10 
-SEZIONI: 5 ok su 5
-VERDETTO: ARRIVA AL VIDEO
+   SEZIONE Film -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/film/', 'status': 200, 'byte': 141450, 'titolo_pagina': 'CineBlog01-CB01 Film in Altadefinizione'}
+   SEZIONE Serie TV -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/serie-tv/', 'status': 200, 'byte': 145843, 'titolo_pagina': 'Serie TV in Streaming Gratis - CB01 - CINEBLOG01'}
+   SEZIONE Sub-ITA -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/sub-ita/', 'status': 404, 'byte': 36444, 'titolo_pagina': 'Pagina non trovata'}
+   SEZIONE >> Pagina successiva << -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=Avengers%3A+Endgame', 'status': 200, 'byte': 112885, 'titolo_pagina': 'Ricerca: Avengers: Endgame - CineBlog01'}
+   SEZIONE Azione -> SOTTOMENU SENZA TITOLI   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=Avengers%3A+Doomsday', 'status': 200, 'byte': 114845, 'titolo_pagina': 'Ricerca: Avengers: Doomsday - CineBlog01'}
+   SEZIONE >> Pagina successiva << -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=Super+Mario+Galaxy+-+Il+film', 'status': 200, 'byte': 190416, 'titolo_pagina': 'Ricerca: Super Mario Galaxy - Il film - CineBlog01'}
+   SEZIONE Animazione -> SOTTOMENU SENZA TITOLI   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=La+citt%C3%A0+incantata', 'status': 200, 'byte': 193496, 'titolo_pagina': 'Ricerca: La città incantata - CineBlog01'}
+   SEZIONE >> Pagina successiva << -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=The+Avengers', 'status': 200, 'byte': 107506, 'titolo_pagina': 'Ricerca: The Avengers - CineBlog01'}
+   SEZIONE Avventura -> SOTTOMENU SENZA TITOLI   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=Spider-Man%3A+Brand+New+Day', 'status': 200, 'byte': 188525, 'titolo_pagina': 'Ricerca: Spider-Man: Brand New Day - CineBlog01'}
+   SEZIONE Generi -> SOTTOMENU SENZA TITOLI   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=Avengers%3A+Doomsday', 'status': 200, 'byte': 114845, 'titolo_pagina': 'Ricerca: Avengers: Doomsday - CineBlog01'}
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://cineblog001.center/index.php?do=search&subaction=search&story=avatar', 'status': 200, 'byte': 95027, 'titolo_pagina': 'Ricerca: avatar - CineBlog01'}
+SEZIONI: 0 ok su 5
+   SEZIONE SENZA TITOLI: Film | VUOTA
+   SEZIONE SENZA TITOLI: Serie TV | VUOTA
+   SEZIONE SENZA TITOLI: Sub-ITA | VUOTA
+   SEZIONE SENZA TITOLI: Generi | SOTTOMENU SENZA TITOLI
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA A: lista "Film"

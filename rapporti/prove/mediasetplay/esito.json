@@ -23,7 +23,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Harry Potter e l'ordine della fenice\"",
+   "passo": "findvideos su \"Miracoli a Natale\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Mamma ho perso l'aereo\"",
+   "passo": "findvideos su \"Harry Potter e l'ordine della fenice\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 51
+   "titoli": 53
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 20,
+   "sottovoci": 19,
    "figli": [
     {
      "voce": "Viola come il mare - Terza stagione",
@@ -120,16 +120,16 @@
      "titoli": 4
     },
     {
-     "voce": "Il Gattopardo",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
-    },
-    {
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
+    },
+    {
+     "voce": "Il Gattopardo",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     }
    ]
   },
@@ -140,16 +140,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "My Sweet Lie",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "My Sweet Lie",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
     },
     {
      "voce": "Segreti di famiglia 3",
@@ -166,16 +166,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Beautiful",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
-    },
-    {
      "voce": "La promessa",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 7
+    },
+    {
+     "voce": "Forbidden Fruit 4",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     },
     {
      "voce": "Tutto per la mia famiglia 2",
@@ -204,16 +204,16 @@
      "titoli": 2
     },
     {
-     "voce": "Dragon Ball GT",
+     "voce": "Captain Tsubasa 2",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 15
+     "titoli": 36
     },
     {
      "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 23
     }
    ]
   },
@@ -224,13 +224,13 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "I Simpson",
+     "voce": "Il Gattopardo",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 2
     },
     {
-     "voce": "NCIS: Los Angeles 7",
+     "voce": "I Simpson",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -250,22 +250,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
     },
     {
-     "voce": "My Sweet Lie",
+     "voce": "Forbidden Fruit 4",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 4
+    },
+    {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     }
    ]
   },
@@ -282,16 +282,16 @@
      "titoli": 2
     },
     {
-     "voce": "Grande Fratello VIP - Autunno 2026",
+     "voce": "Tu Si Que Vales 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
     },
     {
-     "voce": "Le Iene presentano: Inside Autunno 2026",
+     "voce": "Grande Fratello VIP - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 6
     }
    ]
   },
@@ -328,6 +328,12 @@
    "sottovoci": 100,
    "figli": [
     {
+     "voce": "Tu Si Que Vales 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
@@ -338,12 +344,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
-    },
-    {
-     "voce": "Grande Fratello VIP - Autunno 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
     }
    ]
   },
@@ -357,19 +357,19 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Lo straordinario mondo di Gumball",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 9
+    },
+    {
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
     },
     {
-     "voce": "Lo straordinario mondo di Gumball",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 11
-    },
-    {
-     "voce": "Adventure Time: missioni leggendarie",
+     "voce": "Looney Tunes Cartoons",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -392,7 +392,7 @@
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 6
     },
     {
      "voce": "Simone",
@@ -409,16 +409,16 @@
    "sottovoci": 8,
    "figli": [
     {
-     "voce": "Pollyanna",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 29
-    },
-    {
      "voce": "C'era una volta... Pollon",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 51
+    },
+    {
+     "voce": "Pollyanna",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 29
     },
     {
      "voce": "Holly e Benji Forever",
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 14
+   "titoli": 16
   },
   {
    "voce": "•• Documentari più visti",
@@ -450,19 +450,19 @@
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 10
     },
     {
-     "voce": "Enigmi alieni 9",
+     "voce": "Al confine della realtà - I casi italiani",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 1
     },
     {
-     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
+     "voce": "Lo sapevi che? 2024",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 25
     }
    ]
   },

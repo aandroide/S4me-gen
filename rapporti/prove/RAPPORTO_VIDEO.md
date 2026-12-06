@@ -1,8 +1,8 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 15, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 38, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 14, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 39, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (15)
+## ARRIVA AL VIDEO (14)
 
 ### altadefinizione01
 Sito: https://altadefinizione-01.ws | verdetto: ARRIVA AL VIDEO
@@ -27,10 +27,6 @@ Sito: https://www.animeworld.ac | verdetto: ARRIVA AL VIDEO
 
 ### casacinema
 Sito: https://casa-cinema.best | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
-
-### cineblog001
-Sito: https://cine-blog01.one | verdetto: ARRIVA AL VIDEO
 - server vidxgo: VIDEO OK m3u8 200
 
 ### cinetecadibologna
@@ -63,12 +59,15 @@ Sito: https://tanti-film.blog | verdetto: ARRIVA AL VIDEO
 
 ### toonitalia
 Sito: https://toonitalia.xyz | verdetto: ARRIVA AL VIDEO
+- passo "findvideos su "001 - Un piccolo grande detective"": VUOTO 
 - server voe: VIDEO OK m3u8 200
 
 ## SI FERMA AL SERVER O AL VIDEO (3)
 
 ### cineblog01
 Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
+- passo "findvideos su "NEW INFO: Come accedere al sito"": VUOTO 
+- server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 
 ### hd4me
@@ -79,7 +78,7 @@ Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RI
 Sito: https://il-geniodellostreaming.one | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
 - server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
 
-## SI FERMA PRIMA DEL VIDEO (38)
+## SI FERMA PRIMA DEL VIDEO (39)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -87,10 +86,8 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista "Most Popular "
-- passo "lista "Most Popular "": VUOTO 
-- passo "lista ""Navidad Suave" — Musica Navideña, elega"": VUOTO 
-- passo "lista "Channel of the Day: "Born on MTV '80s" "": VUOTO 
+Sito:  | verdetto: SI FERMA A: lista ""One Song Radio: Do You Hear What I Hear"
+- passo "lista ""One Song Radio: Do You Hear What I Hear"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -135,6 +132,12 @@ Sito: https://cb01new.one | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• Genere"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 - passo "lista "•• Per Lettera"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 
+### cineblog001
+Sito: https://cine-blog01.one | verdetto: SI FERMA A: lista "Film"
+- passo "lista "Film"": VUOTO 
+- passo "lista "Serie TV"": VUOTO 
+- passo "lista "Sub-ITA"": VUOTO 
+
 ### cinemalibero
 Sito: https://cinemalibero.cafe | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Film"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
@@ -154,10 +157,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - 3.33 "
-- passo "findvideos su "1x01 - 3.33 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/yf3ioz6c 
+Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Ritorno "
+- passo "findvideos su "1x01 - Ritorno "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/vvvp4qmwulbr 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
-- passo "findvideos su "1x01 - 3.33 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/yf3ioz6c 
+- passo "findvideos su "1x01 - Ritorno "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/vvvp4qmwulbr 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
@@ -217,8 +220,8 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
 - passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Miracoli a Natale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Harry Potter e l'ordine della fenice"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Mamma ho perso l'aereo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "
