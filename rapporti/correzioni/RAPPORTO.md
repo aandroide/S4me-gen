@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 4, CORRETTO IN PARTE 1, ROTTO 8, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 4, CORRETTO IN PARTE 1, ROTTO 6, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 22, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
 
 ## CORRETTO (4)
 
@@ -56,38 +56,21 @@ Sito: http://cinestore.cinetecadibologna.it
 - file corretto scritto in rapporti/correzioni/cinetecadibologna: 3 pagine su 4 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 
-## ROTTO (8)
-
-### 1337x
-Sito: https://1337x.to
-- indirizzo scritto nel canale: https://1337x.to
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- ROTTO: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/1337x/pagina_peliculas_movie_lib_sort_all_it_popularity_desc_al.html
--   nessuna regex sostitutiva trovata automaticamente in /movie-lib-sort/all/it/popularity/desc/all/1/
-- OK: peliculas /movie-library/1/ | 25 risultati
-
-### accuradio
-Sito: https://www.accuradio.com
-- indirizzo scritto nel canale: https://www.accuradio.com
-- ROTTO: peliculas / | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html
--   nessuna regex sostitutiva trovata automaticamente in /
+## ROTTO (6)
 
 ### cineblog001
 Sito: https://cine-blog01.one
 - ROTTO: peliculas /film/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html
--   regex proposta: 70 titoli su 51 card
+-   regex proposta: 48 titoli su 48 card
 -   non applicata al file: regex dinamica
 - ROTTO: peliculas /serie-tv/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html
--   regex proposta: 70 titoli su 51 card
+-   regex proposta: 48 titoli su 48 card
 -   non applicata al file: regex dinamica
 - ROTTO: peliculas /sub-ita/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html
--   regex proposta: 70 titoli su 51 card
--   non applicata al file: regex dinamica
+-   nessuna regex sostitutiva trovata automaticamente in /sub-ita/
 
 ### dreamsub
 Sito: https://www.animeworld.ac
@@ -112,7 +95,7 @@ Sito: https://www.animeworld.ac
 Sito: https://guardaseriex.bid
 - ROTTO: peliculas /animazione/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html
--   regex proposta: 1030 titoli su 335 card | gruppi persi: episode, title2
+-   regex proposta: 1029 titoli su 335 card | gruppi persi: episode, title2
 -   non applicata al file: la funzione ha piu varianti di regex
 - peliculas /aggiornamento-episodi/: pagina non scaricata (HTTP 404)
 
@@ -161,16 +144,16 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27583 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27553 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5634 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5662 byte): non e un cambio di struttura
-- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5655 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5658 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5674 byte): non e un cambio di struttura
+- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5667 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (9)
 
@@ -235,7 +218,19 @@ Sito: https://streamingita.homes
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (20)
+## OK (22)
+
+### 1337x
+Sito: https://1337x.to
+- indirizzo scritto nel canale: https://1337x.to
+- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
+- OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati
+- OK: peliculas /movie-library/1/ | 25 risultati
+
+### accuradio
+Sito: https://www.accuradio.com
+- indirizzo scritto nel canale: https://www.accuradio.com
+- OK: peliculas / | 48 risultati
 
 ### altadefinizione01
 Sito: https://altadefinizione-01.ws
@@ -263,7 +258,7 @@ Sito: https://www.animesaturn.net
 Sito: https://www.animeworld.ac
 - OK: peliculas /filter?sort= | 40 risultati
 - OK: peliculas /ongoing | 40 risultati
-- OK: peliculas /updated | 79 risultati
+- OK: peliculas /updated | 78 risultati
 - OK: peliculas /newest | 40 risultati
 
 ### bt4g
@@ -285,7 +280,7 @@ Sito: https://eurostream.beer
 - il sito reindirizza a un altro indirizzo: https://eurostream.buzz (in channels.json c'e https://eurostream.beer)
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
 - riga per channels.json: "eurostreaming": "https://eurostream.buzz",
@@ -357,7 +352,7 @@ Sito: https://streamingcommunityz.racing
 - OK: Archivio per nome | 60 titoli in props.titles
 - OK: Ricerca | 60 titoli in props.titles
 - OK: Generi | 20 titoli in props.genres
-- OK: serie di esempio /it/titles/66720-empress-of-flames | 1 stagioni, 6 episodi nella prima
+- OK: serie di esempio /it/titles/66745-la-sacra-reliquia | 1 stagioni, 1 episodi nella prima
 
 ### thepiratebay
 Sito: https://apibay.org
