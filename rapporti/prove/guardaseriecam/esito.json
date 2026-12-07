@@ -9,30 +9,21 @@
   },
   {
    "passo": "lista \"• Serie TV\"",
-   "esito": "OK",
-   "voci": 19
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "episodios su \"Silent Night\"",
-   "esito": "OK",
-   "voci": 6
+   "passo": "lista \"•• Popolari\"",
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "findvideos su \"1x01 - Episodio 1\"",
-   "esito": "OK",
-   "voci": 1
+   "passo": "lista \"•• Generi\"",
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
- "video": [
-  {
-   "server": "vidxgo",
-   "url": "https://v.vidxgo.co/38961437/1/1",
-   "tipo": "film",
-   "finale": "http://127.0.0.1:42539/hls/tv/38961437/1/1/master.m3u8",
-   "esito": "VIDEO OK",
-   "dettaglio": "m3u8 200"
-  }
- ],
+ "video": [],
  "menu_dichiarato": [
   "tvshow | '/serietv-streaming'",
   "tvshow | ('Popolari', ['/serietv-popolari/', 'peliculas', ''])",
@@ -42,184 +33,114 @@
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 18
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://guardaseriex.bid/serietv-streaming",
+     "status": 200,
+     "byte": 142115,
+     "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie"
+    }
+   ]
   },
   {
    "voce": "•• Popolari",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 257
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://guardaseriex.bid/serietv-popolari/",
+     "status": 404,
+     "byte": 17255,
+     "titolo_pagina": "Pagina non trovata"
+    }
+   ]
   },
   {
    "voce": "•• Generi",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 33,
-   "figli": [
+   "esito": "VUOTA",
+   "pagine": [
     {
-     "voce": "Biografico",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 132
-    },
-    {
-     "voce": "Commedia",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 1583
-    },
-    {
-     "voce": "Crime",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 877
+     "url": "https://guardaseriex.bid/serietv-streaming",
+     "status": 200,
+     "byte": 142115,
+     "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie"
     }
    ]
   },
   {
    "voce": "•• txt70741 Serie TV…",
    "azione": "search",
-   "esito": "OK",
-   "titoli": 4
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 37214,
+     "titolo_pagina": "Ricerca: avatar - Guardaserie"
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "4 ok su 4",
+ "sezioni_riepilogo": "0 ok su 4",
  "rete": [
   {
    "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 100623,
-   "secondi": 0.5,
-   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
+   "byte": 142115,
+   "secondi": 0.6,
+   "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://guardaseriex.bid/crime/5899-silent-night-streaming.html",
-   "status": 200,
-   "byte": 65801,
-   "secondi": 0.3,
-   "titolo_pagina": "Silent Night streaming - Guardaserie",
+   "url": "https://guardaseriex.bid/serietv-popolari/",
+   "status": 404,
+   "byte": 17255,
+   "secondi": 0.8,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/genre/tv/list?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 495,
-   "secondi": 0.1,
-   "titolo_pagina": "",
+   "byte": 142115,
+   "secondi": 0.6,
+   "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/find/tt38961437?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 1191,
-   "secondi": 0.1,
-   "titolo_pagina": "",
+   "byte": 142115,
+   "secondi": 0.6,
+   "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/305245/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 183,
-   "secondi": 0.1,
-   "titolo_pagina": "",
+   "url": "https://guardaseriex.bid/serietv-popolari/",
+   "status": 404,
+   "byte": 17255,
+   "secondi": 0.4,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/tv/305245?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=images,videos,external_ids,credits&include_image_language=it,en,null",
-   "status": 200,
-   "byte": 11972,
-   "secondi": 0.2,
-   "titolo_pagina": "",
-   "file": "pagine/06.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/305245/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 183,
-   "secondi": 0.1,
-   "titolo_pagina": "",
-   "file": "pagine/07.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/305245?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 2832,
-   "secondi": 0.2,
-   "titolo_pagina": "",
-   "file": "pagine/08.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/305245/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 6175,
-   "secondi": 0.1,
-   "titolo_pagina": "",
-   "file": "pagine/09.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/305245/season/1?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it&append_to_response=videos,images,credits,external_ids&include_image_language=it,en,null",
-   "status": 200,
-   "byte": 12218,
-   "secondi": 0.1,
-   "titolo_pagina": "",
-   "file": "pagine/10.html"
-  },
-  {
    "url": "https://guardaseriex.bid/serietv-streaming",
    "status": 200,
-   "byte": 100623,
-   "secondi": 0.7,
-   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
-   "file": "pagine/11.html"
-  },
-  {
-   "url": "https://guardaseriex.bid/serietv-popolari/",
-   "status": 200,
-   "byte": 402767,
-   "secondi": 1.1,
-   "titolo_pagina": "Serie tv Popolari in Italia - Guardaserie",
-   "file": "pagine/12.html"
-  },
-  {
-   "url": "https://guardaseriex.bid/serietv-streaming",
-   "status": 200,
-   "byte": 100623,
-   "secondi": 0.4,
-   "titolo_pagina": "Lista completa Serie tv Streaming - Guardaserie",
-   "file": "pagine/13.html"
-  },
-  {
-   "url": "https://guardaseriex.bid/biografico/",
-   "status": 200,
-   "byte": 218580,
-   "secondi": 1.1,
-   "titolo_pagina": "Biografico streaming | Guardaserie",
-   "file": "pagine/14.html"
-  },
-  {
-   "url": "https://guardaseriex.bid/commedia/",
-   "status": 200,
-   "byte": 2268685,
-   "secondi": 3.8,
-   "titolo_pagina": "Commedia streaming | Guardaserie",
-   "file": "pagine/15.html"
-  },
-  {
-   "url": "https://guardaseriex.bid/crime/",
-   "status": 200,
-   "byte": 1264484,
+   "byte": 142115,
    "secondi": 0.6,
-   "titolo_pagina": "Crime streaming | Guardaserie"
+   "titolo_pagina": "Esplora tutte le serie TV in streaming ITA | Guardaserie",
+   "file": "pagine/06.html"
   },
   {
    "url": "https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search",
    "status": 200,
-   "byte": 38187,
-   "secondi": 0.5,
-   "titolo_pagina": "Site search &raquo; Guardaserie - Serie TV Streaming Complete GRATIS"
+   "byte": 37214,
+   "secondi": 0.8,
+   "titolo_pagina": "Ricerca: avatar - Guardaserie",
+   "file": "pagine/07.html"
   }
  ],
- "verdetto": "ARRIVA AL VIDEO"
+ "verdetto": "SI FERMA A: lista \"• Serie TV\""
 }

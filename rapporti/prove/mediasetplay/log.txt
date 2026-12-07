@@ -8,9 +8,9 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
 == lista "•• Tutti i Film"
    -> 119 voci
       findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
+      findvideos | The plane | https://mediasetinfinity.mediaset.it/movie/theplane/the-plane_F312217901000102
       findvideos | Free fall - Caduta libera | https://mediasetinfinity.mediaset.it/movie/freefallcadutalibera/free-fall-caduta-libera_F30933750100
       findvideos | Cash out 2: high rollers | https://mediasetinfinity.mediaset.it/movie/cashout2highrollers/cash-out-2-high-rollers_F312802401000
-      findvideos | Transformers - Il risveglio | https://mediasetinfinity.mediaset.it/movie/transformersilrisveglio/transformers-il-risveglio_F312514
 == findvideos su "Red"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -25,12 +25,12 @@ Traceback (most recent call last):
 KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
-   -> 21 voci
-      findvideos | Miracoli a Natale | https://mediasetinfinity.mediaset.it/movie/miracolianatale/miracoli-a-natale_F309713301000102
-      findvideos | Colombo: sulle tracce dell'assassino | https://mediasetinfinity.mediaset.it/movie/colombosulletraccedellassassino/colombo-sulle-tracce-dell
-      findvideos | Crazy, stupid, love | https://mediasetinfinity.mediaset.it/movie/crazystupidlove/crazy-stupid-love_F303731401000102
-      findvideos | The forger  - Il falsario | https://mediasetinfinity.mediaset.it/movie/theforgerilfalsario/the-forger-il-falsario_F3057422010001
-== findvideos su "Miracoli a Natale"
+   -> 20 voci
+      findvideos | Never back down - Mai arrendersi | https://mediasetinfinity.mediaset.it/movie/neverbackdownmaiarrendersi/never-back-down-mai-arrendersi
+      findvideos | Fantozzi 2000 - La clonazione | https://mediasetinfinity.mediaset.it/movie/fantozzi2000laclonazione/fantozzi-2000-la-clonazione_F010
+      findvideos | Training day | https://mediasetinfinity.mediaset.it/movie/trainingday/training-day_F011024201000102
+      findvideos | The plane | https://mediasetinfinity.mediaset.it/movie/theplane/the-plane_F312217901000102
+== findvideos su "Never back down - Mai arrendersi"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -45,11 +45,11 @@ KeyError: 'response'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
-      findvideos | Harry Potter e l'ordine della fenice | https://mediasetinfinity.mediaset.it/movie/harrypotterelordinedellafenice/harry-potter-e-lordine-del
       findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
       findvideos | Mamma ho perso l'aereo | https://mediasetinfinity.mediaset.it/movie/mammahopersolaereo/mamma-ho-perso-laereo_F004384701000103
-      findvideos | Wolfhound | https://mediasetinfinity.mediaset.it/movie/wolfhound/wolfhound_F012878301000101
-== findvideos su "Harry Potter e l'ordine della fenice"
+      findvideos | Harry Potter e l'ordine della fenice | https://mediasetinfinity.mediaset.it/movie/harrypotterelordinedellafenice/harry-potter-e-lordine-del
+      findvideos | Miracoli a Natale | https://mediasetinfinity.mediaset.it/movie/miracolianatale/miracoli-a-natale_F309713301000102
+== findvideos su "Tolo tolo"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -90,46 +90,46 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 40 
    SEZIONE Replay -> OK 20 
-   SEZIONE •• Tutti i Film -> OK 53 
+   SEZIONE •• Tutti i Film -> OK 54 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
    SEZIONE •• Tutte le Serie TV -> OK 6 
    SEZIONE Viola come il mare - Terza stagione -> OK 4 
-   SEZIONE NCIS - Unità anticrimine 14 -> OK 5 
+   SEZIONE NCIS - Unità anticrimine 14 -> OK 4 
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE My Sweet Lie -> OK 5 
    SEZIONE Segreti di famiglia 3 -> OK 5 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
-   SEZIONE La promessa -> OK 7 
-   SEZIONE Forbidden Fruit 4 -> OK 4 
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
+   SEZIONE Forbidden Fruit 4 -> OK 4 
+   SEZIONE Beautiful -> OK 6 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE One Piece 18 -> OK 2 
+   SEZIONE Captain Tsubasa -> OK 22 
    SEZIONE Captain Tsubasa 2 -> OK 36 
-   SEZIONE Captain Tsubasa -> OK 23 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE I Simpson -> OK 5 
-   SEZIONE NCIS - Unità anticrimine 14 -> OK 5 
+   SEZIONE NCIS - Unità anticrimine 14 -> OK 4 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
-   SEZIONE Forbidden Fruit 4 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
+   SEZIONE Forbidden Fruit 4 -> OK 4 
    SEZIONE •• Serie Turche -> SOTTOMENU  
    SEZIONE This is me 2026 -> OK 2 
+   SEZIONE Le Iene presentano: Inside Autunno 2026 -> OK 4 
    SEZIONE Tu Si Que Vales 2026 -> OK 6 
-   SEZIONE Grande Fratello VIP - Autunno 2026 -> OK 6 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
-   SEZIONE La ruota della fortuna 2025/2026 -> OK 5 
-   SEZIONE Realpolitik 2026/2027 -> OK 2 
-   SEZIONE Caduta libera 2026/2027 -> OK 4 
+   SEZIONE OK, il prezzo è giusto! -> OK 2 
+   SEZIONE Verissimo 2026/2027 -> OK 7 
+   SEZIONE Ore 11 -> OK 3 
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
-   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Amici 26 -> OK 10 
+   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Uomini e Donne 2026/2027 -> OK 10 
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Lo straordinario mondo di Gumball -> OK 9 
@@ -138,18 +138,18 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Hey Duggee -> OK 10 
-   SEZIONE Paw Patrol -> OK 6 
-   SEZIONE Simone -> OK 20 
+   SEZIONE Simone -> OK 24 
+   SEZIONE Paw Patrol -> OK 5 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
-   SEZIONE Pollyanna -> OK 29 
+   SEZIONE Pollyanna -> OK 26 
    SEZIONE Holly e Benji Forever -> OK 52 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 16 
+   SEZIONE •• Tutti i Documentari -> OK 15 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Enigmi alieni 5 -> OK 10 
-   SEZIONE Al confine della realtà - I casi italiani -> OK 1 
-   SEZIONE Lo sapevi che? 2024 -> OK 25 
+   SEZIONE L'Egitto dei faraoni: ascesa e caduta di una civiltà -> OK 6 
+   SEZIONE Enigmi alieni 9 -> OK 2 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 

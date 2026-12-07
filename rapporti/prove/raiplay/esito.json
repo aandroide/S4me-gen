@@ -63,7 +63,7 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 16
+   "titoli": 15
   },
   {
    "voce": "Replay",
@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str17 06 str32",
+     "voce": "str11 07 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -87,7 +87,7 @@
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 23
+       "titoli": 21
       },
       {
        "voce": "Rai 3",
@@ -96,6 +96,33 @@
        "pagine": []
       }
      ]
+    },
+    {
+     "voce": "str17 06 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ],
+     "pagine": []
     },
     {
      "voce": "str16 05 str32",
@@ -112,40 +139,14 @@
       {
        "voce": "Rai 2",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 25
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 30
-      }
-     ]
-    },
-    {
-     "voce": "str15 04 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 29
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 38
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 34
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       }
      ]
     }
@@ -167,13 +168,13 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 28
     },
     {
-     "voce": "Film in esclusiva",
+     "voce": "Commedie",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 33
+     "titoli": 22
     }
    ]
   },
@@ -213,7 +214,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 24
     },
     {
      "voce": "Drama",
@@ -291,7 +292,7 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 33
+     "titoli": 34
     },
     {
      "voce": "4 Dicembre - Questo l'ho letto io! - Più Libri Più Liberi",
@@ -343,7 +344,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 26
     },
     {
      "voce": "Il teatro di Eduardo",
@@ -447,7 +448,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.6,
+   "secondi": 0.8,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

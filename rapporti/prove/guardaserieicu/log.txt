@@ -6,29 +6,19 @@ Canale guardaserieicu | indirizzo
       search | •• txt70741 Serie TV… | https://guardaseriex.cyou/serietv-streaming/page/1/
       channel_config | txt60587 %s | 
 == lista "• Serie TV"
-   -> 19 voci
-      episodios | Silent Night | https://guardaseriex.bid/crime/5899-silent-night-streaming.html
-      episodios | Tokyo Revengers | https://guardaseriex.bid/animazione/2679-tokyo-revengers.html
-      episodios | Demons' Crest | https://guardaseriex.bid/animazione/5951-devils-crest-streaming.html
-      episodios | Le bizzarre avventure di JoJo | https://guardaseriex.bid/animazione/4350-le-bizzarre-avventure-di-jojo-streaming.html
-== episodios su "Silent Night"
-   -> 2 voci
-      findvideos | 1x01 | https://guardaseriex.bid/crime/5899-silent-night-streaming.html
-      addToLibrary | Aggiungi alla Videoteca | https://guardaseriex.bid/crime/5899-silent-night-streaming.html
-== findvideos su "1x01"
-   -> 1 voci
-      play | 1x01 | https://v.vidxgo.co/38961437/1/1
-== risoluzione vidxgo https://v.vidxgo.co/38961437/1/1
-   -> VIDEO OK m3u8 200 
+   -> 0 voci
+== lista "•• Generi"
+   -> 0 voci
+Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (2)
     tvshow | '/serietv-streaming/page/1/'
     tvshow | ('Generi', ['/serietv-streaming/page/1/', 'genres', 'genres'])
 == controllo di tutte le sezioni
-   SEZIONE • Serie TV -> OK 18 
-   SEZIONE Biografico -> OK 127 
-   SEZIONE Commedia -> OK 1542 
-   SEZIONE Crime -> OK 858 
-   SEZIONE •• Generi -> SOTTOMENU  
-   SEZIONE •• txt70741 Serie TV… -> OK 4 
-SEZIONI: 3 ok su 3
-VERDETTO: ARRIVA AL VIDEO
+   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.cyou/serietv-streaming/page/1/', 'status': 200, 'byte': 142115, 'titolo_pagina': 'Esplora tutte le serie TV in streaming ITA | Guardaserie'}
+   SEZIONE •• Generi -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.cyou/serietv-streaming/page/1/', 'status': 200, 'byte': 142115, 'titolo_pagina': 'Esplora tutte le serie TV in streaming ITA | Guardaserie'}
+   SEZIONE •• txt70741 Serie TV… -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.cyou/index.php?do=search&subaction=search&story=avatar', 'status': 200, 'byte': 37214, 'titolo_pagina': 'Ricerca: avatar - Guardaserie'}
+SEZIONI: 0 ok su 3
+   SEZIONE SENZA TITOLI: • Serie TV | VUOTA
+   SEZIONE SENZA TITOLI: •• Generi | VUOTA
+   SEZIONE SENZA TITOLI: •• txt70741 Serie TV… | VUOTA
+VERDETTO: SI FERMA A: lista "• Serie TV"

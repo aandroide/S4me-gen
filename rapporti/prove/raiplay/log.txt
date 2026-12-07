@@ -9,8 +9,8 @@ Canale raiplay | indirizzo https://www.raiplay.it
    -> 14 voci
       peliculas | Novità | https://www.raiplay.it/film
       peliculas | Da non perdere | https://www.raiplay.it/film
+      peliculas | Commedie | https://www.raiplay.it/film
       peliculas | Film in esclusiva | https://www.raiplay.it/film
-      peliculas | Dal libro al film | https://www.raiplay.it/film
 == menu su "Generi"
    -> 10 voci
       genres | Film sottotitolati | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
@@ -49,29 +49,29 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Learning {bold}', ['/learning', 'menu', '/tipologia/learning/index.json'])
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 16 
+   SEZIONE Dirette -> OK 15 
    SEZIONE Rai 1 -> OK 22 
-   SEZIONE Rai 2 -> OK 23 
+   SEZIONE Rai 2 -> OK 21 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str17 06 str32 -> SOTTOMENU  
+   SEZIONE str11 07 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str17 06 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Rai 1 -> OK 35 
-   SEZIONE Rai 2 -> OK 25 
-   SEZIONE Rai 3 -> OK 30 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str16 05 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> OK 29 
-   SEZIONE Rai 2 -> OK 38 
-   SEZIONE Rai 3 -> OK 34 
-   SEZIONE str15 04 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
    SEZIONE Novità -> OK 23 
-   SEZIONE Da non perdere -> OK 26 
-   SEZIONE Film in esclusiva -> OK 33 
+   SEZIONE Da non perdere -> OK 28 
+   SEZIONE Commedie -> OK 22 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 26 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie tratte da libri -> OK 25 
    SEZIONE Serie italiane -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 24 
    SEZIONE Drama -> OK 13 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie Internazionali -> SOTTOMENU  
@@ -83,7 +83,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 33 
+   SEZIONE I regali di RaiPlay Bambini -> OK 34 
    SEZIONE 4 Dicembre - Questo l'ho letto io! - Più Libri Più Liberi -> OK 36 
    SEZIONE Popcorn & Slitte -> OK 43 
    SEZIONE Bambini -> SOTTOMENU  
@@ -91,7 +91,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Dal libro allo schermo -> OK 47 
    SEZIONE Se guardi meglio cosa vedi? -> OK 23 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 28 
+   SEZIONE Da non perdere -> OK 26 
    SEZIONE Il teatro di Eduardo -> OK 25 
    SEZIONE Musica classica -> OK 25 
    SEZIONE Musica e Teatro -> SOTTOMENU  

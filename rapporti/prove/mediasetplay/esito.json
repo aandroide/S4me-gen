@@ -20,10 +20,10 @@
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 21
+   "voci": 20
   },
   {
-   "passo": "findvideos su \"Miracoli a Natale\"",
+   "passo": "findvideos su \"Never back down - Mai arrendersi\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Harry Potter e l'ordine della fenice\"",
+   "passo": "findvideos su \"Tolo tolo\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 53
+   "titoli": 54
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 19,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "Viola come il mare - Terza stagione",
@@ -123,7 +123,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 4
     },
     {
      "voce": "Il Gattopardo",
@@ -166,10 +166,10 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "La promessa",
+     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 4
     },
     {
      "voce": "Forbidden Fruit 4",
@@ -178,10 +178,10 @@
      "titoli": 4
     },
     {
-     "voce": "Tutto per la mia famiglia 2",
+     "voce": "Beautiful",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 6
     }
    ]
   },
@@ -204,16 +204,16 @@
      "titoli": 2
     },
     {
+     "voce": "Captain Tsubasa",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 22
+    },
+    {
      "voce": "Captain Tsubasa 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 36
-    },
-    {
-     "voce": "Captain Tsubasa",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 23
     }
    ]
   },
@@ -239,7 +239,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 4
     }
    ]
   },
@@ -256,16 +256,16 @@
      "titoli": 4
     },
     {
-     "voce": "Forbidden Fruit 4",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "Forbidden Fruit 4",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     }
    ]
   },
@@ -282,13 +282,13 @@
      "titoli": 2
     },
     {
-     "voce": "Tu Si Que Vales 2026",
+     "voce": "Le Iene presentano: Inside Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     },
     {
-     "voce": "Grande Fratello VIP - Autunno 2026",
+     "voce": "Tu Si Que Vales 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
@@ -302,22 +302,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "La ruota della fortuna 2025/2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
-     "voce": "Realpolitik 2026/2027",
+     "voce": "OK, il prezzo è giusto!",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
     },
     {
-     "voce": "Caduta libera 2026/2027",
+     "voce": "Verissimo 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 7
+    },
+    {
+     "voce": "Ore 11",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     }
    ]
   },
@@ -328,16 +328,16 @@
    "sottovoci": 100,
    "figli": [
     {
-     "voce": "Tu Si Que Vales 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
-    },
-    {
      "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
+    },
+    {
+     "voce": "Tu Si Que Vales 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
     },
     {
      "voce": "Uomini e Donne 2026/2027",
@@ -380,7 +380,7 @@
    "voce": "•• Kids Cartoonito",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 17,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "Hey Duggee",
@@ -389,16 +389,16 @@
      "titoli": 10
     },
     {
-     "voce": "Paw Patrol",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
-    },
-    {
      "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 20
+     "titoli": 24
+    },
+    {
+     "voce": "Paw Patrol",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
     }
    ]
   },
@@ -406,7 +406,7 @@
    "voce": "•• Kids Evergreen",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 8,
+   "sottovoci": 9,
    "figli": [
     {
      "voce": "C'era una volta... Pollon",
@@ -418,7 +418,7 @@
      "voce": "Pollyanna",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 26
     },
     {
      "voce": "Holly e Benji Forever",
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 16
+   "titoli": 15
   },
   {
    "voce": "•• Documentari più visti",
@@ -453,16 +453,16 @@
      "titoli": 10
     },
     {
-     "voce": "Al confine della realtà - I casi italiani",
+     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 1
+     "titoli": 6
     },
     {
-     "voce": "Lo sapevi che? 2024",
+     "voce": "Enigmi alieni 9",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 2
     }
    ]
   },
