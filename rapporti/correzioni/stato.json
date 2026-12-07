@@ -13,10 +13,12 @@
  },
  {
   "canale": "accuradio",
-  "stato": "OK",
+  "stato": "ROTTO",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "OK: peliculas / | 48 risultati"
+   "ROTTO: peliculas / | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -49,7 +51,7 @@
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
    "il sito reindirizza a un altro indirizzo: https://altadefinizionex.pro (in channels.json c'e https://altadefinizionex.ink)",
    "OK: peliculas /film/ | 30 risultati",
-   "OK: peliculas /serie-tv/ | 30 risultati"
+   "peliculas /serie-tv/: pagina non scaricata (FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds.)"
   ],
   "correzione": false,
   "host": "https://altadefinizionex.ink",
@@ -84,12 +86,9 @@
  },
  {
   "canale": "animesaturn",
-  "stato": "OK",
+  "stato": "IRRAGGIUNGIBILE",
   "dettagli": [
-   "OK: peliculas /az-list | 30 risultati",
-   "OK: peliculas /filter?languages=it | 30 risultati",
-   "OK: peliculas /filter?languages=jp | 30 risultati",
-   "OK: peliculas /filter?sort=best_rated | 30 risultati"
+   "il sito non risponde (tempo scaduto) (https://www.animesaturn.net)"
   ],
   "correzione": false,
   "host": "https://www.animesaturn.net"
@@ -116,12 +115,9 @@
  },
  {
   "canale": "animeworld",
-  "stato": "OK",
+  "stato": "IRRAGGIUNGIBILE",
   "dettagli": [
-   "OK: peliculas /filter?sort= | 40 risultati",
-   "OK: peliculas /ongoing | 40 risultati",
-   "OK: peliculas /updated | 78 risultati",
-   "OK: peliculas /newest | 40 risultati"
+   "il sito non risponde (tempo scaduto) (https://www.animeworld.ac)"
   ],
   "correzione": false,
   "host": "https://www.animeworld.ac"
@@ -149,11 +145,9 @@
  },
  {
   "canale": "casacinema",
-  "stato": "OK",
+  "stato": "IRRAGGIUNGIBILE",
   "dettagli": [
-   "OK: peliculas /film | 16 risultati",
-   "OK: peliculas /serie-tv | 16 risultati",
-   "OK: peliculas /miniserie-tv | 16 risultati"
+   "il sito non risponde (tempo scaduto) (https://casa-cinema.best)"
   ],
   "correzione": false,
   "host": "https://casa-cinema.best"
@@ -173,11 +167,11 @@
   "dettagli": [
    "ROTTO: peliculas /film/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html",
-   "  regex proposta: 48 titoli su 48 card",
+   "  regex proposta: 47 titoli su 47 card",
    "  non applicata al file: regex dinamica",
    "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html",
-   "  regex proposta: 48 titoli su 48 card",
+   "  regex proposta: 48 titoli su 47 card",
    "  non applicata al file: regex dinamica",
    "ROTTO: peliculas /sub-ita/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html",
@@ -192,22 +186,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Salvando Bella",
-      "url": "/cb01-streaming/1476989-salvando-bella",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/3o6YkIcJvncIuEAj1DN1V6IZMBP.jpg",
+      "title": "Ti presento i Fotter",
+      "url": "/cb01-streaming/1400336-ti-presento-i-fotter",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
       "year": "2026"
      },
      {
-      "title": "Penny Lane Is Dead",
-      "url": "/cb01-streaming/1428766-penny-lane-is-dead",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/bg5g4CeHKYLcC0lrNRhbv7mjnD8.jpg",
-      "year": "2026"
+      "title": "Flight Risk - Trappola ad alta quota",
+      "url": "/cb01-streaming/1126166-flight-risk-trappola-ad-alta-quota",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/3CVcD8tyNy6aglsbcoHkhk4KrPK.jpg",
+      "year": "2025"
      },
      {
-      "title": "Ultimo schiaffo",
-      "url": "/cb01-streaming/1558049-ultimo-schiaffo",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/n2sbQqpS0e1C0YpIGdJ0C2CDQIB.jpg",
-      "year": "2026"
+      "title": "Trainwreck: Il sindaco del caos",
+      "url": "/cb01-streaming/1484255-trainwreck-il-sindaco-del-caos",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/wcy6MyKenxvWhxQCkVKdmHCJc9W.jpg",
+      "year": "2025"
      }
     ],
     "perse": []
@@ -218,19 +212,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "Firefly Wedding",
-      "url": "/cb01-streaming/320909-firefly-wedding",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg"
+      "title": "4 matrimoni",
+      "url": "/cb01-streaming/211757-4-matrimoni",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/2P9IqtDXmQGngNIoIb7lA1Kic52.jpg"
      },
      {
-      "title": "Tommy &amp; Tuppence",
-      "url": "/cb01-streaming/318312-tommy-tuppence",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/yotuQ5vEjtLdT3YeYVpmsg8UD6k.jpg"
+      "title": "Na pizza",
+      "url": "/cb01-streaming/254231-na-pizza",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/hTmuDHe1NkJro6rAUUcAFcGdZH.jpg"
      },
      {
-      "title": "La sacra reliquia",
-      "url": "/cb01-streaming/258862-la-sacra-reliquia",
-      "thumb": "https://img.cine-blog01.one/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
+      "title": "Jerry Springer: Fights, Camera, Action",
+      "url": "/cb01-streaming/276292-jerry-springer-fights-camera-action",
+      "thumb": "https://img.cine-blog01.one/t/p/w342/cJWeWljObubFcEQzcXFKqRkmSiA.jpg"
      }
     ],
     "perse": []
@@ -239,21 +233,21 @@
  },
  {
   "canale": "cineblog01",
-  "stato": "TEMPO SCADUTO",
-  "host": "https://cb01official.uno",
-  "correzione": false,
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "il controllo di questo canale ha superato 600 secondi (sito lento o pagina enorme)"
-  ]
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://cb01official.uno)"
+  ],
+  "correzione": false,
+  "host": "https://cb01official.uno"
  },
  {
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5658 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5674 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5667 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5659 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -341,10 +335,7 @@
    "  campione della pagina salvato in rapporti/correzioni/dreamsub/pagina_peliculas_search_typeY_movie.html",
    "  regex proposta: 249 titoli su 228 card | gruppi persi: episode, year",
    "  non applicata al file: la funzione ha piu varianti di regex",
-   "ROTTO: peliculas /search?typeY=oav | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/dreamsub/pagina_peliculas_search_typeY_oav.html",
-   "  regex proposta: 249 titoli su 228 card | gruppi persi: episode, year",
-   "  non applicata al file: la funzione ha piu varianti di regex",
+   "peliculas /search?typeY=oav: pagina non scaricata (il sito non risponde (tempo scaduto))",
    "ROTTO: peliculas /search?typeY=spinoff | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/dreamsub/pagina_peliculas_search_typeY_spinoff.html",
    "  regex proposta: 249 titoli su 228 card | gruppi persi: episode, year",
@@ -359,21 +350,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/QrS4Oe8CYU",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/psyren.3pGZY/Cn9abZaZFZ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      },
      {
-      "url": "/play/ao-ashi-2.RaLLQ/uo0j9M2vuy",
-      "thumb": "https://img.animeworld.ac/locandine/RaLLQ.jpg",
-      "title": "Ao Ashi 2",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/gV7Buqjs6W",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/mission-yozakura-family-2-part-2.tiNG2/WBiRPT8wgj",
-      "thumb": "https://img.animeworld.ac/locandine/tiNG2.jpg",
-      "title": "Mission: Yozakura Family 2 Part 2",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/NsyTidijDy",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      }
     ],
@@ -388,50 +379,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/QrS4Oe8CYU",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/psyren.3pGZY/Cn9abZaZFZ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      },
      {
-      "url": "/play/ao-ashi-2.RaLLQ/uo0j9M2vuy",
-      "thumb": "https://img.animeworld.ac/locandine/RaLLQ.jpg",
-      "title": "Ao Ashi 2",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/gV7Buqjs6W",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/mission-yozakura-family-2-part-2.tiNG2/WBiRPT8wgj",
-      "thumb": "https://img.animeworld.ac/locandine/tiNG2.jpg",
-      "title": "Mission: Yozakura Family 2 Part 2",
-      "lang": null
-     }
-    ],
-    "perse": [
-     "episode",
-     "year"
-    ]
-   },
-   {
-    "funzione": "peliculas",
-    "pagina": "/search?typeY=oav",
-    "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
-    "esempi": [
-     {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/QrS4Oe8CYU",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
-      "lang": null
-     },
-     {
-      "url": "/play/ao-ashi-2.RaLLQ/uo0j9M2vuy",
-      "thumb": "https://img.animeworld.ac/locandine/RaLLQ.jpg",
-      "title": "Ao Ashi 2",
-      "lang": null
-     },
-     {
-      "url": "/play/mission-yozakura-family-2-part-2.tiNG2/WBiRPT8wgj",
-      "thumb": "https://img.animeworld.ac/locandine/tiNG2.jpg",
-      "title": "Mission: Yozakura Family 2 Part 2",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/NsyTidijDy",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      }
     ],
@@ -446,21 +408,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/ace-of-diamond-act-ii-2-part-2.2LM67/QrS4Oe8CYU",
-      "thumb": "https://img.animeworld.ac/locandine/2LM67.png?0",
-      "title": "Ace of Diamond Act II 2 Part 2",
+      "url": "/play/psyren.3pGZY/Cn9abZaZFZ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      },
      {
-      "url": "/play/ao-ashi-2.RaLLQ/uo0j9M2vuy",
-      "thumb": "https://img.animeworld.ac/locandine/RaLLQ.jpg",
-      "title": "Ao Ashi 2",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/gV7Buqjs6W",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/mission-yozakura-family-2-part-2.tiNG2/WBiRPT8wgj",
-      "thumb": "https://img.animeworld.ac/locandine/tiNG2.jpg",
-      "title": "Mission: Yozakura Family 2 Part 2",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/NsyTidijDy",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "lang": null
      }
     ],
@@ -488,50 +450,22 @@
  },
  {
   "canale": "eurostreaming_actor",
-  "stato": "ROTTO",
+  "stato": "CORRETTO IN PARTE",
   "dettagli": [
    "ROTTO: peliculas /animazione/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html",
-   "  regex proposta: 1029 titoli su 335 card | gruppi persi: episode, title2",
-   "  non applicata al file: la funzione ha piu varianti di regex",
-   "peliculas /aggiornamento-episodi/: pagina non scaricata (HTTP 404)"
+   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
+   "ROTTO: peliculas /aggiornamento-episodi/ | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_aggiornamento_episodi.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /aggiornamento-episodi/",
+   "  peliculas: riscritta dai dati incorporati",
+   "file corretto scritto in rapporti/correzioni/eurostreaming_actor: 1 pagine su 2 ora trovano titoli",
+   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
   ],
-  "correzione": false,
+  "correzione": true,
   "host": "https://guardaseriex.bid",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/animazione/",
-    "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<span[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem\\-title(?:\\s[^\"]*)?\")(?=[^>]*class=\"(?:[^\"]*\\s)?text\\-truncate(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
-    "esempi": [
-     {
-      "url": "https://guardaseriex.bid/animazione/2679-tokyo-revengers.html",
-      "thumb": "/uploads/immagini/tt13196080.webp",
-      "year": "2021",
-      "title": "Tokyo Revengers",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/5951-devils-crest-streaming.html",
-      "thumb": "/uploads/immagini/tt41054228.webp",
-      "year": "2026",
-      "title": "Demons&#039; Crest",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/4350-le-bizzarre-avventure-di-jojo-streaming.html",
-      "thumb": "/uploads/immagini/tt2359704.webp",
-      "year": "2012",
-      "title": "Le bizzarre avventure di JoJo",
-      "lang": null
-     }
-    ],
-    "perse": [
-     "episode",
-     "title2"
-    ]
-   }
-  ]
+  "rigenerabile": true
  },
  {
   "canale": "filmpertutti",
@@ -557,43 +491,14 @@
   "dettagli": [
    "ROTTO: peliculas /serietv-streaming | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/guardaseriecam/pagina_peliculas_serietv_streaming.html",
-   "  regex proposta: 18 titoli su 18 card",
+   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
+   "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/guardaseriecam: 1 pagine su 1 ora trovano titoli"
   ],
   "correzione": true,
   "host": "https://guardaseriex.bid",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/serietv-streaming",
-    "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<span[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem\\-title(?:\\s[^\"]*)?\")(?=[^>]*class=\"(?:[^\"]*\\s)?text\\-truncate(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
-    "esempi": [
-     {
-      "url": "https://guardaseriex.bid/crime/5899-silent-night-streaming.html",
-      "thumb": "/uploads/immagini/tt38961437.webp",
-      "year": "2026",
-      "title": "Silent Night",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/2679-tokyo-revengers.html",
-      "thumb": "/uploads/immagini/tt13196080.webp",
-      "year": "2021",
-      "title": "Tokyo Revengers",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/5951-devils-crest-streaming.html",
-      "thumb": "/uploads/immagini/tt41054228.webp",
-      "year": "2026",
-      "title": "Demons&#039; Crest",
-      "lang": null
-     }
-    ],
-    "perse": []
-   }
-  ],
-  "rigenerabile": false
+  "rigenerabile": true
  },
  {
   "canale": "guardaserieclick",
@@ -612,52 +517,15 @@
    "il sito reindirizza a un altro indirizzo: https://guardaseriex.bid (in channels.json c'e https://guardaseriex.cyou)",
    "ROTTO: peliculas /serietv-streaming/page/1/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/guardaserieicu/pagina_peliculas_serietv_streaming_page_1.html",
-   "  regex proposta: 18 titoli su 18 card | gruppi persi: audio, category, duration, plot, rating, thumbnail",
-   "  gruppi non piu presenti nelle card e non essenziali per S4Me: audio, category, duration, plot, rating, thumbnail",
+   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
+   "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/guardaserieicu: 1 pagine su 1 ora trovano titoli"
   ],
   "correzione": true,
   "host": "https://guardaseriex.cyou",
   "nuovo_host": "https://guardaseriex.bid",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/serietv-streaming/page/1/",
-    "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<span[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem(?:\\s[^\"]*)?\")).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?movieItem\\-title(?:\\s[^\"]*)?\")(?=[^>]*class=\"(?:[^\"]*\\s)?text\\-truncate(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
-    "esempi": [
-     {
-      "url": "https://guardaseriex.bid/crime/5899-silent-night-streaming.html",
-      "thumb": "/uploads/immagini/tt38961437.webp",
-      "year": "2026",
-      "title": "Silent Night",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/2679-tokyo-revengers.html",
-      "thumb": "/uploads/immagini/tt13196080.webp",
-      "year": "2021",
-      "title": "Tokyo Revengers",
-      "lang": null
-     },
-     {
-      "url": "https://guardaseriex.bid/animazione/5951-devils-crest-streaming.html",
-      "thumb": "/uploads/immagini/tt41054228.webp",
-      "year": "2026",
-      "title": "Demons&#039; Crest",
-      "lang": null
-     }
-    ],
-    "perse": [
-     "audio",
-     "category",
-     "duration",
-     "plot",
-     "rating",
-     "thumbnail"
-    ]
-   }
-  ],
-  "rigenerabile": false
+  "rigenerabile": true
  },
  {
   "canale": "hd4me",
@@ -737,20 +605,9 @@
  },
  {
   "canale": "italiafilm",
-  "stato": "ROTTO",
+  "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "ROTTO: list /film/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_film.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /film/",
-   "ROTTO: list /cinema/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_cinema.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /cinema/",
-   "ROTTO: list /sub-ita/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_sub_ita.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /sub-ita/",
-   "ROTTO: list /top-del-mese.html | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_top_del_mese_html.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /top-del-mese.html"
+   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1616 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "https://italia-film.lifestyle"
@@ -776,26 +633,28 @@
  },
  {
   "canale": "la7",
-  "stato": "OK",
+  "stato": "NON VERIFICATO",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.la7play.it",
-   "OK: https://www.la7play.it/programmi | html",
-   "OK: https://www.la7play.it/film | html",
-   "OK: https://www.la7play.it/documentari | html",
-   "OK: https://www.la7play.it/tgla7/puntate | html",
-   "OK: https://www.la7play.it/coffee-tech | html",
-   "OK: https://www.la7play.it/ | html",
-   "OK: https://www.la7play.it/dirette/la7-cinema | html",
-   "OK: https://www.la7play.it | html"
+   "home https://www.la7play.it: il sito non risponde (tempo scaduto)",
+   "PROBLEMA: https://www.la7play.it/programmi rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/film rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/documentari rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/tgla7/puntate rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/coffee-tech rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/ rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it/dirette/la7-cinema rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "PROBLEMA: https://www.la7play.it rispondeva e ora no (il sito non risponde (tempo scaduto))",
+   "nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici"
   ],
   "correzione": false,
   "host": "https://www.la7play.it"
  },
  {
   "canale": "lordchannel",
-  "stato": "DOMINIO PARCHEGGIATO",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "la home di https://lordchannel.net sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1938 | titolo: Manutenzione – LC3Remix"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://lordchannel.net)"
   ],
   "correzione": false,
   "host": "https://lordchannel.net"
@@ -895,7 +754,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27553 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27698 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -912,7 +771,7 @@
    "OK: Archivio per nome | 60 titoli in props.titles",
    "OK: Ricerca | 60 titoli in props.titles",
    "OK: Generi | 20 titoli in props.genres",
-   "OK: serie di esempio /it/titles/66745-la-sacra-reliquia | 1 stagioni, 1 episodi nella prima"
+   "OK: serie di esempio /it/titles/66745-la-sacra-reliquia | 1 stagioni, 2 episodi nella prima"
   ],
   "correzione": false,
   "host": "https://streamingcommunityz.racing"
@@ -953,6 +812,7 @@
   "canale": "thepiratebay",
   "stato": "OK",
   "dettagli": [
+   "home https://apibay.org: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds.",
    "OK: https://apibay.org/q.php?q=matrix | json, struttura invariata"
   ],
   "correzione": false,
@@ -960,14 +820,9 @@
  },
  {
   "canale": "toonitalia",
-  "stato": "OK",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "OK: peliculas /category/anime | 400 risultati",
-   "OK: peliculas /anime-ita | 2786 risultati",
-   "attenzione: peliculas /anime-ita, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
-   "OK: peliculas /contatti | 824 risultati",
-   "attenzione: peliculas /contatti, patronNext non trova la pagina successiva (puo essere l'ultima pagina)"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://toonitalia.xyz)"
   ],
   "correzione": false,
   "host": "https://toonitalia.xyz"
