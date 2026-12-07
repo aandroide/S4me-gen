@@ -36,7 +36,9 @@ Ogni canale, resolver o funzione nuova si scrive nello stile del framework. Se e
 + Stream4Me è un addon Kodi di terze parti che estrae da siti web le informazioni richieste (film, serie, episodi, link ai server video) con regole basate sulla struttura dei siti. I siti cambiano spesso: la manutenzione di canali e server è la parte più frequente del lavoro.
 + Id addon: `plugin.video.s4me`. `addon.xml` dichiara il debugger web pdb (`script.module.web-pdb`) e, come opzionali, i metadata scraper TMDb di Kodi. Extension point: plugin video (`default.py`), servizio (`service.py`, avvio a `login|startup`), menu contestuale (`contextmenu.py`).
 + Il repository non ospita né distribuisce contenuti: contiene solo codice che interroga siti di terzi. **Non aggiungere mai contenuti protetti, link diretti a file, chiavi o credenziali.**
-+ Due rami: `master` è la beta, dove si sviluppano e si testano nuove funzionalità e fix; `stable` riceve ogni cambiamento già testato e verificato.
++ Tre rami: `test`, dove arrivano per primi fix e funzionalità; `master`, che è la beta; `stable`, che riceve i cambiamenti già testati e verificati.
++ **Parti sempre dal ramo `test` aggiornato di `stream4me/addon`**, non da un fork che può essere indietro. Se chi chiede ha una versione sua del file, fattela dare prima di modificarlo, altrimenti la consegna cancella il suo lavoro.
++ Conserva i fine riga del file originale (alcuni usano CRLF).
 
 ## Aggiornamenti e distribuzione
 
@@ -45,6 +47,7 @@ S4Me non usa il repository Kodi: ha un updater proprio (`platformcode/updater.py
 + All'avvio di Kodi, e periodicamente (impostazione `addon_update_timer`, ore), l'updater chiede a GitHub l'ultimo commit, scarica le patch dei commit mancanti e le applica ai singoli file. Il commit corrente è tenuto in `last_commit.txt` (non versionato, è in `.gitignore`).
 + Senza `last_commit.txt` (installazione diretta, senza installer) l'addon calcola l'hash di sé stesso (`lib/githash.py`) per capire a che commit si trova; se non ci riesce scarica lo zip da GitHub.
 + L'updater è disattivato in dev mode.
++ L'updater segue il ramo scritto nella variabile `branch` di `platformcode/updater.py`: controllala prima di dire da dove arrivano gli aggiornamenti.
 
 ***Non modificare `platformcode/updater.py`, `lib/githash.py` e la gestione di `last_commit.txt` senza accordo esplicito:*** un errore lì raggiunge tutti gli utenti al primo avvio di Kodi.
 
@@ -55,6 +58,7 @@ S4Me non usa il repository Kodi: ha un updater proprio (`platformcode/updater.py
 + **Qualsiasi attributo aggiuntivo assegnato a un `Item` deve essere serializzabile in JSON** (stringhe, numeri, liste, dizionari). Non mettere oggetti Python arbitrari negli `Item`.
 + I parametri `channel` e `action` decidono cosa eseguire: `channel` è il modulo (in `channels/` o `specials/`), `action` è la funzione da chiamare. Lo smistamento è fatto da `platformcode/launcher.py`, che passa alla funzione anche l'`Item`.
 + Catena tipica: `mainlist` (menu), poi `peliculas`, `genres`, `episodios` (liste), poi `findvideos` (elenco dei server), poi azione `play` (risoluzione del link nel modulo del server).
++ In `launcher.findvideos` con un solo server la riproduzione parte subito, con più server si apre la finestra di scelta, senza server compare la notifica di nessun elemento. Un'azione che deve solo avviare qualcosa, senza mostrare una lista, restituisce `None`.
 
 ## Mappa delle responsabilità
 
@@ -127,6 +131,15 @@ Le verifiche specifiche per canali, server e codice condiviso stanno nelle rispe
 + Non aggiungere test o file di prova al repository senza richiesta esplicita: la suite è generica e copre già ogni canale e server registrato.
 + Le prove di rete si fanno con IP italiano, in locale: non servono proxy a pagamento.
 
+### Prova su un Kodi vero (collauda.py)
+
+`collauda.py` copia il canale nell'S4Me installato sul PC, apre le voci del menu, la pagina successiva e la ricerca, risolve i server e riproduce. Scrive `rapporto.json` con gli errori del log.
+
++ Comando: `python collauda.py <canale> --py <file>`; per un canale nuovo anche `--json <file> --url <sito>`; `--voce` restringe a una voce; `--ripristina` rimette gli originali.
++ Esce con 0 se tutto va, 1 se il canale ha problemi, 2 se la prova non si è potuta eseguire.
++ **Ripara su una copia, prova, leggi il rapporto e ripeti. Dopo 5 tentativi falliti fermati e spiega perché.**
++ Un risultato 0 vale per i campioni provati sul PC: non copre le novità, la videoteca, la ricerca globale né la Fire Stick, e non controlla lo stile del framework.
+
 ## Canali (channels/)
 
 Regole per creare e modificare i canali. Valgono insieme alle regole generali della prima parte.
@@ -150,6 +163,7 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 + Un canale è `channels/<id>.py` più `channels/<id>.json`, più la voce in `channels.json`. Per partire copia `0example.py.txt` e `0example.json.txt` togliendo il suffisso `.txt`. **Dal `.json` va cancellato il blocco di promemoria iniziale fino a "Cancellare fino a qui": se resta, il canale non è visibile.** Rimuovi dal `.py` i commenti e il codice dello scheletro che non servono (lo scheletro contiene segnaposto che non sono Python valido).
 + Il `.json` contiene: `id` (uguale al nome del file), `name`, `active`, `language` (`ita`, `sub-ita`, `eng`), `thumbnail`, `banner`, `categories` (`movie`, `tvshow`, `anime`, `vos`, `documentary`), `settings` (anche vuoto: `[]`) e, se serve, `not_active` (per esempio `["include_in_newest"]` per canali senza novità), `renumber`, `tiny`. Le voci predefinite di impostazioni stanno in `default_channel_settings.json`: nel `.json` del canale lascia solo ciò che devi sovrascrivere.
 + L'icona del canale viene scaricata da raw.githubusercontent.com/Stream4me/media/master/resources/thumb/<nome>.png: se manca, nel log compare un 404.
++ Senza la voce in `channels.json` il canale va in `KeyError` all'avvio.
 + L'URL del sito sta in `channels.json`, non nel codice: `direct` per l'indirizzo finale, `findhost` per i siti che cambiano dominio. Nel canale: `host = config.get_channel_url()`; con `findhost`, definisci `def findhost(url)` che restituisce il dominio corretto e usa `host = config.get_channel_url(findhost)`. Il decoratore `scrape` richiama `findhost` da solo se la pagina non restituisce risultati.
 + Il flag `active` del `.json` decide se il canale è disponibile: **un canale nuovo parte da `false` finché non è testato.**
 + I domini in `channels.json` (`direct`) sono aggiornati ogni giorno da un workflow automatico (`tools/updateDomains.py`). Non modificare a mano i domini senza motivo e aspettati conflitti su questo file. Il workflow elimina la voce di un canale il cui `.json` non esiste più.
@@ -163,6 +177,19 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 + `check(item)`: solo se il sito non distingue film e serie nei risultati.
 + Il modulo deve definire `host` (letto da `support.menu`) e, se serve, `headers` (letto da `support.scrape` quando non passi `headers` tra le variabili).
 + Un canale nuovo deve essere completo e funzionante: menu, liste, ricerca, episodi, aggiunta in videoteca. L'autoplay non è più collegato nei canali: è commentato in `core/support.py`.
+
++ **In `episodios` non impostare `server` sugli episodi:** con l'azione `check` il launcher scambia la lista per link video e riproduce il primo episodio invece di aprire il menu. Il `server` si imposta in `findvideos`.
++ Se il menu usa `contentType` `undefined`, in `peliculas` ricava il tipo con `typeContentDict` e il gruppo `(?P<type>...)`, oppure fissa `item.contentType`: ciò che resta `undefined`, compreso il tasto Successivo, Kodi lo disegna come cartella.
+
+### Liste ed episodi scritti a mano
+
+Quando il decoratore non si può usare, quello che farebbe da solo va fatto nel canale.
+
++ Informazioni episodio da TMDB solo dentro `if config.get_setting('episode_info') and not support.stackCheck(['add_tvshow', 'get_newest'])`.
++ Dopo `set_infoLabels_itemlist` riscrivi il titolo come `1x01 - Titolo`: il core mette il titolo TMDB solo in `infoLabels`.
++ A fine elenco chiama `support.check_trakt(itemlist)` e `support.videolibrary(itemlist, item)`.
++ Il tasto pagina successiva è un Item nuovo come in `support.scrape`, con `support.typo(config.get_localized_string(30992), 'color std bold')`, `thumbnail=support.thumb()` e `contentType` movie o tvshow.
++ Se TMDB ha dato a una serie l'id di un film (o il contrario), prendi l'id giusto dalla pagina del sito.
 
 ### support.menu
 
@@ -198,6 +225,7 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 + Ricerca: prima per `tmdb_id`, `imdb_id`, `tvdb_id`; altrimenti per titolo con anno e, se non trova, ripete senza anno e prende il risultato più simile, anche sbagliato (per esempio Tarzan 1935 diventa Batman 1977). **Nei canali con titoli vecchi o rari controlla il risultato** (difflib, soglia 0.9, contenimento ammesso). Se non somiglia, azzera `infoLabels`, `thumbnail` e `fanart` (`item.fanart = ''`) e tieni i dati del sito.
 + TMDB scrive in `infoLabels`: plot, title, originaltitle, year, genre, rating, thumbnail, fanart, tmdb_id, imdb_id; `tvshowtitle` resta quello passato dal canale; imposta anche `item.thumbnail` e `item.fanart`.
 + La lingua dei metadati segue l'impostazione videoteca (`info_language`), non la lingua di Kodi; se TMDB non ha la trama nella lingua usa quella inglese.
++ **Nessuna richiesta diretta a `api.themoviedb.org` dal canale:** usa `support.tmdb.set_infoLabels_itemlist` o `Tmdb(...).get_list_episodes()`, che hanno cache, limite di richieste e nuovi tentativi.
 + Nei canali JSON senza regex costruisci gli Item nuovi come fa `support.scrape` (`channel`, `action`, `contentType`, `title`, `fulltitle`, `show`, `contentTitle` per i film o `contentSerieName` per le serie, `infoLabels` con `year`, `thumbnail`). Per le voci di titolo non usare `item.clone()` partendo dall'Item del menu, perché eredita attributi sbagliati; per le voci di menu, cartelle, dirette e stagioni `item.clone()` va bene ed è usato in molti canali.
 
 ### Viste e menu
@@ -212,6 +240,7 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 + Le serie si aggiungono alla videoteca con `support.videolibrary(itemlist, item)`, da chiamare nella funzione che elenca gli episodi (o la lista della serie). Con `@support.scrape` si può usare la variabile `addVideolibrary` per controllare la voce Aggiungi alla Videoteca.
 + Le voci Aggiungi alla Videoteca e Scarica non compaiono nella ricerca globale: è normale e va annotato nell'intestazione del canale per i beta tester.
 + In `support.server` i parametri `Videolibrary` e `Download` abilitano le rispettive voci sui link.
++ L'indirizzo del sito è salvato in `library_urls` dentro il `.nfo` e nel campo `url` dei `.json` degli episodi: quando il dominio cambia restano quelli vecchi. I file `.strm` sono generici.
 + Per la videoteca servono Item completi e stabili: `channel`, `action`, `contentType`, e `contentSerieName` per le serie o `contentTitle` per i film, con titolo e anno originali del sito. Per gli episodi servono anche `season` ed `episode`, titolo nel formato 1x01.
 + Le informazioni degli episodi da TMDB vengono richieste dal framework solo se è attiva l'impostazione `episode_info`.
 + Non cambiare `folder` degli Item di serie ed episodi: la videoteca ne dipende.
@@ -220,9 +249,12 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 
 ### Cloudflare e rete
 
-+ Per le richieste usa `core/httptools.py`. Per i siti con protezione usa `lib/cloudscraper` (fork venomous).
++ **Nei canali le richieste passano solo da `core/httptools.py`** (niente `requests`, `cloudscraper` o `urllib.request`): cookie, Cloudflare e timeout sono già lì.
++ Niente thread né `time.sleep` nei canali: Kodi aspetta i thread rimasti prima di far cliccare di nuovo il menu.
 + Per i bypass difficili esistono FlareSolverr e S4Me Assistant (app Android con server HTTP e WebView, con la challenge aperta sul telefono). Non reinventare un altro metodo: riusa quello già integrato.
 + Se i cookie scadono si rifà il bypass. Nelle ricerche multi thread vale il lock globale.
++ In ricerca globale nessuno guarda l'app della verifica: l'attesa deve avere un limite (`global_search_begin`, `global_search_end`, `in_global_search` in `core/s4me_assistant.py`).
++ **Una lista vuota non prova che il canale sia rotto.** Prima di toccare il codice guarda nel log: timeout verso gli IP di Cloudflare possono essere un blocco del provider (in Spagna succede durante le partite).
 
 ### Verifica di un canale
 
@@ -230,6 +262,7 @@ Costruire menu o liste a mano (`itemlist.append(item.clone(...))` o `Item(...)`)
 + Verifica i casi significativi: menu e sottomenu, liste, paginazione, ricerca, serie con più stagioni, episodio singolo, aggiunta in videoteca, link morto o video rimosso, sito non raggiungibile, risposta inattesa.
 + **Verifica che da ogni sito si arrivi fino al video, non solo ai titoli.**
 + Le regex di `scrape` operano sulla pagina normalizzata: testale con `regexDbg`, poi rimuovi le chiamate di debug.
++ Nelle regex non dare per fisso l'ordine degli attributi di un tag e considera le entità nei link (`&amp;`).
 + Con TMDB attivo controlla che non ci siano corrispondenze sbagliate.
 + I canali abilitati nel json dell'addon sono considerati funzionanti su Kodi anche se una prova isolata non li passa.
 + Test automatici: vedi la parte Server video per la descrizione di `tests/run.sh`. Chiedi approvazione prima di eseguirlo.
@@ -266,6 +299,12 @@ Regole per creare e modificare i resolver dei server video. Valgono insieme alle
 + Usa `httptools.downloadpage`, `scrapertools`, `lib.jsunpack` e `support.get_jwplayer_mediaurl` come i server vicini, e il logger di `platformcode`.
 + Gestisci esplicitamente il caso "video rimosso o non disponibile".
 + ***Non memorizzare token, cookie o credenziali nel codice.***
+
++ **`test_video_exists` dice che il video non esiste solo con un 404 o 410 veri.** Timeout, 403, 429 e 503 sono dubbi: restituisci `True` e lascia lavorare `get_video_url`.
++ `test_video_exists` ha sempre un tempo massimo; i thread di un server sono `daemon=True`.
++ Chi usa `cloudscraper` in un server lo crea con `auto_refresh_on_403=False, max_concurrent_requests=16, min_request_interval=0`: con le impostazioni predefinite un 403 può bloccare il thread.
++ Per un flusso HLS metti `hls` nell'etichetta (per esempio `hls [Nome]`): S4Me lo affida a inputstream.adaptive e si può andare avanti e indietro.
++ Con indirizzi a scadenza, al rinnovo aggiorna host, percorso e query, non solo il token, e su 429 aspetta invece di insistere.
 
 ### Riproduzione diretta e DRM
 
@@ -351,3 +390,4 @@ Da confermare; finché non sono chiariti, segui il comportamento del codice circ
 + Promozione da `master` a `stable`: la wiki dice che su `stable` va ogni cambiamento testato e verificato, ma non spiega chi decide né come avviene. Non spostare modifiche su `stable` senza richiesta esplicita.
 + Versioni supportate: `CONTRIBUTING.md` indica Kodi 17.x e 18.x (Python 2); i test girano su Python 3.9 e `addon.xml` non dichiara `xbmc.python`. La regola di compatibilità Python 2 e 3 sopra è quella prudente.
 + Autoplay: `CONTRIBUTING.md` richiede che i canali nuovi supportino l'autoplay, ma nel codice è disattivato.
++ `collauda.py` è provato solo con un Kodi simulato: finché non gira su un Kodi vero, i suoi risultati vanno confermati a mano.
