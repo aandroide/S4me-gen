@@ -1,0 +1,43 @@
+Nessun proxy: il sito vede l'IP del computer che esegue il tool.
+Apro https://guardaseriex.bid
+Voci di menu trovate: 14
+Card trovate nel DOM: 356 | regex sul DOM: 366 | regex sull'html grezzo: 82
+Titoli HTML: 74 | titoli API: 40 | in comune: 2
+I titoli letti dall'HTML non coincidono con quelli della API: scelgo la API.
+Modalita scelta: api
+API elenco: GET https://guardaseriex.bid/api/riga-genere?g=reality&n=40 | lista: items | elementi: 40
+Campi: {"title": "title", "ids": ["href"]}
+Paginazione: non trovata (TODO)
+Campo di ricerca: input[name="q"]
+Url di ricerca: /cerca?q=%s
+Ricerca provata: https://guardaseriex.bid/search?q=matrix | url finale: https://guardaseriex.bid/search?q=matrix | elenco: nessuno | chiamate JSON: []
+Ricerca: nessun campo e nessuna pagina di ricerca riconosciuta.
+Sezione: Titoli | tipo: movie | titoli: 40 | richiesta: https://guardaseriex.bid/api/riga-genere?g=reality&n=40 | cambia: niente
+Sezione: 32900 Morgan Freeman Science Show Streaming | tipo: movie | titoli: 40 | richiesta: https://guardaseriex.bid/api/riga-genere?g=documentario&n=40 | cambia: niente
+Sezione: Esplora Film e serie TV | tipo: movie | titoli: 60 | richiesta: https://guardaseriex.bid/api/titoli?quale=discover&t=&q=&g=&dal=&al=&v | cambia: niente
+Pagina senza elenco API: https://guardaseriex.bid/popolari | operazioni GraphQL viste: nessuna | titoli nel DOM: 120
+Pagina senza elenco API: https://guardaseriex.bid/vai/film | operazioni GraphQL viste: nessuna | titoli nel DOM: 0
+Sezione: Animazione Film e serie TV | tipo: movie | titoli: 60 | richiesta: https://guardaseriex.bid/api/titoli?quale=discover&t=&q=&g=animazione& | cambia: niente
+Sezione: Azione e avventura Film e serie TV | tipo: movie | titoli: 60 | richiesta: https://guardaseriex.bid/api/titoli?quale=discover&t=&q=&g=azione-e-av | cambia: niente
+Sezioni trovate: 5
+Apro un film di esempio: https://guardaseriex.bid/serie-tv/60603-oak-island-e-il-tesoro-maledetto-streaming
+Provo a far partire il video...
+Nessun manifest rilevato (iframe e link ai server vanno gestiti da support.server).
+Apro un film di esempio: https://guardaseriex.bid/serie-tv/114695-marvel-studios-legends-streaming
+Provo a far partire il video...
+Nessun manifest rilevato (iframe e link ai server vanno gestiti da support.server).
+Apro un film di esempio: https://guardaseriex.bid/serie-tv/126929-welcome-to-wrexham-streaming
+Provo a far partire il video...
+Nessun manifest rilevato (iframe e link ai server vanno gestiti da support.server).
+FRAMEWORK: 7 punti da controllare (regole in strumenti/REGOLE_FRAMEWORK.md):
+  AVVISO F16 riga 181: except generico in intestazioni_inertia: nasconde errori veri. Cattura solo quelli attesi (rete, decodifica); in search e newest e ammesso
+  AVVISO F16 riga 327: except generico in peliculas: nasconde errori veri. Cattura solo quelli attesi (rete, decodifica); in search e newest e ammesso
+  AVVISO F06 riga 344: il core mette il titolo TMDB solo in infoLabels: negli episodi scritti a mano riscrivi it.title come '1x01 - Titolo' dopo set_infoLabels_itemlist
+  AVVISO F07 riga 344: episodios scritta a mano senza support.check_trakt(itemlist)
+  AVVISO F05 riga 408: manca not support.stackCheck(['add_tvshow', 'get_newest']) accanto a episode_info: aggiungendo in videoteca o cercando le novita parte una chiamata TMDB per episodio
+  AVVISO F16 riga 409: except generico in episodios: nasconde errori veri. Cattura solo quelli attesi (rete, decodifica); in search e newest e ammesso
+  AVVISO F12 riga 416: search senza try/except che ritorna []: un errore blocca la ricerca globale
+INCOMPLETO, da completare a mano: riproduzione (nessun manifest rilevato: findvideos generico con support.server)
+
+File scritti in /home/runner/work/S4me-gen/S4me-gen/rapporti/correzioni/eurostreaming_actor/rigenerato: eurostreaming_actor.py, eurostreaming_actor.json, riga_channels_json.txt
+Da fare a mano: copiare i file in channels/, aggiungere la riga in channels.json (sezione direct), caricare l'icona eurostreaming_actor.png nella repo media.
