@@ -9,41 +9,21 @@
   },
   {
    "passo": "lista \"Tutti \"",
-   "esito": "OK",
-   "voci": 20
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "check su \"La sacra reliquia\"",
-   "esito": "OK",
-   "voci": 1
-  }
- ],
- "video": [
+   "passo": "lista \"•• Generi\"",
+   "esito": "VUOTO",
+   "voci": 0
+  },
   {
-   "server": "vidxgo",
-   "url": "https://v.vidxgo.co/41939482",
-   "tipo": "film",
-   "nota": "il server non risponde entro 90 secondi",
-   "modulo_server": true,
-   "esito": "NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)",
-   "pagina_server": {
-    "status": 403,
-    "inizio": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>403</title><link rel=\"icon\" type=\"image/png\" href=\"/fav.png\"><link rel=\"apple-touch-icon\" href=\"/fav.png\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><l"
-   },
-   "api_t": [
-    {
-     "referer": "https://v.vidxgo.co/41939482",
-     "status": 404,
-     "inizio": "{\"error\":\"not found\"}"
-    },
-    {
-     "referer": "https://il-geniodellostreaming.one/",
-     "status": 404,
-     "inizio": "{\"error\":\"not found\"}"
-    }
-   ]
+   "passo": "lista \"•• Per Lettera\"",
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
+ "video": [],
  "menu_dichiarato": [
   "menu | ('Tutti', ['/catalog/all', 'peliculas', 'template-az', 'undefined'])",
   "menu | ('Generi {submenu}', ['', 'genres', 'genres', 'undefined'])",
@@ -54,122 +34,78 @@
   {
    "voce": "Tutti",
    "azione": "peliculas",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-    "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
-    "tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder",
-    "tipo undefined, in Kodi appare come cartella: Salvando Bella",
-    "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo",
-    "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio"
-   ],
-   "esito": "OK",
-   "titoli": 19
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/catalog/all",
+     "status": 404,
+     "byte": 20961,
+     "titolo_pagina": "Pagina non trovata"
+    },
+    {
+     "url": "https://il-geniodellostreaming.one/catalog/all",
+     "status": 404,
+     "byte": 20961,
+     "titolo_pagina": "Pagina non trovata"
+    }
+   ]
   },
   {
    "voce": "•• Generi",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 41,
-   "figli": [
+   "esito": "VUOTA",
+   "pagine": [
     {
-     "voce": "Serie TV",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-      "tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder",
-      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio",
-      "tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk",
-      "tipo undefined, in Kodi appare come cartella: Il capo perfetto",
-      "tipo undefined, in Kodi appare come cartella: Trinity"
-     ],
-     "esito": "OK",
-     "titoli": 20
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev",
+     "status": 200,
+     "byte": 192381,
+     "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis"
     },
     {
-     "voce": "Animazione",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: Diario di una schiappa a Natale: Una vacanza da pa",
-      "tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo",
-      "tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale",
-      "tipo undefined, in Kodi appare come cartella: Steps",
-      "tipo undefined, in Kodi appare come cartella: Bass X Machina",
-      "tipo undefined, in Kodi appare come cartella: L'isola dei ricordi"
-     ],
-     "esito": "OK",
-     "titoli": 20
-    },
-    {
-     "voce": "Avventura",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-      "tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale",
-      "tipo undefined, in Kodi appare come cartella: 12 12 12",
-      "tipo undefined, in Kodi appare come cartella: Steps",
-      "tipo undefined, in Kodi appare come cartella: Bagarre",
-      "tipo undefined, in Kodi appare come cartella: Allen"
-     ],
-     "esito": "OK",
-     "titoli": 20
+     "url": "https://il-geniodellostreaming.one",
+     "status": 200,
+     "byte": 192381,
+     "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis"
     }
    ]
   },
   {
    "voce": "•• Per Lettera",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 27,
-   "figli": [
+   "esito": "VUOTA",
+   "pagine": [
     {
-     "voce": "0-9",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
-      "tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder",
-      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
-      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo",
-      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio"
-     ],
-     "esito": "OK",
-     "titoli": 19
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/catalog/all",
+     "status": 404,
+     "byte": 20961,
+     "titolo_pagina": "Pagina non trovata"
     },
     {
-     "voce": "A",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
-      "tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder",
-      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
-      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo",
-      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio"
-     ],
-     "esito": "OK",
-     "titoli": 19
-    },
-    {
-     "voce": "B",
-     "azione": "peliculas",
-     "problemi": [
-      "tipo undefined, in Kodi appare come cartella: La sacra reliquia",
-      "tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead",
-      "tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder",
-      "tipo undefined, in Kodi appare come cartella: Salvando Bella",
-      "tipo undefined, in Kodi appare come cartella: Ultimo schiaffo",
-      "tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio"
-     ],
-     "esito": "OK",
-     "titoli": 19
+     "url": "https://il-geniodellostreaming.one/catalog/all",
+     "status": 404,
+     "byte": 20961,
+     "titolo_pagina": "Pagina non trovata"
     }
    ]
   },
   {
    "voce": "Serie Tv",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv/",
+     "status": 200,
+     "byte": 102667,
+     "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming"
+    },
+    {
+     "url": "https://il-geniodellostreaming.one/serie-tv/",
+     "status": 200,
+     "byte": 102667,
+     "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming"
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
@@ -178,127 +114,135 @@
    "pagine": [
     {
      "url": "https://il-geniodellostreaming.one/?s=avatar",
-     "status": 200,
-     "byte": 34832,
-     "titolo_pagina": "Site search &raquo; IlGenioDelloStreaming - Esprimi un Film Streaming Gratis"
+     "status": 403,
+     "byte": 5732,
+     "titolo_pagina": "Just a moment..."
     }
    ]
   }
  ],
- "sezioni_riepilogo": "4 ok su 5",
+ "sezioni_riepilogo": "0 ok su 5",
  "rete": [
   {
-   "url": "https://il-geniodellostreaming.one/catalog/all",
-   "status": 200,
-   "byte": 38190,
-   "secondi": 0.5,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 0.8,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/film/35918-la-sacra-reliquia-streaming.html",
-   "status": 200,
-   "byte": 31082,
-   "secondi": 0.5,
-   "titolo_pagina": "La sacra reliquia Streaming - Serie TV - ilGenioDelloStreaming",
+   "url": "https://il-geniodellostreaming.one/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 1.1,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/film/35918-la-sacra-reliquia-streaming.html",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
    "status": 200,
-   "byte": 31082,
-   "secondi": 0.3,
-   "titolo_pagina": "La sacra reliquia Streaming - Serie TV - ilGenioDelloStreaming",
+   "byte": 192381,
+   "secondi": 0.5,
+   "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
    "file": "pagine/03.html"
-  },
-  {
-   "url": "https://il-geniodellostreaming.one/catalog/all",
-   "status": 200,
-   "byte": 38190,
-   "secondi": 0.7,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
-   "file": "pagine/04.html"
   },
   {
    "url": "https://il-geniodellostreaming.one",
    "status": 200,
-   "byte": 83617,
-   "secondi": 0.7,
+   "byte": 192381,
+   "secondi": 0.8,
    "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
+   "file": "pagine/04.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 0.4,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/serie-tv/",
-   "status": 200,
-   "byte": 86426,
+   "url": "https://il-geniodellostreaming.one/catalog/all",
+   "status": 404,
+   "byte": 20961,
    "secondi": 0.7,
-   "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming",
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/animazione/",
-   "status": 200,
-   "byte": 85590,
-   "secondi": 0.2,
-   "titolo_pagina": "Animazione Archivi - ilGenioDelloStreaming",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 0.3,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/avventura/",
-   "status": 200,
-   "byte": 86126,
-   "secondi": 0.7,
-   "titolo_pagina": "Avventura Archivi - ilGenioDelloStreaming",
+   "url": "https://il-geniodellostreaming.one/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 0.6,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/08.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/catalog/all",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev",
    "status": 200,
-   "byte": 38190,
-   "secondi": 0.7,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
+   "byte": 192381,
+   "secondi": 0.5,
+   "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
    "file": "pagine/09.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/catalog/0",
+   "url": "https://il-geniodellostreaming.one",
    "status": 200,
-   "byte": 38517,
-   "secondi": 0.4,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
+   "byte": 192381,
+   "secondi": 0.8,
+   "titolo_pagina": "IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/catalog/a",
-   "status": 200,
-   "byte": 38070,
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/catalog/all",
+   "status": 404,
+   "byte": 20961,
    "secondi": 0.5,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/catalog/b",
-   "status": 200,
-   "byte": 38553,
-   "secondi": 0.7,
-   "titolo_pagina": "Film A-Z - ilGenioDelloStreaming",
+   "url": "https://il-geniodellostreaming.one/catalog/all",
+   "status": 404,
+   "byte": 20961,
+   "secondi": 0.8,
+   "titolo_pagina": "Pagina non trovata",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/serie-tv/",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv/",
    "status": 200,
-   "byte": 86426,
-   "secondi": 1.0,
+   "byte": 102667,
+   "secondi": 0.9,
    "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming",
    "file": "pagine/13.html"
   },
   {
-   "url": "https://il-geniodellostreaming.one/?s=avatar",
+   "url": "https://il-geniodellostreaming.one/serie-tv/",
    "status": 200,
-   "byte": 34832,
-   "secondi": 2.3,
-   "titolo_pagina": "Site search &raquo; IlGenioDelloStreaming - Esprimi un Film Streaming Gratis",
+   "byte": 102667,
+   "secondi": 1.2,
+   "titolo_pagina": "Serie TV in Streaming Gratis - ilGenioDelloStreaming",
    "file": "pagine/14.html"
+  },
+  {
+   "url": "https://il-geniodellostreaming.one/?s=avatar",
+   "status": 403,
+   "byte": 5732,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/15.html"
   }
  ],
- "verdetto": "SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)"
+ "verdetto": "SI FERMA A: lista \"Tutti \""
 }

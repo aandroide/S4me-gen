@@ -9,30 +9,21 @@
   },
   {
    "passo": "lista \"Generi\"",
-   "esito": "OK",
-   "voci": 40
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "peliculas su \"Prossimamente\"",
-   "esito": "OK",
-   "voci": 26
+   "passo": "lista \"• Film\"",
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "check su \"Penny Lane Is Dead \"",
-   "esito": "OK",
-   "voci": 2
+   "passo": "lista \"• Serie TV\"",
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
- "video": [
-  {
-   "server": "vidxgo",
-   "url": "https://v.vidxgo.co/35670732",
-   "tipo": "film",
-   "finale": "http://127.0.0.1:46429/hls/35670732/master.m3u8",
-   "esito": "VIDEO OK",
-   "dettaglio": "m3u8 200"
-  }
- ],
+ "video": [],
  "menu_dichiarato": [
   "top | ('Generi', ['', 'genres'])",
   "film | '/film'",
@@ -42,436 +33,194 @@
   {
    "voce": "Generi",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 40,
-   "figli": [
+   "esito": "VUOTA",
+   "pagine": [
     {
-     "voce": "Animazione",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 24
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
+     "status": 200,
+     "byte": 100224,
+     "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film"
     },
     {
-     "voce": "Avventura",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 25
-    },
-    {
-     "voce": "Biografico",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 20
+     "url": "https://tanti-film.blog",
+     "status": 200,
+     "byte": 100224,
+     "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film"
     }
    ]
   },
   {
    "voce": "• Film",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film",
+     "status": 200,
+     "byte": 115889,
+     "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm"
+    },
+    {
+     "url": "https://tanti-film.blog/film",
+     "status": 200,
+     "byte": 115889,
+     "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm"
+    }
+   ]
   },
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serie-tv/",
+     "status": 200,
+     "byte": 118048,
+     "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm"
+    },
+    {
+     "url": "https://tanti-film.blog/serie-tv/",
+     "status": 200,
+     "byte": 118048,
+     "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm"
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: Avatar",
-    "tipo undefined, in Kodi appare come cartella: Wizards",
-    "tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi",
-    "tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang",
-    "tipo undefined, in Kodi appare come cartella: L'ultimo dominatore dell'aria",
-    "tipo undefined, in Kodi appare come cartella: Avatar Aang: L’ultimo dominatore dell’aria"
-   ],
-   "esito": "OK",
-   "titoli": 11
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 69643,
+     "titolo_pagina": "Ricerca: avatar - TantiFilm"
+    },
+    {
+     "url": "https://tanti-film.blog/?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 69643,
+     "titolo_pagina": "Ricerca: avatar - TantiFilm"
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "4 ok su 4",
+ "sezioni_riepilogo": "0 ok su 4",
  "rete": [
   {
-   "url": "https://tanti-film.blog",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev",
    "status": 200,
-   "byte": 16378,
-   "secondi": 0.6,
+   "byte": 100224,
+   "secondi": 0.4,
    "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://tanti-film.blog/prossimamente/",
+   "url": "https://tanti-film.blog",
    "status": 200,
-   "byte": 70962,
-   "secondi": 0.6,
-   "titolo_pagina": "Prossimamente al Cinema",
+   "byte": 100224,
+   "secondi": 0.8,
+   "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://tanti-film.blog/guarda/35904-penny-lane-is-dead-streaming-streaming-hd.html",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film",
    "status": 200,
-   "byte": 30773,
-   "secondi": 0.2,
-   "titolo_pagina": "Penny Lane Is Dead (2026) streaming | TantiFILM",
+   "byte": 115889,
+   "secondi": 0.7,
+   "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm",
    "file": "pagine/03.html"
-  },
-  {
-   "url": "https://tanti-film.blog/guarda/35904-penny-lane-is-dead-streaming-streaming-hd.html",
-   "status": 200,
-   "byte": 30773,
-   "secondi": 0.2,
-   "titolo_pagina": "Penny Lane Is Dead (2026) streaming | TantiFILM",
-   "file": "pagine/04.html"
-  },
-  {
-   "url": "https://tanti-film.blog",
-   "status": 200,
-   "byte": 16378,
-   "secondi": 0.6,
-   "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film",
-   "file": "pagine/05.html"
-  },
-  {
-   "url": "https://tanti-film.blog/animazione/",
-   "status": 200,
-   "byte": 71767,
-   "secondi": 0.2,
-   "titolo_pagina": "Animazione guarda Gratis | TantiFILM",
-   "file": "pagine/06.html"
-  },
-  {
-   "url": "https://tanti-film.blog/avventura/",
-   "status": 200,
-   "byte": 71585,
-   "secondi": 0.2,
-   "titolo_pagina": "Avventura guarda Gratis | TantiFILM",
-   "file": "pagine/07.html"
-  },
-  {
-   "url": "https://tanti-film.blog/biografico/",
-   "status": 200,
-   "byte": 69007,
-   "secondi": 0.8,
-   "titolo_pagina": "Biografico guarda Gratis | TantiFILM",
-   "file": "pagine/08.html"
   },
   {
    "url": "https://tanti-film.blog/film",
    "status": 200,
-   "byte": 89248,
-   "secondi": 0.4,
-   "titolo_pagina": "Guarda Tanti Film Streaming in Italiano | TantiFILM Gratis",
-   "file": "pagine/09.html"
+   "byte": 115889,
+   "secondi": 1.0,
+   "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm",
+   "file": "pagine/04.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serie-tv/",
+   "status": 200,
+   "byte": 118048,
+   "secondi": 1.0,
+   "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm",
+   "file": "pagine/05.html"
   },
   {
    "url": "https://tanti-film.blog/serie-tv/",
    "status": 200,
-   "byte": 71828,
-   "secondi": 0.3,
-   "titolo_pagina": "Serie TV in Streaming Gratis - TantiFILM",
+   "byte": 118048,
+   "secondi": 1.3,
+   "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm",
+   "file": "pagine/06.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
+   "status": 200,
+   "byte": 100224,
+   "secondi": 0.4,
+   "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://tanti-film.blog",
+   "status": 200,
+   "byte": 100224,
+   "secondi": 0.7,
+   "titolo_pagina": "TantiFilm (2026) - Guarda Film Streaming con Tanti film",
+   "file": "pagine/08.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film",
+   "status": 200,
+   "byte": 115889,
+   "secondi": 0.5,
+   "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm",
+   "file": "pagine/09.html"
+  },
+  {
+   "url": "https://tanti-film.blog/film",
+   "status": 200,
+   "byte": 115889,
+   "secondi": 0.7,
+   "titolo_pagina": "Tanti Film in Streaming in Italiano - TantiFilm",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/genre/tv/list?api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serie-tv/",
    "status": 200,
-   "byte": 495,
-   "secondi": 0.2,
-   "titolo_pagina": "",
+   "byte": 118048,
+   "secondi": 0.5,
+   "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/find/tt41743360?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://tanti-film.blog/serie-tv/",
    "status": 200,
-   "byte": 632,
-   "secondi": 0.2,
-   "titolo_pagina": ""
+   "byte": 118048,
+   "secondi": 0.8,
+   "titolo_pagina": "Serie TV in Streaming Gratis - TantiFilm",
+   "file": "pagine/12.html"
   },
   {
-   "url": "https://api.themoviedb.org/3/find/tt38811120?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?story=avatar&do=search&subaction=search",
    "status": 200,
-   "byte": 991,
-   "secondi": 0.2,
-   "titolo_pagina": "",
+   "byte": 69643,
+   "secondi": 0.9,
+   "titolo_pagina": "Ricerca: avatar - TantiFilm",
    "file": "pagine/13.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt36951910?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 652,
-   "secondi": 0.2,
-   "titolo_pagina": "",
-   "file": "pagine/14.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt38354557?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 1487,
-   "secondi": 0.3,
-   "titolo_pagina": "",
-   "file": "pagine/15.html"
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt36475261?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 820,
-   "secondi": 0.3,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt37433759?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 663,
-   "secondi": 0.3,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt41939482?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 879,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/341091/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 231,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/310209/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 182,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/294607/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 1526,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/288672/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 1321,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/258862/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 235,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/338930/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 285,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/339424/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 26,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt18224594?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 912,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt50688819?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 1087,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt31844371?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 480,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt39161219?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 788,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt38707741?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 667,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt50940908?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 506,
-   "secondi": 0.5,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/303182/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 335,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt44079238?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 672,
-   "secondi": 0.4,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt41559886?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 645,
-   "secondi": 0.5,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/171802/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 913,
-   "secondi": 0.6,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt31842126?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 1115,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/249565/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 178,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/288120/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 284,
-   "secondi": 0.9,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/318420/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 284,
-   "secondi": 0.9,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt39391133?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 681,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/341164/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 79,
-   "secondi": 1.0,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt37762350?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 1113,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt39312324?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 893,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/338874/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 26,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/297491/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 284,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/333010/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 26,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/340784/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 26,
-   "secondi": 1.3,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/find/tt32375763?external_source=imdb_id&api_key=a1ab8b8669da03637a4b98fa39c39228&language=it",
-   "status": 200,
-   "byte": 726,
-   "secondi": 1.4,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/332839/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 233,
-   "secondi": 1.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/254630/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 2457,
-   "secondi": 0.1,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://api.themoviedb.org/3/tv/340280/content_ratings?api_key=a1ab8b8669da03637a4b98fa39c39228",
-   "status": 200,
-   "byte": 653,
-   "secondi": 1.9,
-   "titolo_pagina": ""
   },
   {
    "url": "https://tanti-film.blog/?story=avatar&do=search&subaction=search",
    "status": 200,
-   "byte": 57026,
-   "secondi": 0.9,
-   "titolo_pagina": "Site search &raquo; TantiFilm (2026) - Guarda Film Streaming con Tanti film"
+   "byte": 69643,
+   "secondi": 1.2,
+   "titolo_pagina": "Ricerca: avatar - TantiFilm",
+   "file": "pagine/14.html"
   }
  ],
- "verdetto": "ARRIVA AL VIDEO"
+ "verdetto": "SI FERMA A: lista \"Generi\""
 }

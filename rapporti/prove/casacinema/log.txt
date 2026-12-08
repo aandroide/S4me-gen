@@ -6,42 +6,27 @@ Canale casacinema | indirizzo https://casa-cinema.best
       peliculas | • Serie TV | https://casa-cinema.best/serie-tv
       peliculas | •• Miniserie | https://casa-cinema.best/miniserie-tv
 == lista "Generi"
-   -> 40 voci
-      peliculas | Animazione | https://casa-cinema.best/animazione/
-      peliculas | Avventura | https://casa-cinema.best/avventura/
-      peliculas | Biografico | https://casa-cinema.best/biografico/
-      peliculas | Commedia | https://casa-cinema.best/commedia/
-== peliculas su "Prossimamente"
-   -> 17 voci
-      findvideos | Hunger Games - L'alba sulla mietitura  | https://casa-cinema.best/gratis/33474-guarda-hunger-games-lalba-sulla-mietitura-streaming-online-ita
-      findvideos | La fine di Oak Street  | https://casa-cinema.best/gratis/34552-guarda-la-fine-di-oak-street-streaming-online-ita.html
-      findvideos | Masters of the Universe | https://casa-cinema.best/gratis/33777-guarda-masters-of-the-universe-streaming-community-online-ita.
-      findvideos | The Rapture  | https://casa-cinema.best/gratis/23739-guarda-the-rapture-streaming-online-ita.html
-== findvideos su "Hunger Games - L'alba sulla mietitura "
-   -> 2 voci
-      play | Hunger Games - L'alba sulla mietitura  | https://v.vidxgo.co/32558705
-      add_pelicula_to_library | txt30161 %s | https://casa-cinema.best/gratis/33474-guarda-hunger-games-lalba-sulla-mietitura-streaming-online-ita
-== risoluzione vidxgo https://v.vidxgo.co/32558705
-   -> VIDEO OK m3u8 200 
+   -> 0 voci
+== lista "• Film"
+   -> 0 voci
+== lista "• Serie TV"
+   -> 0 voci
+Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (4)
     top | ('Generi', ['', 'genres'])
     film | '/film'
     tvshow | '/serie-tv'
     tvshow | ('Miniserie ', ['/miniserie-tv', 'peliculas', ''])
 == controllo di tutte le sezioni
-   SEZIONE Animazione -> OK 16 
-   SEZIONE Avventura -> OK 16 
-   SEZIONE Biografico -> OK 16 
-   SEZIONE Generi -> SOTTOMENU  
-   SEZIONE • Film -> OK 16 
-   SEZIONE • Serie TV -> OK 16 
-   SEZIONE •• Miniserie -> OK 16 
-   SEZIONE txt70741 … -> OK 10 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Wizards
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: L'ultimo dominatore dell'aria
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar Aang: L’ultimo dominatore dell’aria
-SEZIONI: 5 ok su 5
-VERDETTO: ARRIVA AL VIDEO
+   SEZIONE Generi -> VUOTA   | ultima pagina: {'url': 'https://casa-cinema.best', 'status': 200, 'byte': 150594, 'titolo_pagina': 'CasaCinema - Il tuo Cinema Streaming Numero UNO'}
+   SEZIONE • Film -> VUOTA   | ultima pagina: {'url': 'https://casa-cinema.best/film', 'status': 200, 'byte': 136322, 'titolo_pagina': 'Archivio Film in Streaming Gratis - CasaCinema'}
+   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://casa-cinema.best/serie-tv', 'status': 200, 'byte': 138515, 'titolo_pagina': 'Serie TV in Streaming Gratis - CasaCinema'}
+   SEZIONE •• Miniserie -> VUOTA   | ultima pagina: {'url': 'https://casa-cinema.best/miniserie-tv', 'status': 200, 'byte': 138515, 'titolo_pagina': 'Serie TV in Streaming Gratis - CasaCinema'}
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://casa-cinema.best/?story=avatar&do=search&subaction=search', 'status': 200, 'byte': 90051, 'titolo_pagina': 'Ricerca: avatar - CasaCinema'}
+SEZIONI: 0 ok su 5
+   SEZIONE SENZA TITOLI: Generi | VUOTA
+   SEZIONE SENZA TITOLI: • Film | VUOTA
+   SEZIONE SENZA TITOLI: • Serie TV | VUOTA
+   SEZIONE SENZA TITOLI: •• Miniserie | VUOTA
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA A: lista "Generi"

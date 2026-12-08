@@ -6,27 +6,56 @@ Canale eurostreaming_actor | indirizzo https://guardaseriex.bid
       peliculas | • Aggiornamenti | https://guardaseriex.bid/aggiornamento-episodi/
       search | txt70741 … | https://guardaseriex.bid
 == lista "• Serie TV"
-   -> 1 voci
-      peliculas | txt30992 %s > | https://guardaseriex.bid/_next/static/css/ac0086e084adc9c2.css
-   la lista non ha titoli: c e solo la pagina successiva
+Traceback (most recent call last):
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
+    r = f()
+        ^^^
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 166, in <lambda>
+    lista = passo('lista "%s"' % re.sub(r'\[[^\]]*\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/channels/eurostreaming_actor.py", line 317, in peliculas
+    h = httptools.downloadpage(item.url).data
+        ^^^^^^^^^
+NameError: name 'httptools' is not defined
+
 == lista "• Anime"
-   -> 1 voci
-      peliculas | txt30992 %s > | https://guardaseriex.bid/_next/static/css/ac0086e084adc9c2.css
-   la lista non ha titoli: c e solo la pagina successiva
+Traceback (most recent call last):
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
+    r = f()
+        ^^^
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 166, in <lambda>
+    lista = passo('lista "%s"' % re.sub(r'\[[^\]]*\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/channels/eurostreaming_actor.py", line 317, in peliculas
+    h = httptools.downloadpage(item.url).data
+        ^^^^^^^^^
+NameError: name 'httptools' is not defined
+
 == lista "• Aggiornamenti"
-   -> 0 voci
+Traceback (most recent call last):
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
+    r = f()
+        ^^^
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 166, in <lambda>
+    lista = passo('lista "%s"' % re.sub(r'\[[^\]]*\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/channels/eurostreaming_actor.py", line 317, in peliculas
+    h = httptools.downloadpage(item.url).data
+        ^^^^^^^^^
+NameError: name 'httptools' is not defined
+
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (2)
     anime | '/animazione/'
     mix | ('Aggiornamenti {bullet bold} {TV}', ['/aggiornamento-episodi/', 'peliculas', 'newest'])
 == controllo di tutte le sezioni
-   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid', 'status': 200, 'byte': 177511, 'titolo_pagina': 'Guardaserie - Serie TV Streaming Complete GRATIS'}
-   SEZIONE • Anime -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/animazione/', 'status': 200, 'byte': 149117, 'titolo_pagina': 'Serie TV d&#x27;animazione in streaming gratis | Guardaserie'}
-   SEZIONE • Aggiornamenti -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/aggiornamento-episodi/', 'status': 404, 'byte': 17275, 'titolo_pagina': 'Pagina non trovata'}
-   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search', 'status': 200, 'byte': 37214, 'titolo_pagina': 'Ricerca: avatar - Guardaserie'}
+   SEZIONE • Serie TV -> ERRORE NameError
+   SEZIONE • Anime -> ERRORE NameError
+   SEZIONE • Aggiornamenti -> ERRORE NameError
+   SEZIONE txt70741 … -> VUOTA  
 SEZIONI: 0 ok su 4
-   SEZIONE SENZA TITOLI: • Serie TV | VUOTA
-   SEZIONE SENZA TITOLI: • Anime | VUOTA
-   SEZIONE SENZA TITOLI: • Aggiornamenti | VUOTA
+   SEZIONE SENZA TITOLI: • Serie TV | ERRORE NameError
+   SEZIONE SENZA TITOLI: • Anime | ERRORE NameError
+   SEZIONE SENZA TITOLI: • Aggiornamenti | ERRORE NameError
    SEZIONE SENZA TITOLI: txt70741 … | VUOTA
-VERDETTO: SI FERMA A: lista "• Aggiornamenti"
+VERDETTO: SI FERMA A: lista "• Serie TV"

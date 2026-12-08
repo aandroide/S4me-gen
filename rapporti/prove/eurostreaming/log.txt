@@ -7,17 +7,17 @@ Canale eurostreaming | indirizzo https://eurostream.beer
       peliculas | • Archivio | https://eurostream.beer/category/serie-tv-archive/
 == lista "• Serie TV"
    -> 19 voci
-      episodios | V | https://eurostream.buzz/v-2009/
-      episodios | Kill Jackie | https://eurostream.buzz/kill-jackie/
-      episodios | FBI | https://eurostream.buzz/fbi-4/
-      episodios | Tracker | https://eurostream.buzz/tracker-2024-e/
-== episodios su "V"
-   -> 23 voci
-      findvideos | 1x01 - Veniamo In Pace  | https://eurostream.buzz/v-2009/
-      findvideos | 1x02 - Non C’e’ piu’ Niente Di Normale  | https://eurostream.buzz/v-2009/
-      findvideos | 1x03 - L’alba Di Un Nuovo Giorno  | https://eurostream.buzz/v-2009/
-      findvideos | 1x04 - Questo e’ solo l’inizio  | https://eurostream.buzz/v-2009/
-== findvideos su "1x01 - Veniamo In Pace "
+      episodios | 9-1-1: Nashville | https://eurostream.buzz/9-1-1-nashville/
+      episodios | Only Murders in the Building | https://eurostream.buzz/only-murders-in-the-building-9/
+      episodios | Gialappa’s Show | https://eurostream.buzz/gialappas-show-2023-q/
+      episodios | Georgie & Mandy’s First Marriage | https://eurostream.buzz/georgie-mandys-first-marriage/
+== episodios su "9-1-1: Nashville"
+   -> 44 voci
+      findvideos | 1x01 - Pilot  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x02 - Inferno e acque alte  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x03 - Forza della natura  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x04 - Un brutto caso di malinconia  | https://eurostream.buzz/9-1-1-nashville/
+== findvideos su "1x01 - Pilot "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -25,9 +25,16 @@ Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 148, in <lambda>
     r = passo('%s su "%s"' % (it.action, re.sub(r'\[[^\]]*\]', '', it.title or '')[:40]), lambda: f(it))
                                                                                                   ^^^^^
-  File "/tmp/kh/addon/channels/eurostreaming.py", line 107, in findvideos
-    raise Exception('Manca qualche server')
-Exception: Manca qualche server
+  File "/tmp/kh/addon/channels/eurostreaming.py", line 103, in findvideos
+    itemlist = support.server(item, item.other)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/core/support.py", line 1287, in server
+    itemList = servertools.find_video_items(data=str(data))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
+    data = unshortenit.findlinks(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Not un-shortened link: https://clicka.cc/delta/64aqaudg7imk
 
 == lista "• Anime"
    -> 19 voci
@@ -62,17 +69,17 @@ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk
 
 == lista "• Aggiornamenti"
    -> 21 voci
-      episodios | 9x08 - FBI - 22 Minutes  | https://eurostream.buzz/fbi-4/
-      episodios | 4x03 - Tracker (2024) - Pezzi originali | https://eurostream.buzz/tracker-2024-e/
-      episodios | 1x02 - The Puzzle Lady - Episodio 2 | https://eurostream.buzz/the-puzzle-lady/
-      episodios | 4x06 - The Gilded Age - Sulla bocca di tutti | https://eurostream.buzz/the-gilded-age-5/
-== episodios su "9x08 - FBI - 22 Minutes "
-   -> 300 voci
-      findvideos | 1x01 - La Legge di Goodwin  | https://eurostream.buzz/fbi-4/
-      findvideos | 1x02 - Martiri  | https://eurostream.buzz/fbi-4/
-      findvideos | 1x03 - La Preda  | https://eurostream.buzz/fbi-4/
-      findvideos | 1x04 - Il Cecchino  | https://eurostream.buzz/fbi-4/
-== findvideos su "1x01 - La Legge di Goodwin "
+      episodios | 2x01 - 9-1-1: Nashville - Le piaghe di Nashville | https://eurostream.buzz/9-1-1-nashville/
+      episodios | 6x01 - Only Murders in the Building - Il cambio della guardi | https://eurostream.buzz/only-murders-in-the-building-9/
+      episodios | 8x08 - Gialappa’s Show - Episodio 8 | https://eurostream.buzz/gialappas-show-2023-q/
+      episodios | 3x07 - Georgie & Mandy's First Marriage - Un panino | https://eurostream.buzz/georgie-mandys-first-marriage/
+== episodios su "2x01 - 9-1-1: Nashville - Le piaghe di N"
+   -> 44 voci
+      findvideos | 1x01 - Pilot  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x02 - Inferno e acque alte  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x03 - Forza della natura  | https://eurostream.buzz/9-1-1-nashville/
+      findvideos | 1x04 - Un brutto caso di malinconia  | https://eurostream.buzz/9-1-1-nashville/
+== findvideos su "1x01 - Pilot "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -89,7 +96,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/nmu1259h
+Exception: Not un-shortened link: https://clicka.cc/mix/3qbzgjnh
 
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
@@ -103,4 +110,4 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Archivio -> OK 18 
    SEZIONE txt70741 … -> OK 11 
 SEZIONI: 5 ok su 5
-VERDETTO: SI FERMA A: findvideos su "1x01 - Veniamo In Pace "
+VERDETTO: SI FERMA A: findvideos su "1x01 - Pilot "

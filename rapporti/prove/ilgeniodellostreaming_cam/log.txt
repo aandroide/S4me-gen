@@ -6,77 +6,27 @@ Canale ilgeniodellostreaming_cam | indirizzo https://il-geniodellostreaming.one
       genres | •• Per Lettera | https://il-geniodellostreaming.one/catalog/all
       peliculas | Serie Tv  | https://il-geniodellostreaming.one/serie-tv/
 == lista "Tutti "
-   -> 20 voci
-      check | La sacra reliquia | https://il-geniodellostreaming.one/film/35918-la-sacra-reliquia-streaming.html
-      check | Penny Lane Is Dead | https://il-geniodellostreaming.one/film/35904-penny-lane-is-dead-streaming.html
-      check | The Jigsaw Puzzle Murder | https://il-geniodellostreaming.one/film/35919-the-jigsaw-puzzle-murder-streaming.html
-      check | Salvando Bella | https://il-geniodellostreaming.one/film/35905-salvando-bella-streaming.html
-== check su "La sacra reliquia"
-   -> 1 voci
-      play | La sacra reliquia | https://v.vidxgo.co/41939482
-== risoluzione vidxgo https://v.vidxgo.co/41939482
-   api /t/ 41939482 referer https://v.vidxgo.co/41939482 -> 404 {"error":"not found"}
-   api /t/ 41939482 referer https://il-geniodellostreaming.one/ -> 404 {"error":"not found"}
-   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
+   -> 0 voci
+== lista "•• Generi"
+   -> 0 voci
+== lista "•• Per Lettera"
+   -> 0 voci
+Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (4)
     menu | ('Tutti', ['/catalog/all', 'peliculas', 'template-az', 'undefined'])
     menu | ('Generi {submenu}', ['', 'genres', 'genres', 'undefined'])
     menu | ('Per Lettera {submenu}', ['/catalog/all', 'genres', 'template-az', 'undefined'])
     menu | ('Serie Tv', ['/serie-tv/', 'peliculas', '', 'tvshow'])
 == controllo di tutte le sezioni
-   SEZIONE Tutti -> OK 19 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Salvando Bella
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Ultimo schiaffo
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio
-   SEZIONE Serie TV -> OK 20 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: 177 Giorni. Il rapimento di Farouk
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Il capo perfetto
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Trinity
-   SEZIONE Animazione -> OK 20 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Diario di una schiappa a Natale: Una vacanza da pa
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Topolino, ho perso l'aereo
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Steps
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Bass X Machina
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: L'isola dei ricordi
-   SEZIONE Avventura -> OK 20 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Fulmine, una renna speciale
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: 12 12 12
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Steps
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Bagarre
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Allen
-   SEZIONE •• Generi -> SOTTOMENU  
-   SEZIONE 0-9 -> OK 19 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Salvando Bella
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Ultimo schiaffo
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio
-   SEZIONE A -> OK 19 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Salvando Bella
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Ultimo schiaffo
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio
-   SEZIONE B -> OK 19 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: La sacra reliquia
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Penny Lane Is Dead
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Jigsaw Puzzle Murder
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Salvando Bella
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Ultimo schiaffo
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Orgoglio e pregiudizio
-   SEZIONE •• Per Lettera -> SOTTOMENU  
-   SEZIONE Serie Tv -> OK 20 
-   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/?s=avatar', 'status': 200, 'byte': 34832, 'titolo_pagina': 'Site search &raquo; IlGenioDelloStreaming - Esprimi un Film Streaming Gratis'}
-SEZIONI: 4 ok su 5
+   SEZIONE Tutti -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/catalog/all', 'status': 404, 'byte': 20961, 'titolo_pagina': 'Pagina non trovata'}
+   SEZIONE •• Generi -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one', 'status': 200, 'byte': 192381, 'titolo_pagina': 'IlGenioDelloStreaming - Esprimi un Film Streaming Gratis'}
+   SEZIONE •• Per Lettera -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/catalog/all', 'status': 404, 'byte': 20961, 'titolo_pagina': 'Pagina non trovata'}
+   SEZIONE Serie Tv -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/serie-tv/', 'status': 200, 'byte': 102667, 'titolo_pagina': 'Serie TV in Streaming Gratis - ilGenioDelloStreaming'}
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://il-geniodellostreaming.one/?s=avatar', 'status': 403, 'byte': 5732, 'titolo_pagina': 'Just a moment...'}
+SEZIONI: 0 ok su 5
+   SEZIONE SENZA TITOLI: Tutti | VUOTA
+   SEZIONE SENZA TITOLI: •• Generi | VUOTA
+   SEZIONE SENZA TITOLI: •• Per Lettera | VUOTA
+   SEZIONE SENZA TITOLI: Serie Tv | VUOTA
    SEZIONE SENZA TITOLI: txt70741 … | VUOTA
-VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+VERDETTO: SI FERMA A: lista "Tutti "

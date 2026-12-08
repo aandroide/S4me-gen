@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 119
+   "voci": 120
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -20,12 +20,12 @@
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 20
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"Never back down - Mai arrendersi\"",
+   "passo": "findvideos su \"La lingua del Santo\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 54
+   "titoli": 58
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -123,7 +123,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 3
     },
     {
      "voce": "Il Gattopardo",
@@ -207,7 +207,7 @@
      "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 24
     },
     {
      "voce": "Captain Tsubasa 2",
@@ -239,7 +239,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 3
     }
    ]
   },
@@ -279,7 +279,7 @@
      "voce": "This is me 2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 4
     },
     {
      "voce": "Le Iene presentano: Inside Autunno 2026",
@@ -305,19 +305,19 @@
      "voce": "OK, il prezzo è giusto!",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
-    },
-    {
-     "voce": "Verissimo 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
+     "titoli": 4
     },
     {
      "voce": "Ore 11",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "La ruota della fortuna 2025/2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
     }
    ]
   },
@@ -327,6 +327,12 @@
    "esito": "SOTTOMENU",
    "sottovoci": 100,
    "figli": [
+    {
+     "voce": "This is me 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
     {
      "voce": "Amici 26",
      "azione": "epmenu",
@@ -338,12 +344,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
-    },
-    {
-     "voce": "Uomini e Donne 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
     }
    ]
   },
@@ -386,13 +386,13 @@
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 7
     },
     {
      "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     },
     {
      "voce": "Paw Patrol",
@@ -418,7 +418,7 @@
      "voce": "Pollyanna",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 23
     },
     {
      "voce": "Holly e Benji Forever",
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 15
+   "titoli": 16
   },
   {
    "voce": "•• Documentari più visti",

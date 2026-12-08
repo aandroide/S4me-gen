@@ -9,30 +9,21 @@
   },
   {
    "passo": "lista \"Generi\"",
-   "esito": "OK",
-   "voci": 40
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "peliculas su \"Prossimamente\"",
-   "esito": "OK",
-   "voci": 17
+   "passo": "lista \"• Film\"",
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "findvideos su \"Hunger Games - L'alba sulla mietitura \"",
-   "esito": "OK",
-   "voci": 2
+   "passo": "lista \"• Serie TV\"",
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
- "video": [
-  {
-   "server": "vidxgo",
-   "url": "https://v.vidxgo.co/32558705",
-   "tipo": "film",
-   "finale": "http://127.0.0.1:42477/hls/32558705/master.m3u8",
-   "esito": "VIDEO OK",
-   "dettaglio": "m3u8 200"
-  }
- ],
+ "video": [],
  "menu_dichiarato": [
   "top | ('Generi', ['', 'genres'])",
   "film | '/film'",
@@ -43,152 +34,228 @@
   {
    "voce": "Generi",
    "azione": "genres",
-   "esito": "SOTTOMENU",
-   "sottovoci": 40,
-   "figli": [
+   "esito": "VUOTA",
+   "pagine": [
     {
-     "voce": "Animazione",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 16
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
+     "status": 200,
+     "byte": 150594,
+     "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO"
     },
     {
-     "voce": "Avventura",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 16
-    },
-    {
-     "voce": "Biografico",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 16
+     "url": "https://casa-cinema.best",
+     "status": 200,
+     "byte": 150594,
+     "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO"
     }
    ]
   },
   {
    "voce": "• Film",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 16
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film",
+     "status": 200,
+     "byte": 136322,
+     "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema"
+    },
+    {
+     "url": "https://casa-cinema.best/film",
+     "status": 200,
+     "byte": 136322,
+     "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema"
+    }
+   ]
   },
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 16
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv",
+     "status": 200,
+     "byte": 138515,
+     "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema"
+    },
+    {
+     "url": "https://casa-cinema.best/serie-tv",
+     "status": 200,
+     "byte": 138515,
+     "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema"
+    }
+   ]
   },
   {
    "voce": "•• Miniserie",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 16
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/miniserie-tv",
+     "status": 200,
+     "byte": 138515,
+     "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema"
+    },
+    {
+     "url": "https://casa-cinema.best/miniserie-tv",
+     "status": 200,
+     "byte": 138515,
+     "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema"
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: Avatar",
-    "tipo undefined, in Kodi appare come cartella: Wizards",
-    "tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi",
-    "tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang",
-    "tipo undefined, in Kodi appare come cartella: L'ultimo dominatore dell'aria",
-    "tipo undefined, in Kodi appare come cartella: Avatar Aang: L’ultimo dominatore dell’aria"
-   ],
-   "esito": "OK",
-   "titoli": 10
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 90051,
+     "titolo_pagina": "Ricerca: avatar - CasaCinema"
+    },
+    {
+     "url": "https://casa-cinema.best/?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 90051,
+     "titolo_pagina": "Ricerca: avatar - CasaCinema"
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "5 ok su 5",
+ "sezioni_riepilogo": "0 ok su 5",
  "rete": [
   {
-   "url": "https://casa-cinema.best",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev",
    "status": 200,
-   "byte": 39285,
-   "secondi": 0.6,
+   "byte": 150594,
+   "secondi": 1.0,
    "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://casa-cinema.best/prossimamente/",
+   "url": "https://casa-cinema.best",
    "status": 200,
-   "byte": 53696,
-   "secondi": 0.5,
-   "titolo_pagina": "Prossimamente al Cinema",
+   "byte": 150594,
+   "secondi": 1.3,
+   "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://casa-cinema.best/gratis/33474-guarda-hunger-games-lalba-sulla-mietitura-streaming-online-ita.html",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film",
    "status": 200,
-   "byte": 28156,
-   "secondi": 0.2,
-   "titolo_pagina": "Hunger Games - L'alba sulla mietitura (2026) Streaming HD | CasaCinema",
+   "byte": 136322,
+   "secondi": 0.7,
+   "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema",
    "file": "pagine/03.html"
-  },
-  {
-   "url": "https://casa-cinema.best",
-   "status": 200,
-   "byte": 39285,
-   "secondi": 0.5,
-   "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO",
-   "file": "pagine/04.html"
-  },
-  {
-   "url": "https://casa-cinema.best/animazione/",
-   "status": 200,
-   "byte": 53614,
-   "secondi": 0.2,
-   "titolo_pagina": "Animazione Genere Film | Film Streaming",
-   "file": "pagine/05.html"
-  },
-  {
-   "url": "https://casa-cinema.best/avventura/",
-   "status": 200,
-   "byte": 53444,
-   "secondi": 0.2,
-   "titolo_pagina": "Avventura Genere Film | Film Streaming",
-   "file": "pagine/06.html"
-  },
-  {
-   "url": "https://casa-cinema.best/biografico/",
-   "status": 200,
-   "byte": 53662,
-   "secondi": 0.3,
-   "titolo_pagina": "Biografico Genere Film | Film Streaming",
-   "file": "pagine/07.html"
   },
   {
    "url": "https://casa-cinema.best/film",
    "status": 200,
-   "byte": 32138,
-   "secondi": 0.7,
-   "titolo_pagina": "Last publications on the website &raquo; CasaCinema - Il tuo Cinema Streaming Nu",
-   "file": "pagine/08.html"
+   "byte": 136322,
+   "secondi": 0.8,
+   "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema",
+   "file": "pagine/04.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/serie-tv",
+   "status": 200,
+   "byte": 138515,
+   "secondi": 0.4,
+   "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/05.html"
   },
   {
    "url": "https://casa-cinema.best/serie-tv",
    "status": 200,
-   "byte": 53416,
-   "secondi": 0.4,
+   "byte": 138515,
+   "secondi": 0.7,
    "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/06.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
+   "status": 200,
+   "byte": 150594,
+   "secondi": 0.2,
+   "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://casa-cinema.best",
+   "status": 200,
+   "byte": 150594,
+   "secondi": 0.5,
+   "titolo_pagina": "CasaCinema - Il tuo Cinema Streaming Numero UNO",
+   "file": "pagine/08.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film",
+   "status": 200,
+   "byte": 136322,
+   "secondi": 0.5,
+   "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema",
    "file": "pagine/09.html"
+  },
+  {
+   "url": "https://casa-cinema.best/film",
+   "status": 200,
+   "byte": 136322,
+   "secondi": 0.8,
+   "titolo_pagina": "Archivio Film in Streaming Gratis - CasaCinema",
+   "file": "pagine/10.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv",
+   "status": 200,
+   "byte": 138515,
+   "secondi": 0.5,
+   "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/11.html"
+  },
+  {
+   "url": "https://casa-cinema.best/serie-tv",
+   "status": 200,
+   "byte": 138515,
+   "secondi": 0.8,
+   "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/12.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/miniserie-tv",
+   "status": 200,
+   "byte": 138515,
+   "secondi": 5.5,
+   "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/13.html"
   },
   {
    "url": "https://casa-cinema.best/miniserie-tv",
    "status": 200,
-   "byte": 53220,
-   "secondi": 0.4,
-   "titolo_pagina": "",
-   "file": "pagine/10.html"
+   "byte": 138515,
+   "secondi": 5.8,
+   "titolo_pagina": "Serie TV in Streaming Gratis - CasaCinema",
+   "file": "pagine/14.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?story=avatar&do=search&subaction=search",
+   "status": 200,
+   "byte": 90051,
+   "secondi": 5.7,
+   "titolo_pagina": "Ricerca: avatar - CasaCinema",
+   "file": "pagine/15.html"
   },
   {
    "url": "https://casa-cinema.best/?story=avatar&do=search&subaction=search",
    "status": 200,
-   "byte": 29188,
-   "secondi": 0.5,
-   "titolo_pagina": "Site search &raquo; CasaCinema - Il tuo Cinema Streaming Numero UNO",
-   "file": "pagine/11.html"
+   "byte": 90051,
+   "secondi": 6.0,
+   "titolo_pagina": "Ricerca: avatar - CasaCinema"
   }
  ],
- "verdetto": "ARRIVA AL VIDEO"
+ "verdetto": "SI FERMA A: lista \"Generi\""
 }

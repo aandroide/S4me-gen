@@ -36,11 +36,11 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "url": "https://vod9-rai-it.akamaized.net/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1796749450~exp=1796749600~",
    "tipo": "film",
-   "finale": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "finale": "https://vod9-rai-it.akamaized.net/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1796749450~exp=1796749600~",
    "esito": "VIDEO OK",
-   "dettaglio": "206 video/mp4"
+   "dettaglio": "m3u8 206"
   }
  ],
  "menu_dichiarato": [
@@ -63,7 +63,7 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 15
+   "titoli": 16
   },
   {
    "voce": "Replay",
@@ -71,6 +71,32 @@
    "esito": "SOTTOMENU",
    "sottovoci": 7,
    "figli": [
+    {
+     "voce": "str12 08 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 27
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 23
+      }
+     ]
+    },
     {
      "voce": "str11 07 str32",
      "azione": "replayChannels",
@@ -81,13 +107,13 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 22
+       "titoli": 28
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 21
+       "titoli": 29
       },
       {
        "voce": "Rai 3",
@@ -123,32 +149,6 @@
       }
      ],
      "pagine": []
-    },
-    {
-     "voce": "str16 05 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 35
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ]
     }
    ]
   },
@@ -162,13 +162,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 25
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 29
     },
     {
      "voce": "Commedie",
@@ -188,7 +188,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 27
     },
     {
      "voce": "Serie Original RaiPlay",
@@ -240,7 +240,7 @@
      "voce": "Intrattenimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 25
     },
     {
      "voce": "Territori e itinerari",
@@ -292,7 +292,7 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 34
+     "titoli": 36
     },
     {
      "voce": "4 Dicembre - Questo l'ho letto io! - Più Libri Più Liberi",
@@ -312,25 +312,25 @@
    "voce": "Teen",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 14,
+   "sottovoci": 12,
    "figli": [
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 39
+     "titoli": 38
     },
     {
-     "voce": "Dal libro allo schermo",
+     "voce": "Un mondo di fumetti",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 47
+     "titoli": 12
     },
     {
-     "voce": "Se guardi meglio cosa vedi?",
+     "voce": "Next Star",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 22
     }
    ]
   },
@@ -344,7 +344,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 27
     },
     {
      "voce": "Il teatro di Eduardo",
@@ -447,8 +447,8 @@
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 597,
-   "secondi": 0.8,
+   "byte": 1457,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

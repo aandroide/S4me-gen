@@ -6,40 +6,24 @@ Canale tantifilm | indirizzo https://tanti-film.blog
       peliculas | • Serie TV | https://tanti-film.blog/serie-tv/
       search | txt70741 … | https://tanti-film.blog
 == lista "Generi"
-   -> 40 voci
-      peliculas | Animazione | https://tanti-film.blog/animazione/
-      peliculas | Avventura | https://tanti-film.blog/avventura/
-      peliculas | Biografico | https://tanti-film.blog/biografico/
-      peliculas | Commedia | https://tanti-film.blog/commedia/
-== peliculas su "Prossimamente"
-   -> 26 voci
-      check | Penny Lane Is Dead  | https://tanti-film.blog/guarda/35904-penny-lane-is-dead-streaming-streaming-hd.html
-      check | Salvando Bella  | https://tanti-film.blog/guarda/35905-salvando-bella-streaming-streaming-hd.html
-      check | Ultimo schiaffo  | https://tanti-film.blog/guarda/35906-ultimo-schiaffo-streaming-streaming-hd.html
-      check | Diario di una schiappa a Natale: Una vacanza da panico  | https://tanti-film.blog/guarda/35898-diario-di-una-schiappa-a-natale-una-vacanza-da-panico-streaming
-== check su "Penny Lane Is Dead "
-   -> 2 voci
-      play | Penny Lane Is Dead  | https://v.vidxgo.co/35670732
-      add_pelicula_to_library | txt30161 %s | https://tanti-film.blog/guarda/35904-penny-lane-is-dead-streaming-streaming-hd.html
-== risoluzione vidxgo https://v.vidxgo.co/35670732
-   -> VIDEO OK m3u8 200 
+   -> 0 voci
+== lista "• Film"
+   -> 0 voci
+== lista "• Serie TV"
+   -> 0 voci
+Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
     top | ('Generi', ['', 'genres'])
     film | '/film'
     tvshow | '/serie-tv/'
 == controllo di tutte le sezioni
-   SEZIONE Animazione -> OK 24 
-   SEZIONE Avventura -> OK 25 
-   SEZIONE Biografico -> OK 20 
-   SEZIONE Generi -> SOTTOMENU  
-   SEZIONE • Film -> OK 20 
-   SEZIONE • Serie TV -> OK 20 
-   SEZIONE txt70741 … -> OK 11 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Wizards
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar: I sette rifugi
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: L'ultimo dominatore dell'aria
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar Aang: L’ultimo dominatore dell’aria
-SEZIONI: 4 ok su 4
-VERDETTO: ARRIVA AL VIDEO
+   SEZIONE Generi -> VUOTA   | ultima pagina: {'url': 'https://tanti-film.blog', 'status': 200, 'byte': 100224, 'titolo_pagina': 'TantiFilm (2026) - Guarda Film Streaming con Tanti film'}
+   SEZIONE • Film -> VUOTA   | ultima pagina: {'url': 'https://tanti-film.blog/film', 'status': 200, 'byte': 115889, 'titolo_pagina': 'Tanti Film in Streaming in Italiano - TantiFilm'}
+   SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://tanti-film.blog/serie-tv/', 'status': 200, 'byte': 118048, 'titolo_pagina': 'Serie TV in Streaming Gratis - TantiFilm'}
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://tanti-film.blog/?story=avatar&do=search&subaction=search', 'status': 200, 'byte': 69643, 'titolo_pagina': 'Ricerca: avatar - TantiFilm'}
+SEZIONI: 0 ok su 4
+   SEZIONE SENZA TITOLI: Generi | VUOTA
+   SEZIONE SENZA TITOLI: • Film | VUOTA
+   SEZIONE SENZA TITOLI: • Serie TV | VUOTA
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA A: lista "Generi"

@@ -1,13 +1,8 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 11, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 42, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 9, SI FERMA AL SERVER O AL VIDEO 2, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (11)
-
-### altadefinizione01
-Sito: https://altadefinizione-01.ws | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
-- server vixsrc: VIDEO OK m3u8 200
+## ARRIVA AL VIDEO (9)
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink | verdetto: ARRIVA AL VIDEO
@@ -25,32 +20,28 @@ Sito: https://animeunity.cv | verdetto: ARRIVA AL VIDEO
 Sito: https://www.animeworld.ac | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
-### casacinema
-Sito: https://casa-cinema.best | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
-
 ### cinetecadibologna
 Sito: http://cinestore.cinetecadibologna.it | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/x-flv
 
+### la7
+Sito:  | verdetto: ARRIVA AL VIDEO
+- server directo: VIDEO OK m3u8 206
+
 ### raiplay
 Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
-- server directo: VIDEO OK 206 video/mp4
+- server directo: VIDEO OK m3u8 206
 
 ### streamingcommunity
 Sito: https://streamingcommunityz.racing | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
-
-### tantifilm
-Sito: https://tanti-film.blog | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
 
 ### toonitalia
 Sito: https://toonitalia.xyz | verdetto: ARRIVA AL VIDEO
 - passo "findvideos su "001 - Un piccolo grande detective"": VUOTO 
 - server voe: VIDEO OK m3u8 200
 
-## SI FERMA AL SERVER O AL VIDEO (3)
+## SI FERMA AL SERVER O AL VIDEO (2)
 
 ### cineblog01
 Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
@@ -61,11 +52,7 @@ Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO 
 Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
 - server mega: SERVER NON RISOLVE 
 
-### ilgeniodellostreaming_cam
-Sito: https://il-geniodellostreaming.one | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
-- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
-
-## SI FERMA PRIMA DEL VIDEO (42)
+## SI FERMA PRIMA DEL VIDEO (45)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -73,14 +60,22 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista ""She Sleighs" — Holiday hits and carols "
-- passo "lista ""She Sleighs" — Holiday hits and carols "": VUOTO 
+Sito:  | verdetto: SI FERMA A: lista "Most Popular "
+- passo "lista "Most Popular "": VUOTO 
+- passo "lista ""Vegas Residency: Backstreet Boys" — Cel"": VUOTO 
+- passo "lista "Eagles' Hotel California is 50 "": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
 - passo "lista "Film "": ERRORE kh/addon/core/support.py", line 522, in wrapper     args = func(*args)            ^^^^^^^^^^^ TypeError: '>' not supported between instances of 'str' and 'int' 
 - passo "lista "•• Film al cinema"": ERRORE kh/addon/core/support.py", line 522, in wrapper     args = func(*args)            ^^^^^^^^^^^ TypeError: '>' not supported between instances of 'str' and 'int' 
 - passo "lista "Generi "": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
+
+### altadefinizione01
+Sito: https://altadefinizione-01.ws | verdetto: SI FERMA A: lista "Tutti "
+- passo "lista "Tutti "": VUOTO 
+- passo "lista "•• Al Cinema"": VUOTO 
+- passo "lista "•• Ultimi Aggiornati-Aggiunti"": VUOTO 
 
 ### altadefinizionecommunity
 Sito: https://altaregistrazione.net | verdetto: SI FERMA A: lista "• Film"
@@ -113,6 +108,12 @@ Sito: https://aniplay.co | verdetto: SI FERMA A: lista "• Anime"
 ### bt4g
 Sito: https://bt4gprx.com | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
 
+### casacinema
+Sito: https://casa-cinema.best | verdetto: SI FERMA A: lista "Generi"
+- passo "lista "Generi"": VUOTO 
+- passo "lista "• Film"": VUOTO 
+- passo "lista "• Serie TV"": VUOTO 
+
 ### cb01anime
 Sito: https://cb01new.one | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "• Anime"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
@@ -144,14 +145,16 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Veniamo In Pace "
-- passo "findvideos su "1x01 - Veniamo In Pace "": ERRORE     ^^^^^   File "/tmp/kh/addon/channels/eurostreaming.py", line 107, in findvideos     raise Exception('Manca qualche server') Exception: Manca qualche server 
+Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Pilot "
+- passo "findvideos su "1x01 - Pilot "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/64aqaudg7imk 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
-- passo "findvideos su "1x01 - La Legge di Goodwin "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/nmu1259h 
+- passo "findvideos su "1x01 - Pilot "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/3qbzgjnh 
 
 ### eurostreaming_actor
-Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
-- passo "lista "• Aggiornamenti"": VUOTO 
+Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
+- passo "lista "• Serie TV"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
+- passo "lista "• Anime"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
+- passo "lista "• Aggiornamenti"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
 
 ### filmpertutti
 Sito: https://filmpertuttiiii.nuovo.live | verdetto: SI FERMA A: lista "• Film"
@@ -194,6 +197,12 @@ Sito:  | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "•• Generi"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 - passo "lista "•• Per Lettera"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 
+### ilgeniodellostreaming_cam
+Sito: https://il-geniodellostreaming.one | verdetto: SI FERMA A: lista "Tutti "
+- passo "lista "Tutti "": VUOTO 
+- passo "lista "•• Generi"": VUOTO 
+- passo "lista "•• Per Lettera"": VUOTO 
+
 ### italiafilm
 Sito: https://italia-film.lifestyle | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
 
@@ -209,12 +218,6 @@ Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Rain Man 
 - passo "findvideos su "Rain Man - L'uomo della pioggia"": VUOTO 
 - passo "findvideos su "Io e Annie"": VUOTO 
 
-### la7
-Sito:  | verdetto: SI FERMA A: lista "• Programmi TV"
-- passo "lista "• Programmi TV"": VUOTO 
-- passo "lista "• Film"": VUOTO 
-- passo "lista "• Documentari"": VUOTO 
-
 ### lordchannel
 Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Film"": VUOTO 
@@ -224,7 +227,7 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
 - passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Never back down - Mai arrendersi"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "La lingua del Santo"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
 - passo "findvideos su "Tolo tolo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
@@ -264,6 +267,12 @@ Sito: https://streamingita.homes | verdetto: SI FERMA A: lista "Generi"
 Sito:  | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Film"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 - passo "lista "• Serie TV"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
+
+### tantifilm
+Sito: https://tanti-film.blog | verdetto: SI FERMA A: lista "Generi"
+- passo "lista "Generi"": VUOTO 
+- passo "lista "• Film"": VUOTO 
+- passo "lista "• Serie TV"": VUOTO 
 
 ### thepiratebay
 Sito:  | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
