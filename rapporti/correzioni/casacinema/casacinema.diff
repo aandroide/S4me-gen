@@ -1,0 +1,11 @@
+--- canali_base/casacinema.py
++++ rapporti/correzioni/casacinema/casacinema.py
+@@ -83,7 +83,7 @@
+ @support.scrape
+ def peliculas(item):
+     action = 'findvideos'
+-    patron = r'<div class="posts".*?<a href="(?P<url>[^"]+)[^>]+>[^>]+>[^>]+>(?P<title>[^\(\[<]+)(?:\[(?P<quality1>HD)\])?'
++    patron = r'''<a(?=[^>]*class="(?:[^"]*\s)?cv(?:\s[^"]*)?")(?=[^>]*?title="(?P<title>[^"]+)")[^>]*?href="(?P<url>[^"]+)"(?:(?!</a>).)*?<img [^>]*?src="(?P<thumb>[^"]+)"'''
+     patronNext = r'<a href="([^"]+)"\s*>Pagina'
+ 
+     src = (getattr(item, 'url', '') or '') + ' '
