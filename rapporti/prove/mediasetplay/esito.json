@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 120
+   "voci": 117
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"La lingua del Santo\"",
+   "passo": "findvideos su \"Inga Lindstrom - Una blogger in cucina\"",
    "esito": "ERRORE",
-   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
+   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 58
+   "titoli": 57
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -123,7 +123,7 @@
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 2
     },
     {
      "voce": "Il Gattopardo",
@@ -140,16 +140,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "My Sweet Lie",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
+    },
+    {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     },
     {
      "voce": "Segreti di famiglia 3",
@@ -172,7 +172,7 @@
      "titoli": 4
     },
     {
-     "voce": "Forbidden Fruit 4",
+     "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -204,10 +204,10 @@
      "titoli": 2
     },
     {
-     "voce": "Captain Tsubasa",
+     "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 12
     },
     {
      "voce": "Captain Tsubasa 2",
@@ -236,10 +236,10 @@
      "titoli": 5
     },
     {
-     "voce": "NCIS - Unità anticrimine 14",
+     "voce": "C.S.I. Scena del crimine 12",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 5
     }
    ]
   },
@@ -262,10 +262,10 @@
      "titoli": 3
     },
     {
-     "voce": "Forbidden Fruit 4",
+     "voce": "My Sweet Lie",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 5
     }
    ]
   },
@@ -308,16 +308,16 @@
      "titoli": 4
     },
     {
-     "voce": "Ore 11",
+     "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 10
     },
     {
-     "voce": "La ruota della fortuna 2025/2026",
+     "voce": "Uomini e Donne 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 10
     }
    ]
   },
@@ -328,22 +328,22 @@
    "sottovoci": 100,
    "figli": [
     {
-     "voce": "This is me 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
      "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
     },
     {
-     "voce": "Tu Si Que Vales 2026",
+     "voce": "Uomini e Donne 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 10
+    },
+    {
+     "voce": "This is me 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     }
    ]
   },
@@ -383,22 +383,22 @@
    "sottovoci": 18,
    "figli": [
     {
-     "voce": "Hey Duggee",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
-    },
-    {
      "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 25
     },
     {
-     "voce": "Paw Patrol",
+     "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 10
+    },
+    {
+     "voce": "La casa delle bambole di Gabby",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
     }
    ]
   },
@@ -415,16 +415,16 @@
      "titoli": 51
     },
     {
-     "voce": "Pollyanna",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 23
-    },
-    {
      "voce": "Holly e Benji Forever",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 52
+    },
+    {
+     "voce": "Evelyn e la magia di un sogno d'amore",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 9
     }
    ]
   },
@@ -453,10 +453,10 @@
      "titoli": 10
     },
     {
-     "voce": "L'Egitto dei faraoni: ascesa e caduta di una civiltà",
+     "voce": "La città che non ti aspetti - Milano in controluce",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 2
     },
     {
      "voce": "Enigmi alieni 9",
