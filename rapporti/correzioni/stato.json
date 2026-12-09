@@ -1,11 +1,13 @@
 [
  {
   "canale": "1337x",
-  "stato": "OK",
+  "stato": "ROTTO",
   "dettagli": [
    "indirizzo scritto nel canale: https://1337x.to",
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati",
+   "ROTTO: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/1337x/pagina_peliculas_movie_lib_sort_all_it_popularity_desc_al.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /movie-lib-sort/all/it/popularity/desc/all/1/",
    "OK: peliculas /movie-library/1/ | 25 risultati"
   ],
   "correzione": false,
@@ -48,7 +50,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (37 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (38 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -62,21 +64,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Avengers: Doomsday",
+      "url": "/1003596-avengers-doomsday-streaming",
+      "thumb": "https://img.altadefinizione-01.ws/t/p/w342/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Hunger Games - L'alba sulla mietitura",
       "url": "/1300968-hunger-games-l-alba-sulla-mietitura-streaming",
       "thumb": "https://img.altadefinizione-01.ws/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
       "year": "2026"
      },
      {
-      "title": "Hope",
-      "url": "/1058424-hope-streaming",
-      "thumb": "https://img.altadefinizione-01.ws/t/p/w342/fbFxZSSw2kQoAkyXosVoOyBX0Z4.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Ti presento i Fotter",
-      "url": "/1400336-ti-presento-i-fotter-streaming",
-      "thumb": "https://img.altadefinizione-01.ws/t/p/w342/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
+      "title": "Dune - Parte tre",
+      "url": "/1170608-dune-parte-tre-streaming",
+      "thumb": "https://img.altadefinizione-01.ws/t/p/w342/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
       "year": "2026"
      }
     ],
@@ -116,9 +118,9 @@
  },
  {
   "canale": "animealtadefinizione",
-  "stato": "DOMINIO PARCHEGGIATO",
+  "stato": "IRRAGGIUNGIBILE",
   "dettagli": [
-   "la home di https://www.domainname.de sembra un dominio in vendita o vuoto | motivo: frase \"Domainname.de\" | link: 23 | dimensione: 25306 | titolo: Buy & sell domains safely | Domainname.de"
+   "HTTPSConnectionPool(host='www.domainname.de', port=443): Max retries exceeded with url: / (Caused by (https://www.domainname.de)"
   ],
   "correzione": false,
   "host": "https://www.domainname.de"
@@ -170,7 +172,7 @@
   "dettagli": [
    "OK: peliculas /filter?sort= | 40 risultati",
    "OK: peliculas /ongoing | 40 risultati",
-   "OK: peliculas /updated | 78 risultati",
+   "OK: peliculas /updated | 79 risultati",
    "OK: peliculas /newest | 40 risultati"
   ],
   "correzione": false,
@@ -202,6 +204,7 @@
   "stato": "CORRETTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://casa-cinema.icu (in channels.json c'e https://casa-cinema.best)",
    "ROTTO: peliculas /film | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/casacinema/pagina_peliculas_film.html",
    "  regex proposta: 48 titoli su 48 card | gruppi persi: quality1",
@@ -218,6 +221,7 @@
   ],
   "correzione": true,
   "host": "https://casa-cinema.best",
+  "nuovo_host": "https://casa-cinema.icu",
   "proposte": [
    {
     "funzione": "peliculas",
@@ -225,22 +229,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
-      "url": "/gratis/1601652-the-baddest-speechwriter-of-all-storia-dell-avvocato-di-martin-luther-king-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+      "title": "KATSEYE: Wild Hearts",
+      "url": "/gratis/1728113-katseye-wild-hearts-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
       "year": "2026"
      },
      {
-      "title": "The Plague",
-      "url": "/gratis/1370814-the-plague-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
+      "title": "The Invite - Il piacere è tutto nostro",
+      "url": "/gratis/950028-the-invite-il-piacere-e-tutto-nostro-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "American Sweatshop",
+      "url": "/gratis/1215020-american-sweatshop-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
       "year": "2025"
-     },
-     {
-      "title": "Klara e il sole",
-      "url": "/gratis/858035-klara-e-il-sole-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
-      "year": "2026"
      }
     ],
     "perse": [
@@ -253,19 +257,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Bunt",
+      "url": "/gratis/338215-bunt-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
+     },
+     {
+      "title": "Rauls",
+      "url": "/gratis/336108-rauls-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg"
+     },
+     {
       "title": "Tuiskoms",
       "url": "/gratis/283579-tuiskoms-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
-     },
-     {
-      "title": "Soy Luna: Ritorno sulla pista",
-      "url": "/gratis/324434-soy-luna-ritorno-sulla-pista-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/3gzwiyE7jHHvjWS8WBEqztCqxD9.jpg"
-     },
-     {
-      "title": "La sacra reliquia",
-      "url": "/gratis/258862-la-sacra-reliquia-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
      }
     ],
     "perse": [
@@ -278,19 +282,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Bunt",
+      "url": "/gratis/338215-bunt-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
+     },
+     {
+      "title": "Rauls",
+      "url": "/gratis/336108-rauls-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg"
+     },
+     {
       "title": "Tuiskoms",
       "url": "/gratis/283579-tuiskoms-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
-     },
-     {
-      "title": "Soy Luna: Ritorno sulla pista",
-      "url": "/gratis/324434-soy-luna-ritorno-sulla-pista-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/3gzwiyE7jHHvjWS8WBEqztCqxD9.jpg"
-     },
-     {
-      "title": "La sacra reliquia",
-      "url": "/gratis/258862-la-sacra-reliquia-streaming",
-      "thumb": "https://img.casa-cinema.best/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
      }
     ],
     "perse": [
@@ -338,22 +342,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
-      "url": "/cb01-streaming/1601652-the-baddest-speechwriter-of-all-storia-dell-avvocato-di-martin-luther-king",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+      "title": "KATSEYE: Wild Hearts",
+      "url": "/cb01-streaming/1728113-katseye-wild-hearts",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
       "year": "2026"
      },
      {
-      "title": "The Plague",
-      "url": "/cb01-streaming/1370814-the-plague",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
+      "title": "The Invite - Il piacere è tutto nostro",
+      "url": "/cb01-streaming/950028-the-invite-il-piacere-e-tutto-nostro",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "American Sweatshop",
+      "url": "/cb01-streaming/1215020-american-sweatshop",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
       "year": "2025"
-     },
-     {
-      "title": "Klara e il sole",
-      "url": "/cb01-streaming/858035-klara-e-il-sole",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
-      "year": "2026"
      }
     ],
     "perse": []
@@ -364,19 +368,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Bunt",
+      "url": "/cb01-streaming/338215-bunt",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
+     },
+     {
+      "title": "Rauls",
+      "url": "/cb01-streaming/336108-rauls",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg"
+     },
+     {
       "title": "Tuiskoms",
       "url": "/cb01-streaming/283579-tuiskoms",
       "thumb": "https://img.cine-blog01.click/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
-     },
-     {
-      "title": "Soy Luna: Ritorno sulla pista",
-      "url": "/cb01-streaming/324434-soy-luna-ritorno-sulla-pista",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/3gzwiyE7jHHvjWS8WBEqztCqxD9.jpg"
-     },
-     {
-      "title": "La sacra reliquia",
-      "url": "/cb01-streaming/258862-la-sacra-reliquia",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
      }
     ],
     "perse": []
@@ -419,10 +423,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5651 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -528,21 +532,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/chitose-is-in-the-ramune-bottle-part-2.OTwWK/51BgC2tVHS",
-      "thumb": "https://img.animeworld.ac/locandine/OTwWK.jpg",
-      "title": "Chitose Is in the Ramune Bottle Part 2",
+      "url": "/play/a-returners-magic-should-be-special-2.psLV9/bxjV4Ge7RO",
+      "thumb": "https://img.animeworld.ac/locandine/psLV9.jpg",
+      "title": "A Returner&#x27;s Magic Should Be Special 2",
       "lang": null
      },
      {
-      "url": "/play/waccha-primagi.Jha-y/HxMwA9UEnS",
-      "thumb": "https://img.animeworld.ac/locandine/Jha-y.jpg",
-      "title": "Waccha PriMagi!",
+      "url": "/play/beast-king-war-god-dandivine.iuwjg/FLrfNB9R4O",
+      "thumb": "https://img.animeworld.ac/locandine/iuwjg.jpg",
+      "title": "Dandivine",
       "lang": null
      },
      {
-      "url": "/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK/Re9pt7MX2u",
-      "thumb": "https://img.animeworld.ac/locandine/4SaIK.png",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "url": "/play/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv/tClkzl6cEE",
+      "thumb": "https://img.animeworld.ac/locandine/iYhtv.png",
+      "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "lang": null
      }
     ],
@@ -557,21 +561,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/chitose-is-in-the-ramune-bottle-part-2.OTwWK/51BgC2tVHS",
-      "thumb": "https://img.animeworld.ac/locandine/OTwWK.jpg",
-      "title": "Chitose Is in the Ramune Bottle Part 2",
+      "url": "/play/a-returners-magic-should-be-special-2.psLV9/bxjV4Ge7RO",
+      "thumb": "https://img.animeworld.ac/locandine/psLV9.jpg",
+      "title": "A Returner&#x27;s Magic Should Be Special 2",
       "lang": null
      },
      {
-      "url": "/play/waccha-primagi.Jha-y/HxMwA9UEnS",
-      "thumb": "https://img.animeworld.ac/locandine/Jha-y.jpg",
-      "title": "Waccha PriMagi!",
+      "url": "/play/beast-king-war-god-dandivine.iuwjg/FLrfNB9R4O",
+      "thumb": "https://img.animeworld.ac/locandine/iuwjg.jpg",
+      "title": "Dandivine",
       "lang": null
      },
      {
-      "url": "/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK/Re9pt7MX2u",
-      "thumb": "https://img.animeworld.ac/locandine/4SaIK.png",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "url": "/play/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv/tClkzl6cEE",
+      "thumb": "https://img.animeworld.ac/locandine/iYhtv.png",
+      "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "lang": null
      }
     ],
@@ -586,21 +590,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/chitose-is-in-the-ramune-bottle-part-2.OTwWK/51BgC2tVHS",
-      "thumb": "https://img.animeworld.ac/locandine/OTwWK.jpg",
-      "title": "Chitose Is in the Ramune Bottle Part 2",
+      "url": "/play/a-returners-magic-should-be-special-2.psLV9/bxjV4Ge7RO",
+      "thumb": "https://img.animeworld.ac/locandine/psLV9.jpg",
+      "title": "A Returner&#x27;s Magic Should Be Special 2",
       "lang": null
      },
      {
-      "url": "/play/waccha-primagi.Jha-y/HxMwA9UEnS",
-      "thumb": "https://img.animeworld.ac/locandine/Jha-y.jpg",
-      "title": "Waccha PriMagi!",
+      "url": "/play/beast-king-war-god-dandivine.iuwjg/FLrfNB9R4O",
+      "thumb": "https://img.animeworld.ac/locandine/iuwjg.jpg",
+      "title": "Dandivine",
       "lang": null
      },
      {
-      "url": "/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK/Re9pt7MX2u",
-      "thumb": "https://img.animeworld.ac/locandine/4SaIK.png",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "url": "/play/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv/tClkzl6cEE",
+      "thumb": "https://img.animeworld.ac/locandine/iYhtv.png",
+      "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "lang": null
      }
     ],
@@ -615,21 +619,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/chitose-is-in-the-ramune-bottle-part-2.OTwWK/51BgC2tVHS",
-      "thumb": "https://img.animeworld.ac/locandine/OTwWK.jpg",
-      "title": "Chitose Is in the Ramune Bottle Part 2",
+      "url": "/play/a-returners-magic-should-be-special-2.psLV9/bxjV4Ge7RO",
+      "thumb": "https://img.animeworld.ac/locandine/psLV9.jpg",
+      "title": "A Returner&#x27;s Magic Should Be Special 2",
       "lang": null
      },
      {
-      "url": "/play/waccha-primagi.Jha-y/HxMwA9UEnS",
-      "thumb": "https://img.animeworld.ac/locandine/Jha-y.jpg",
-      "title": "Waccha PriMagi!",
+      "url": "/play/beast-king-war-god-dandivine.iuwjg/FLrfNB9R4O",
+      "thumb": "https://img.animeworld.ac/locandine/iuwjg.jpg",
+      "title": "Dandivine",
       "lang": null
      },
      {
-      "url": "/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK/Re9pt7MX2u",
-      "thumb": "https://img.animeworld.ac/locandine/4SaIK.png",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "url": "/play/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv/tClkzl6cEE",
+      "thumb": "https://img.animeworld.ac/locandine/iYhtv.png",
+      "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "lang": null
      }
     ],
@@ -773,6 +777,7 @@
   "stato": "CORRETTO IN PARTE",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.blog (in channels.json c'e https://il-geniodellostreaming.one)",
    "ROTTO: peliculas /catalog/all | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_catalog_all.html",
    "  nessuna regex sostitutiva trovata automaticamente in /catalog/all",
@@ -786,6 +791,7 @@
   ],
   "correzione": true,
   "host": "https://il-geniodellostreaming.one",
+  "nuovo_host": "https://il-geniodellostreaming.blog",
   "rigenerabile": true
  },
  {
@@ -919,7 +925,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en",
+   "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -937,7 +943,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27464 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27667 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -954,10 +960,10 @@
    "OK: Archivio per nome | 60 titoli in props.titles",
    "OK: Ricerca | 60 titoli in props.titles",
    "OK: Generi | 20 titoli in props.genres",
-   "OK: serie di esempio /it/titles/66745-la-sacra-reliquia | 1 stagioni, 2 episodi nella prima"
+   "OK: serie di esempio /it/titles/66754-la-rivolta | 1 stagioni, 6 episodi nella prima"
   ],
   "correzione": false,
-  "host": "https://streamingcommunityz.racing"
+  "host": "https://streamingcommunityz.place"
  },
  {
   "canale": "streamingita",
@@ -977,22 +983,22 @@
  },
  {
   "canale": "tantifilm",
-  "stato": "CORRETTO",
+  "stato": "ROTTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://tanti-film.cv (in channels.json c'e https://tanti-film.blog)",
    "ROTTO: peliculas /film | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html",
-   "  regex proposta: 48 titoli su 48 card | gruppi persi: quality",
+   "  regex proposta: 165 titoli su 164 card | gruppi persi: quality",
    "  non applicata al file: la funzione ha piu varianti di regex",
    "ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html",
-   "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/tantifilm: 2 pagine su 2 ora trovano titoli"
+   "  regex proposta: 165 titoli su 165 card | gruppi persi: quality, year",
+   "  non applicata al file: la funzione ha piu varianti di regex"
   ],
-  "correzione": true,
+  "correzione": false,
   "host": "https://tanti-film.blog",
+  "nuovo_host": "https://tanti-film.cv",
   "proposte": [
    {
     "funzione": "peliculas",
@@ -1000,30 +1006,55 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
-      "url": "/guarda/1601652-the-baddest-speechwriter-of-all-storia-dell-avvocato-di-martin-luther-king-streaming",
-      "thumb": "https://img.tanti-film.blog/t/p/w342/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+      "title": "KATSEYE: Wild Hearts",
+      "url": "/guarda/1728113-katseye-wild-hearts-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
       "year": "2026"
      },
      {
-      "title": "The Plague",
-      "url": "/guarda/1370814-the-plague-streaming",
-      "thumb": "https://img.tanti-film.blog/t/p/w342/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
+      "title": "The Invite - Il piacere è tutto nostro",
+      "url": "/guarda/950028-the-invite-il-piacere-e-tutto-nostro-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "American Sweatshop",
+      "url": "/guarda/1215020-american-sweatshop-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
       "year": "2025"
-     },
-     {
-      "title": "Klara e il sole",
-      "url": "/guarda/858035-klara-e-il-sole-streaming",
-      "thumb": "https://img.tanti-film.blog/t/p/w342/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
-      "year": "2026"
      }
     ],
     "perse": [
      "quality"
     ]
+   },
+   {
+    "funzione": "peliculas",
+    "pagina": "/serie-tv/",
+    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
+    "esempi": [
+     {
+      "title": "Bunt",
+      "url": "/guarda/338215-bunt-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
+     },
+     {
+      "title": "Rauls",
+      "url": "/guarda/336108-rauls-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg"
+     },
+     {
+      "title": "Tuiskoms",
+      "url": "/guarda/283579-tuiskoms-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
+     }
+    ],
+    "perse": [
+     "quality",
+     "year"
+    ]
    }
-  ],
-  "rigenerabile": true
+  ]
  },
  {
   "canale": "thepiratebay",
