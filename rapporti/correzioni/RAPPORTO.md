@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 4, CORRETTO IN PARTE 4, ROTTO 6, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, NON VERIFICATO 5, OK 18, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 4, CORRETTO IN PARTE 4, ROTTO 4, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
 
 ## CORRETTO (4)
 
@@ -10,7 +10,7 @@ Sito: https://casa-cinema.best
 - il sito reindirizza a un altro indirizzo: https://casa-cinema.icu (in channels.json c'e https://casa-cinema.best)
 - ROTTO: peliculas /film | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/casacinema/pagina_peliculas_film.html
--   regex proposta: 48 titoli su 48 card | gruppi persi: quality1
+-   regex proposta: 47 titoli su 48 card | gruppi persi: quality1
 -   gruppi non piu presenti nelle card e non essenziali per S4Me: quality1
 - ROTTO: peliculas /serie-tv | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/casacinema/pagina_peliculas_serie_tv.html
@@ -64,7 +64,7 @@ Sito: https://altadefinizione-01.ws
 - ROTTO: peliculas /lastnews/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_lastnews.html
 -   dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati
+-   la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati
 - ROTTO: peliculas /cinema/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_cinema.html
 -   regex proposta: 60 titoli su 59 card | gruppi persi: duration, episode, genre, plot, quality, rating
@@ -72,7 +72,7 @@ Sito: https://altadefinizione-01.ws
 - ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html
 -   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (38 card) e peggiore: scelgo i dati incorporati
+-   la regex sul codice html (36 card) e peggiore: scelgo i dati incorporati
 -   peliculas: riscritta dai dati incorporati
 - file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
@@ -123,23 +123,7 @@ Sito: https://il-geniodellostreaming.one
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 - riga per channels.json: "ilgeniodellostreaming_cam": "https://il-geniodellostreaming.blog",
 
-## ROTTO (6)
-
-### 1337x
-Sito: https://1337x.to
-- indirizzo scritto nel canale: https://1337x.to
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- ROTTO: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/1337x/pagina_peliculas_movie_lib_sort_all_it_popularity_desc_al.html
--   nessuna regex sostitutiva trovata automaticamente in /movie-lib-sort/all/it/popularity/desc/all/1/
-- OK: peliculas /movie-library/1/ | 25 risultati
-
-### accuradio
-Sito: https://www.accuradio.com
-- indirizzo scritto nel canale: https://www.accuradio.com
-- ROTTO: peliculas / | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html
--   nessuna regex sostitutiva trovata automaticamente in /
+## ROTTO (4)
 
 ### cineblog001
 Sito: https://cine-blog01.one
@@ -147,7 +131,7 @@ Sito: https://cine-blog01.one
 - il sito reindirizza a un altro indirizzo: https://cine-blog01.click (in channels.json c'e https://cine-blog01.one)
 - ROTTO: peliculas /film/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html
--   regex proposta: 48 titoli su 48 card
+-   regex proposta: 47 titoli su 48 card
 -   non applicata al file: regex dinamica
 - ROTTO: peliculas /serie-tv/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html
@@ -194,7 +178,7 @@ Sito: https://tanti-film.blog
 - il sito reindirizza a un altro indirizzo: https://tanti-film.cv (in channels.json c'e https://tanti-film.blog)
 - ROTTO: peliculas /film | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html
--   regex proposta: 165 titoli su 164 card | gruppi persi: quality
+-   regex proposta: 164 titoli su 164 card | gruppi persi: quality
 -   non applicata al file: la funzione ha piu varianti di regex
 - ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html
@@ -202,11 +186,15 @@ Sito: https://tanti-film.blog
 -   non applicata al file: la funzione ha piu varianti di regex
 - riga per channels.json: "tantifilm": "https://tanti-film.cv",
 
-## DOMINIO PARCHEGGIATO (3)
+## DOMINIO PARCHEGGIATO (4)
+
+### animealtadefinizione
+Sito: https://www.domainname.de
+- la home di https://www.domainname.de sembra un dominio in vendita o vuoto | motivo: frase "Domainname.de" | link: 23 | dimensione: 25306 | titolo: Buy & sell domains safely | Domainname.de
 
 ### italiafilm
 Sito: https://italia-film.lifestyle
-- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1616 | titolo: nessuno
+- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1615 | titolo: nessuno
 
 ### lordchannel
 Sito: https://lordchannel.net
@@ -214,18 +202,18 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27667 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27613 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5638 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5634 byte): non e un cambio di struttura
 - peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5666 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5662 byte): non e un cambio di struttura
 - peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5655 byte): non e un cambio di struttura
 
-## IRRAGGIUNGIBILE (10)
+## IRRAGGIUNGIBILE (9)
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live
@@ -234,10 +222,6 @@ Sito: https://altadefinizione.nuovo.live
 ### altadefinizionecommunity
 Sito: https://altaregistrazione.net
 - findhost non ha dato un indirizzo partendo da https://altaregistrazione.net: findhost non restituisce un indirizzo (pagina cambiata?)
-
-### animealtadefinizione
-Sito: https://www.domainname.de
-- HTTPSConnectionPool(host='www.domainname.de', port=443): Max retries exceeded with url: / (Caused by (https://www.domainname.de)
 
 ### animeforce
 Sito: https://www.animeforce.it
@@ -292,7 +276,19 @@ Sito: https://streamingita.homes
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (18)
+## OK (20)
+
+### 1337x
+Sito: https://1337x.to
+- indirizzo scritto nel canale: https://1337x.to
+- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
+- OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati
+- OK: peliculas /movie-library/1/ | 25 risultati
+
+### accuradio
+Sito: https://www.accuradio.com
+- indirizzo scritto nel canale: https://www.accuradio.com
+- OK: peliculas / | 48 risultati
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink
@@ -329,7 +325,7 @@ Sito: https://eurostream.beer
 - il sito reindirizza a un altro indirizzo: https://eurostream.buzz (in channels.json c'e https://eurostream.beer)
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 93 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
 - riga per channels.json: "eurostreaming": "https://eurostream.buzz",
@@ -380,7 +376,7 @@ Sito: https://pluto.tv
 
 ### raiplay
 Sito: https://www.raiplay.it
-- OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata
+- attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en
 - OK: https://www.raiplay.it/dirette | html
 - OK: https://www.raiplay.it/guidatv.json | json, struttura invariata
 - OK: https://www.raiplay.it/guidatv | html
@@ -401,7 +397,7 @@ Sito: https://streamingcommunityz.place
 - OK: Archivio per nome | 60 titoli in props.titles
 - OK: Ricerca | 60 titoli in props.titles
 - OK: Generi | 20 titoli in props.genres
-- OK: serie di esempio /it/titles/66754-la-rivolta | 1 stagioni, 6 episodi nella prima
+- OK: serie di esempio /it/titles/66756-who-the-hell-is-hamish | 1 stagioni, 6 episodi nella prima
 
 ### thepiratebay
 Sito: https://apibay.org
