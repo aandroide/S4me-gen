@@ -1,8 +1,8 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 9, SI FERMA AL SERVER O AL VIDEO 2, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 8, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (9)
+## ARRIVA AL VIDEO (8)
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink | verdetto: ARRIVA AL VIDEO
@@ -36,20 +36,21 @@ Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
 Sito: https://streamingcommunityz.place | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
-### toonitalia
-Sito: https://toonitalia.xyz | verdetto: ARRIVA AL VIDEO
-- passo "findvideos su "001 - Un piccolo grande detective"": VUOTO 
-- server voe: VIDEO OK m3u8 200
-
-## SI FERMA AL SERVER O AL VIDEO (2)
+## SI FERMA AL SERVER O AL VIDEO (3)
 
 ### cineblog01
 Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
+- server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 
 ### hd4me
 Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
 - server mega: SERVER NON RISOLVE 
+
+### toonitalia
+Sito: https://toonitalia.xyz | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
+- passo "findvideos su "001 - Un piccolo grande detective"": VUOTO 
+- server voe: SERVER NON RISOLVE 
 
 ## SI FERMA PRIMA DEL VIDEO (45)
 
@@ -61,8 +62,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 ### accuradio
 Sito:  | verdetto: SI FERMA A: lista "Most Popular "
 - passo "lista "Most Popular "": VUOTO 
-- passo "lista ""Holiday Season '70" —Hits of the closin"": VUOTO 
-- passo "lista "Listeners' Top 5: "Classical" "": VUOTO 
+- passo "lista "One Song Radio: "Christmas (Baby Please "": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -144,10 +144,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Ritorno "
-- passo "findvideos su "1x01 - Ritorno "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/vvvp4qmwulbr 
-- passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
-- passo "findvideos su "1x01 - Ritorno "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/er8yw75c 
+Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 1 "
+- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/w5n3gtdc 
+- passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty 
+- passo "findvideos su "1x01 - Episodio 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/67k655l2n6tn 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
@@ -215,7 +215,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Rain Man - L'uomo della pioggia"
 - passo "findvideos su "Rain Man - L'uomo della pioggia"": VUOTO 
 - passo "findvideos su "Rain Man - L'uomo della pioggia"": VUOTO 
-- passo "findvideos su "Io e Annie"": VUOTO 
+- passo "findvideos su "The Voyeurs"": VUOTO 
 
 ### lordchannel
 Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
@@ -226,8 +226,8 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
 - passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Inga Lindstrom - Una blogger in cucina"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Tolo tolo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "12 giorni di regali"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Mamma, ho riperso l'aereo: mi sono smarr"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "

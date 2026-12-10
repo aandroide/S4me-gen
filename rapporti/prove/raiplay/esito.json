@@ -25,7 +25,7 @@
   {
    "passo": "peliculas su \"A\"",
    "esito": "OK",
-   "voci": 13
+   "voci": 12
   },
   {
    "passo": "findvideos su \"A caccia del vedovo d'oro\"",
@@ -72,6 +72,32 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str14 10 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 36
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 30
+      }
+     ]
+    },
+    {
      "voce": "str13 09 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -80,20 +106,20 @@
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 25
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 32
+       "titoli": 35
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 25
+       "titoli": 30
       }
      ]
     },
@@ -122,32 +148,6 @@
        "titoli": 31
       }
      ]
-    },
-    {
-     "voce": "str11 07 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 28
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 29
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ]
     }
    ]
   },
@@ -161,13 +161,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 23
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 31
+     "titoli": 29
     },
     {
      "voce": "Un Natale da Favola",
@@ -233,7 +233,7 @@
    "voce": "Programmi TV",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 12,
+   "sottovoci": 13,
    "figli": [
     {
      "voce": "Intrattenimento",
@@ -265,7 +265,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Docu-serie Original",
@@ -288,10 +288,10 @@
    "sottovoci": 14,
    "figli": [
     {
-     "voce": "I regali di RaiPlay Bambini",
+     "voce": "I regali di RaiPlay Bambini--",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Popcorn & Slitte",
@@ -343,7 +343,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 28
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -434,8 +434,8 @@
     "tipo undefined, in Kodi appare come cartella: To be",
     "tipo undefined, in Kodi appare come cartella: Fumbleland",
     "tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!",
-    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream",
-    "tipo undefined, in Kodi appare come cartella: Cicatrici"
+    "tipo undefined, in Kodi appare come cartella: Cicatrici",
+    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream"
    ],
    "esito": "OK",
    "titoli": 8
@@ -447,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.6,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

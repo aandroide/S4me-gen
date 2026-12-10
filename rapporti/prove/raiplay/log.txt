@@ -24,11 +24,11 @@ Canale raiplay | indirizzo https://www.raiplay.it
       peliculas | C | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
       peliculas | D | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
 == peliculas su "A"
-   -> 13 voci
+   -> 12 voci
       findvideos | A caccia del vedovo d'oro | https://www.raiplay.it/programmi/acacciadelvedovodoro
       findvideos | A ciascuno il suo | https://www.raiplay.it/programmi/aciascunoilsuo
       findvideos | A mano disarmata | https://www.raiplay.it/programmi/amanodisarmata
-      findvideos | A Private War | https://www.raiplay.it/programmi/aprivatewar
+      findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
    -> 1 voci
       play | A caccia del vedovo d'oro | https://download-rai-it.akamaized.net/video_no_available.mp4
@@ -50,21 +50,21 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> OK 25 
-   SEZIONE Rai 2 -> OK 32 
-   SEZIONE Rai 3 -> OK 25 
+   SEZIONE Rai 1 -> ERRORE MissingSchema
+   SEZIONE Rai 2 -> OK 36 
+   SEZIONE Rai 3 -> OK 30 
+   SEZIONE str14 10 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
+   SEZIONE Rai 2 -> OK 35 
+   SEZIONE Rai 3 -> OK 30 
    SEZIONE str13 09 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> OK 35 
    SEZIONE Rai 2 -> OK 36 
    SEZIONE Rai 3 -> OK 31 
    SEZIONE str12 08 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> OK 28 
-   SEZIONE Rai 2 -> OK 29 
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str11 07 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 22 
-   SEZIONE Da non perdere -> OK 31 
+   SEZIONE Novità -> OK 23 
+   SEZIONE Da non perdere -> OK 29 
    SEZIONE Un Natale da Favola -> OK 28 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 27 
@@ -79,11 +79,11 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 26 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 25 
+   SEZIONE I regali di RaiPlay Bambini-- -> OK 26 
    SEZIONE Popcorn & Slitte -> OK 43 
    SEZIONE I Cult dei Bambini -> OK 23 
    SEZIONE Bambini -> SOTTOMENU  
@@ -91,7 +91,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Next Star -> OK 22 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 27 
+   SEZIONE Da non perdere -> OK 28 
    SEZIONE Natale in casa De Filippo -> OK 25 
    SEZIONE Musica classica -> OK 25 
    SEZIONE Musica e Teatro -> SOTTOMENU  
@@ -110,8 +110,8 @@ Canale raiplay | indirizzo https://www.raiplay.it
       PROBLEMA: tipo undefined, in Kodi appare come cartella: To be
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Fumbleland
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Cicatrici
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream
 SEZIONI: 13 ok su 14
    SEZIONE SENZA TITOLI: Learning | ERRORE JSONDecodeError
 VERDETTO: ARRIVA AL VIDEO

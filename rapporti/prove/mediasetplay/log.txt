@@ -6,7 +6,7 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 117 voci
+   -> 121 voci
       findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
       findvideos | Bumblebee | https://mediasetinfinity.mediaset.it/movie/bumblebee/bumblebee_F309330601000102
       findvideos | Midway | https://mediasetinfinity.mediaset.it/movie/midway/midway_F309947801000102
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | Inga Lindstrom - Una blogger in cucina | https://mediasetinfinity.mediaset.it/movie/ingalindstromunabloggerincucina/inga-lindstrom-una-blogge
-      findvideos | Bumblebee | https://mediasetinfinity.mediaset.it/movie/bumblebee/bumblebee_F309330601000102
-      findvideos | Mamma, ho riperso l'aereo: mi sono smarrito a New York | https://mediasetinfinity.mediaset.it/movie/mammahoripersolaereomisonosmarritoanewyork/mamma-ho-riper
-      findvideos | Tornando a casa per Natale | https://mediasetinfinity.mediaset.it/movie/tornandoacasapernatale/tornando-a-casa-per-natale_F308869
-== findvideos su "Inga Lindstrom - Una blogger in cucina"
+      findvideos | 12 giorni di regali | https://mediasetinfinity.mediaset.it/movie/12giornidiregali/12-giorni-di-regali_F311240901000101
+      findvideos | Una cella in due | https://mediasetinfinity.mediaset.it/movie/unacellaindue/una-cella-in-due_F303302901000101
+      findvideos | Quel bravo ragazzo | https://mediasetinfinity.mediaset.it/movie/quelbravoragazzo/quel-bravo-ragazzo_F306965301000101
+      findvideos | Il GGG - Il grande gigante gentile | https://mediasetinfinity.mediaset.it/movie/ilgggilgrandegigantegentile/il-ggg-il-grande-gigante-gent
+== findvideos su "12 giorni di regali"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -45,11 +45,11 @@ KeyError: 'response'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
+      findvideos | Mamma, ho riperso l'aereo: mi sono smarrito a New York | https://mediasetinfinity.mediaset.it/movie/mammahoripersolaereomisonosmarritoanewyork/mamma-ho-riper
       findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
-      findvideos | Black site - La tana del lupo | https://mediasetinfinity.mediaset.it/movie/blacksitelatanadellupo/black-site-la-tana-del-lupo_F31215
       findvideos | Harry Potter e l'ordine della fenice | https://mediasetinfinity.mediaset.it/movie/harrypotterelordinedellafenice/harry-potter-e-lordine-del
-      findvideos | My best friend's Christmas | https://mediasetinfinity.mediaset.it/movie/mybestfriendschristmas/my-best-friends-christmas_F3112435
-== findvideos su "Tolo tolo"
+      findvideos | Black site - La tana del lupo | https://mediasetinfinity.mediaset.it/movie/blacksitelatanadellupo/black-site-la-tana-del-lupo_F31215
+== findvideos su "Mamma, ho riperso l'aereo: mi sono smarr"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -90,7 +90,7 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 40 
    SEZIONE Replay -> OK 20 
-   SEZIONE •• Tutti i Film -> OK 57 
+   SEZIONE •• Tutti i Film -> OK 55 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
@@ -99,30 +99,30 @@ Nessuna voce da riprodurre trovata
    SEZIONE NCIS - Unità anticrimine 14 -> OK 2 
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
-   SEZIONE My Sweet Lie -> OK 5 
    SEZIONE Love For Rent -> OK 3 
+   SEZIONE My Sweet Lie -> OK 5 
    SEZIONE Segreti di famiglia 3 -> OK 5 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
+   SEZIONE La promessa -> OK 7 
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE Forbidden Fruit 5 -> OK 4 
-   SEZIONE Beautiful -> OK 6 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE One Piece 18 -> OK 2 
    SEZIONE Dragon Ball GT -> OK 12 
-   SEZIONE Captain Tsubasa 2 -> OK 36 
+   SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
-   SEZIONE Il Gattopardo -> OK 2 
    SEZIONE I Simpson -> OK 5 
-   SEZIONE C.S.I. Scena del crimine 12 -> OK 5 
+   SEZIONE Il Gattopardo -> OK 2 
+   SEZIONE NCIS: Los Angeles 7 -> OK 7 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
-   SEZIONE Love For Rent -> OK 3 
    SEZIONE My Sweet Lie -> OK 5 
+   SEZIONE Love For Rent -> OK 3 
    SEZIONE •• Serie Turche -> SOTTOMENU  
    SEZIONE This is me 2026 -> OK 4 
+   SEZIONE Panariello sotto l'albero 2026 -> OK 4 
    SEZIONE Le Iene presentano: Inside Autunno 2026 -> OK 4 
-   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
    SEZIONE OK, il prezzo è giusto! -> OK 4 
    SEZIONE Amici 26 -> OK 10 
@@ -130,7 +130,7 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
    SEZIONE Amici 26 -> OK 10 
    SEZIONE Uomini e Donne 2026/2027 -> OK 10 
-   SEZIONE This is me 2026 -> OK 4 
+   SEZIONE Il prossimo capitolo - 5 aziende, 5 storie, 1 sfida: il passaggio generazionale -> OK 2 
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Lo straordinario mondo di Gumball -> OK 9 
    SEZIONE Teen Titans Go! -> OK 10 
@@ -142,10 +142,10 @@ Nessuna voce da riprodurre trovata
    SEZIONE La casa delle bambole di Gabby -> OK 6 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
+   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 12 
    SEZIONE Holly e Benji Forever -> OK 52 
-   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 9 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 16 
+   SEZIONE •• Tutti i Documentari -> OK 15 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Enigmi alieni 5 -> OK 10 
    SEZIONE La città che non ti aspetti - Milano in controluce -> OK 2 
