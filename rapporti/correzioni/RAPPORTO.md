@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 4, CORRETTO IN PARTE 4, ROTTO 4, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 4, CORRETTO IN PARTE 4, ROTTO 5, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
 
 ## CORRETTO (4)
 
@@ -72,7 +72,7 @@ Sito: https://altadefinizione-01.ws
 - ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html
 -   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (36 card) e peggiore: scelgo i dati incorporati
+-   la regex sul codice html (40 card) e peggiore: scelgo i dati incorporati
 -   peliculas: riscritta dai dati incorporati
 - file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
@@ -123,7 +123,7 @@ Sito: https://il-geniodellostreaming.one
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 - riga per channels.json: "ilgeniodellostreaming_cam": "https://il-geniodellostreaming.blog",
 
-## ROTTO (4)
+## ROTTO (5)
 
 ### cineblog001
 Sito: https://cine-blog01.one
@@ -162,6 +162,21 @@ Sito: https://www.animeworld.ac
 -   regex proposta: 249 titoli su 228 card | gruppi persi: episode, year
 -   non applicata al file: la funzione ha piu varianti di regex
 
+### italiafilm
+Sito: https://italia-film.lifestyle
+- ROTTO: list /film/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_film.html
+-   nessuna regex sostitutiva trovata automaticamente in /film/
+- ROTTO: list /cinema/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_cinema.html
+-   nessuna regex sostitutiva trovata automaticamente in /cinema/
+- ROTTO: list /sub-ita/ | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_sub_ita.html
+-   nessuna regex sostitutiva trovata automaticamente in /sub-ita/
+- ROTTO: list /top-del-mese.html | patronBlock non trova nessun blocco
+-   campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_top_del_mese_html.html
+-   nessuna regex sostitutiva trovata automaticamente in /top-del-mese.html
+
 ### metalvideo
 Sito: https://metalvideo.com
 - indirizzo scritto nel canale: https://metalvideo.com
@@ -186,15 +201,11 @@ Sito: https://tanti-film.blog
 -   non applicata al file: la funzione ha piu varianti di regex
 - riga per channels.json: "tantifilm": "https://tanti-film.cv",
 
-## DOMINIO PARCHEGGIATO (4)
+## DOMINIO PARCHEGGIATO (3)
 
 ### animealtadefinizione
 Sito: https://www.domainname.de
 - la home di https://www.domainname.de sembra un dominio in vendita o vuoto | motivo: frase "Domainname.de" | link: 23 | dimensione: 25306 | titolo: Buy & sell domains safely | Domainname.de
-
-### italiafilm
-Sito: https://italia-film.lifestyle
-- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1615 | titolo: nessuno
 
 ### lordchannel
 Sito: https://lordchannel.net
@@ -202,16 +213,16 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27613 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27504 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5634 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5662 byte): non e un cambio di struttura
-- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5655 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5650 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5670 byte): non e un cambio di struttura
+- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5663 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (9)
 
@@ -321,14 +332,12 @@ Sito: https://www.discoveryplus.com
 - OK: https://eu1-prod-direct.discoveryplus.com | html
 
 ### eurostreaming
-Sito: https://eurostream.beer
-- il sito reindirizza a un altro indirizzo: https://eurostream.buzz (in channels.json c'e https://eurostream.beer)
+Sito: https://eurostream.buzz
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 93 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
-- riga per channels.json: "eurostreaming": "https://eurostream.buzz",
 
 ### hd4me
 Sito: https://hd4me.net
@@ -376,7 +385,7 @@ Sito: https://pluto.tv
 
 ### raiplay
 Sito: https://www.raiplay.it
-- attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en
+- attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.parental_control_level
 - OK: https://www.raiplay.it/dirette | html
 - OK: https://www.raiplay.it/guidatv.json | json, struttura invariata
 - OK: https://www.raiplay.it/guidatv | html

@@ -46,7 +46,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (36 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (40 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -225,21 +225,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Permafrost",
-      "url": "/gratis/1625106-permafrost-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+      "title": "Bad Day",
+      "url": "/gratis/1515392-bad-day-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/al623Fg6A586GAOkOJPxRerMFW9.jpg",
       "year": "2026"
      },
      {
-      "title": "KATSEYE: Wild Hearts",
-      "url": "/gratis/1728113-katseye-wild-hearts-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+      "title": "In nome di altri",
+      "url": "/gratis/1623160-in-nome-di-altri-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "year": "2026"
      },
      {
-      "title": "The Invite - Il piacere è tutto nostro",
-      "url": "/gratis/950028-the-invite-il-piacere-e-tutto-nostro-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "title": "Corpus Delicti",
+      "url": "/gratis/1477583-corpus-delicti-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/8ErdJXLWWCSjHgDV4hHHkwYfcqG.jpg",
       "year": "2026"
      }
     ],
@@ -253,19 +253,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "L'omicidio di JonBenét Ramsey",
+      "url": "/gratis/270596-l-omicidio-di-jonbenet-ramsey-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+     },
+     {
+      "title": "Lil Kev",
+      "url": "/gratis/283141-lil-kev-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg"
+     },
+     {
       "title": "Who the Hell Is Hamish?",
       "url": "/gratis/331480-who-the-hell-is-hamish-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-     },
-     {
-      "title": "YOLANTHE",
-      "url": "/gratis/290388-yolanthe-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg"
-     },
-     {
-      "title": "Bunt",
-      "url": "/gratis/338215-bunt-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
      }
     ],
     "perse": [
@@ -278,19 +278,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "L'omicidio di JonBenét Ramsey",
+      "url": "/gratis/270596-l-omicidio-di-jonbenet-ramsey-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+     },
+     {
+      "title": "Lil Kev",
+      "url": "/gratis/283141-lil-kev-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg"
+     },
+     {
       "title": "Who the Hell Is Hamish?",
       "url": "/gratis/331480-who-the-hell-is-hamish-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-     },
-     {
-      "title": "YOLANTHE",
-      "url": "/gratis/290388-yolanthe-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg"
-     },
-     {
-      "title": "Bunt",
-      "url": "/gratis/338215-bunt-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
      }
     ],
     "perse": [
@@ -338,21 +338,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Permafrost",
-      "url": "/cb01-streaming/1625106-permafrost",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+      "title": "Bad Day",
+      "url": "/cb01-streaming/1515392-bad-day",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/al623Fg6A586GAOkOJPxRerMFW9.jpg",
       "year": "2026"
      },
      {
-      "title": "KATSEYE: Wild Hearts",
-      "url": "/cb01-streaming/1728113-katseye-wild-hearts",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+      "title": "In nome di altri",
+      "url": "/cb01-streaming/1623160-in-nome-di-altri",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "year": "2026"
      },
      {
-      "title": "The Invite - Il piacere è tutto nostro",
-      "url": "/cb01-streaming/950028-the-invite-il-piacere-e-tutto-nostro",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "title": "Corpus Delicti",
+      "url": "/cb01-streaming/1477583-corpus-delicti",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/8ErdJXLWWCSjHgDV4hHHkwYfcqG.jpg",
       "year": "2026"
      }
     ],
@@ -364,19 +364,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "L'omicidio di JonBenét Ramsey",
+      "url": "/cb01-streaming/270596-l-omicidio-di-jonbenet-ramsey",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+     },
+     {
+      "title": "Lil Kev",
+      "url": "/cb01-streaming/283141-lil-kev",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg"
+     },
+     {
       "title": "Who the Hell Is Hamish?",
       "url": "/cb01-streaming/331480-who-the-hell-is-hamish",
       "thumb": "https://img.cine-blog01.click/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-     },
-     {
-      "title": "YOLANTHE",
-      "url": "/cb01-streaming/290388-yolanthe",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg"
-     },
-     {
-      "title": "Bunt",
-      "url": "/cb01-streaming/338215-bunt",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
      }
     ],
     "perse": []
@@ -419,10 +419,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -528,22 +528,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-iceblade-sorcerer-shall-rule-the-world-2.fFixi/J8uFi39oaF",
-      "thumb": "https://img.animeworld.ac/locandine/fFixi.jpg",
-      "title": "The Iceblade Sorcerer Shall Rule the World 2",
+      "url": "/play/onegai-aipri.xMK9p/cZGpJ59sqL",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys/2HgFUfC3MR",
-      "thumb": "https://img.animeworld.ac/locandine/lOx41.jpg",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "lang": null
-     },
-     {
-      "url": "/play/the-ramparts-of-ice-2-ita.tIRf9/GypeBjzgEY",
-      "thumb": "https://img.animeworld.ac/locandine/lufxq.png",
-      "title": "The Ramparts of Ice 2",
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb/AWf2ZxfMHx",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
       "lang": "ITA"
+     },
+     {
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc.kZBdr/227M6sunzp",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
+      "lang": null
      }
     ],
     "perse": [
@@ -557,22 +557,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-iceblade-sorcerer-shall-rule-the-world-2.fFixi/J8uFi39oaF",
-      "thumb": "https://img.animeworld.ac/locandine/fFixi.jpg",
-      "title": "The Iceblade Sorcerer Shall Rule the World 2",
+      "url": "/play/onegai-aipri.xMK9p/cZGpJ59sqL",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys/2HgFUfC3MR",
-      "thumb": "https://img.animeworld.ac/locandine/lOx41.jpg",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "lang": null
-     },
-     {
-      "url": "/play/the-ramparts-of-ice-2-ita.tIRf9/GypeBjzgEY",
-      "thumb": "https://img.animeworld.ac/locandine/lufxq.png",
-      "title": "The Ramparts of Ice 2",
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb/AWf2ZxfMHx",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
       "lang": "ITA"
+     },
+     {
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc.kZBdr/227M6sunzp",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
+      "lang": null
      }
     ],
     "perse": [
@@ -586,22 +586,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-iceblade-sorcerer-shall-rule-the-world-2.fFixi/J8uFi39oaF",
-      "thumb": "https://img.animeworld.ac/locandine/fFixi.jpg",
-      "title": "The Iceblade Sorcerer Shall Rule the World 2",
+      "url": "/play/onegai-aipri.xMK9p/cZGpJ59sqL",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys/2HgFUfC3MR",
-      "thumb": "https://img.animeworld.ac/locandine/lOx41.jpg",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "lang": null
-     },
-     {
-      "url": "/play/the-ramparts-of-ice-2-ita.tIRf9/GypeBjzgEY",
-      "thumb": "https://img.animeworld.ac/locandine/lufxq.png",
-      "title": "The Ramparts of Ice 2",
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb/AWf2ZxfMHx",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
       "lang": "ITA"
+     },
+     {
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc.kZBdr/227M6sunzp",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
+      "lang": null
      }
     ],
     "perse": [
@@ -615,22 +615,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-iceblade-sorcerer-shall-rule-the-world-2.fFixi/J8uFi39oaF",
-      "thumb": "https://img.animeworld.ac/locandine/fFixi.jpg",
-      "title": "The Iceblade Sorcerer Shall Rule the World 2",
+      "url": "/play/onegai-aipri.xMK9p/cZGpJ59sqL",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys/2HgFUfC3MR",
-      "thumb": "https://img.animeworld.ac/locandine/lOx41.jpg",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "lang": null
-     },
-     {
-      "url": "/play/the-ramparts-of-ice-2-ita.tIRf9/GypeBjzgEY",
-      "thumb": "https://img.animeworld.ac/locandine/lufxq.png",
-      "title": "The Ramparts of Ice 2",
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb/AWf2ZxfMHx",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
       "lang": "ITA"
+     },
+     {
+      "url": "/play/tokyo-revengers-war-of-the-three-titan-arc.kZBdr/227M6sunzp",
+      "thumb": "https://img.animeworld.ac/locandine/kZBdr.jpg",
+      "title": "Tokyo Revengers: War of the Three Titan Arc",
+      "lang": null
      }
     ],
     "perse": [
@@ -644,16 +644,14 @@
   "canale": "eurostreaming",
   "stato": "OK",
   "dettagli": [
-   "il sito reindirizza a un altro indirizzo: https://eurostream.buzz (in channels.json c'e https://eurostream.beer)",
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 93 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
   "correzione": false,
-  "host": "https://eurostream.beer",
-  "nuovo_host": "https://eurostream.buzz"
+  "host": "https://eurostream.buzz"
  },
  {
   "canale": "eurostreaming_actor",
@@ -792,9 +790,20 @@
  },
  {
   "canale": "italiafilm",
-  "stato": "DOMINIO PARCHEGGIATO",
+  "stato": "ROTTO",
   "dettagli": [
-   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 1615 | titolo: nessuno"
+   "ROTTO: list /film/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_film.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /film/",
+   "ROTTO: list /cinema/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_cinema.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /cinema/",
+   "ROTTO: list /sub-ita/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_sub_ita.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /sub-ita/",
+   "ROTTO: list /top-del-mese.html | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/italiafilm/pagina_list_top_del_mese_html.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /top-del-mese.html"
   ],
   "correzione": false,
   "host": "https://italia-film.lifestyle"
@@ -921,7 +930,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.tech_datetime_en",
+   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.parental_control_level",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -939,7 +948,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27613 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27504 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -1002,21 +1011,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Permafrost",
-      "url": "/guarda/1625106-permafrost-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+      "title": "Bad Day",
+      "url": "/guarda/1515392-bad-day-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/al623Fg6A586GAOkOJPxRerMFW9.jpg",
       "year": "2026"
      },
      {
-      "title": "KATSEYE: Wild Hearts",
-      "url": "/guarda/1728113-katseye-wild-hearts-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+      "title": "In nome di altri",
+      "url": "/guarda/1623160-in-nome-di-altri-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "year": "2026"
      },
      {
-      "title": "The Invite - Il piacere è tutto nostro",
-      "url": "/guarda/950028-the-invite-il-piacere-e-tutto-nostro-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+      "title": "Corpus Delicti",
+      "url": "/guarda/1477583-corpus-delicti-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/8ErdJXLWWCSjHgDV4hHHkwYfcqG.jpg",
       "year": "2026"
      }
     ],
@@ -1030,19 +1039,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "L'omicidio di JonBenét Ramsey",
+      "url": "/guarda/270596-l-omicidio-di-jonbenet-ramsey-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+     },
+     {
+      "title": "Lil Kev",
+      "url": "/guarda/283141-lil-kev-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg"
+     },
+     {
       "title": "Who the Hell Is Hamish?",
       "url": "/guarda/331480-who-the-hell-is-hamish-streaming",
       "thumb": "https://img.tanti-film.cv/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
-     },
-     {
-      "title": "YOLANTHE",
-      "url": "/guarda/290388-yolanthe-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg"
-     },
-     {
-      "title": "Bunt",
-      "url": "/guarda/338215-bunt-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg"
      }
     ],
     "perse": [
