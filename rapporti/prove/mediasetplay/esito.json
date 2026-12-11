@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 121
+   "voci": 120
   },
   {
    "passo": "findvideos su \"Red\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"12 giorni di regali\"",
+   "passo": "findvideos su \"A ruota libera\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -111,25 +111,25 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 19,
    "figli": [
-    {
-     "voce": "Viola come il mare - Terza stagione",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
     {
      "voce": "NCIS - Unità anticrimine 14",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 1
     },
     {
      "voce": "Il Gattopardo",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
+    },
+    {
+     "voce": "Viola come il mare - Terza stagione",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     }
    ]
   },
@@ -149,7 +149,7 @@
      "voce": "My Sweet Lie",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     },
     {
      "voce": "Segreti di famiglia 3",
@@ -207,7 +207,7 @@
      "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 15
     },
     {
      "voce": "Orizzonti Pokémon",
@@ -224,22 +224,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "I Simpson",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
      "voce": "Il Gattopardo",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
     },
     {
+     "voce": "I Simpson",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
+    },
+    {
      "voce": "NCIS: Los Angeles 7",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 8
     }
    ]
   },
@@ -256,16 +256,16 @@
      "titoli": 4
     },
     {
-     "voce": "My Sweet Lie",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "My Sweet Lie",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
     }
    ]
   },
@@ -273,7 +273,7 @@
    "voce": "•• Programmi TV Prima serata",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 16,
+   "sottovoci": 15,
    "figli": [
     {
      "voce": "This is me 2026",
@@ -282,13 +282,13 @@
      "titoli": 4
     },
     {
-     "voce": "Panariello sotto l'albero 2026",
+     "voce": "Le Iene 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 6
     },
     {
-     "voce": "Le Iene presentano: Inside Autunno 2026",
+     "voce": "Panariello sotto l'albero 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -308,16 +308,16 @@
      "titoli": 4
     },
     {
-     "voce": "Amici 26",
+     "voce": "La ruota della fortuna 2025/2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 5
     },
     {
-     "voce": "Uomini e Donne 2026/2027",
+     "voce": "Realpolitik 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 2
     }
    ]
   },
@@ -366,13 +366,13 @@
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 12
     },
     {
-     "voce": "Looney Tunes Cartoons",
+     "voce": "Orizzonti Pokémon",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 3
     }
    ]
   },
@@ -395,10 +395,10 @@
      "titoli": 10
     },
     {
-     "voce": "La casa delle bambole di Gabby",
+     "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 5
     }
    ]
   },
@@ -418,7 +418,7 @@
      "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 15
     },
     {
      "voce": "Holly e Benji Forever",
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 15
+   "titoli": 17
   },
   {
    "voce": "•• Documentari più visti",
@@ -453,13 +453,13 @@
      "titoli": 10
     },
     {
-     "voce": "La città che non ti aspetti - Milano in controluce",
+     "voce": "Universo ai raggi X 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 8
     },
     {
-     "voce": "Enigmi alieni 9",
+     "voce": "La città che non ti aspetti - Milano in controluce",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2

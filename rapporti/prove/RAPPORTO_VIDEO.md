@@ -60,9 +60,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista "Most Popular "
-- passo "lista "Most Popular "": VUOTO 
-- passo "lista "One Song Radio: "Christmas (Baby Please "": VUOTO 
+Sito:  | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -144,10 +142,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.beer | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 1 "
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/w5n3gtdc 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - I’m Out, Bitches! "
+- passo "findvideos su "1x01 - I’m Out, Bitches! "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/c8bm9vtl 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty 
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/67k655l2n6tn 
+- passo "findvideos su "1x01 - I’m Out, Bitches! "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/ttnpha6nbuui 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
@@ -212,9 +210,9 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 - passo "lista "•• Top 10"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 
 ### justwatch
-Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Rain Man - L'uomo della pioggia"
-- passo "findvideos su "Rain Man - L'uomo della pioggia"": VUOTO 
-- passo "findvideos su "Rain Man - L'uomo della pioggia"": VUOTO 
+Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Balle spaziali"
+- passo "findvideos su "Balle spaziali"": VUOTO 
+- passo "findvideos su "Balle spaziali"": VUOTO 
 - passo "findvideos su "The Voyeurs"": VUOTO 
 
 ### lordchannel
@@ -226,7 +224,7 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
 - passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "12 giorni di regali"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "A ruota libera"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
 - passo "findvideos su "Mamma, ho riperso l'aereo: mi sono smarr"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo

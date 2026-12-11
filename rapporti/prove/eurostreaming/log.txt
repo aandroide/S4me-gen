@@ -1,23 +1,21 @@
-Canale eurostreaming | indirizzo https://eurostream.beer
+Canale eurostreaming | indirizzo https://eurostream.buzz
 == mainlist
    -> 6 voci
-      peliculas | • Serie TV | https://eurostream.beer
-      peliculas | • Anime | https://eurostream.beer/category/anime-cartoni-animati/
-      peliculas | • Aggiornamenti | https://eurostream.beer/nuovi-ep-aggiornamento/
-      peliculas | • Archivio | https://eurostream.beer/category/serie-tv-archive/
+      peliculas | • Serie TV | https://eurostream.buzz
+      peliculas | • Anime | https://eurostream.buzz/category/anime-cartoni-animati/
+      peliculas | • Aggiornamenti | https://eurostream.buzz/nuovi-ep-aggiornamento/
+      peliculas | • Archivio | https://eurostream.buzz/category/serie-tv-archive/
 == lista "• Serie TV"
    -> 19 voci
-      episodios | Forbidden Fruit | https://eurostream.buzz/forbidden-fruit/
-      episodios | Schooled | https://eurostream.buzz/schooled/
-      episodios | Chicago Fire | https://eurostream.buzz/chicago-fire-37/
-      episodios | Soy Luna | https://eurostream.buzz/soy-luna/
-== episodios su "Forbidden Fruit"
-   -> 521 voci
-      findvideos | 1x01 - Episodio 1  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x02 - Episodio 2  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x03 - Episodio 3  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x04 - Episodio 4  | https://eurostream.buzz/forbidden-fruit/
-== findvideos su "1x01 - Episodio 1 "
+      episodios | Wentworth: Halfway Home | https://eurostream.buzz/wentworth-halfway-home/
+      episodios | Percy Jackson e gli dei dell’Olimpo | https://eurostream.buzz/percy-jackson-e-gli-dei-dell-olimpo/
+      episodios | Dig | https://eurostream.buzz/dig-2026/
+      episodios | Time | https://eurostream.buzz/time-2021/
+== episodios su "Wentworth: Halfway Home"
+   -> 2 voci
+      findvideos | 1x01 - I’m Out, Bitches!  | https://eurostream.buzz/wentworth-halfway-home/
+      add_serie_to_library | txt30161 %s | https://eurostream.buzz/wentworth-halfway-home/
+== findvideos su "1x01 - I’m Out, Bitches! "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -34,7 +32,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/w5n3gtdc
+Exception: Not un-shortened link: https://clicka.cc/mix/c8bm9vtl
 
 == lista "• Anime"
    -> 19 voci
@@ -69,17 +67,15 @@ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty
 
 == lista "• Aggiornamenti"
    -> 21 voci
-      episodios | 5x02 - Forbidden Fruit - Episodio 2 | https://eurostream.buzz/forbidden-fruit/
-      episodios | 15x08 - Chicago Fire - Sanctuary  | https://eurostream.buzz/chicago-fire-37/
-      episodios | 24x07 - NCIS - Unità anticrimine - Lucky Shot  | https://eurostream.buzz/ncis-6/
-      episodios | 8x10 - The Kardashians (2022) - Episodio 10 | https://eurostream.buzz/the-kardashians-2022-o/
-== episodios su "5x02 - Forbidden Fruit - Episodio 2"
-   -> 521 voci
-      findvideos | 1x01 - Episodio 1  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x02 - Episodio 2  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x03 - Episodio 3  | https://eurostream.buzz/forbidden-fruit/
-      findvideos | 1x04 - Episodio 4  | https://eurostream.buzz/forbidden-fruit/
-== findvideos su "1x01 - Episodio 1 "
+      episodios | 1x01 - Wentworth: Halfway Home - I'm Out, Bitches!  | https://eurostream.buzz/wentworth-halfway-home/
+      episodios | 3x07 - Percy Jackson e gli dei dell’Olimpo - Metto su qualch | https://eurostream.buzz/percy-jackson-e-gli-dei-dell-olimpo/
+      episodios | 4x04 - Yellowjackets - Sfruttare i deboli | https://eurostream.buzz/yellowjackets/
+      episodios | 1x04 - War: Il divorzio del secolo (2026) - Canta | https://eurostream.buzz/war-il-divorzio-del-secolo-2026/
+== episodios su "1x01 - Wentworth: Halfway Home - I'm Out"
+   -> 2 voci
+      findvideos | 1x01 - I’m Out, Bitches!  | https://eurostream.buzz/wentworth-halfway-home/
+      add_serie_to_library | txt30161 %s | https://eurostream.buzz/wentworth-halfway-home/
+== findvideos su "1x01 - I’m Out, Bitches! "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -96,7 +92,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/delta/67k655l2n6tn
+Exception: Not un-shortened link: https://clicka.cc/delta/ttnpha6nbuui
 
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
@@ -107,8 +103,8 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Serie TV -> OK 18 
    SEZIONE • Anime -> OK 18 
    SEZIONE • Aggiornamenti -> OK 20 
+      PROBLEMA: titolo rovinato: 3x07 - Percy Jackson e gli dei dell’Olimpo - Metto su qualche milione 
    SEZIONE • Archivio -> OK 18 
-   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://eurostream.beer/?s=avatar', 'status': 403, 'byte': 5700, 'titolo_pagina': 'Just a moment...'}
-SEZIONI: 4 ok su 5
-   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
-VERDETTO: SI FERMA A: findvideos su "1x01 - Episodio 1 "
+   SEZIONE txt70741 … -> OK 11 
+SEZIONI: 5 ok su 5
+VERDETTO: SI FERMA A: findvideos su "1x01 - I’m Out, Bitches! "
