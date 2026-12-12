@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 4, CORRETTO IN PARTE 4, ROTTO 5, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, NON VERIFICATO 5, OK 20, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 4, CORRETTO IN PARTE 3, ROTTO 7, DOMINIO PARCHEGGIATO 3, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 9, CLOUDFLARE 3, NON VERIFICATO 5, OK 16, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
 
 ## CORRETTO (4)
 
@@ -56,26 +56,7 @@ Sito: https://guardaseriex.cyou
 - file corretto scritto in rapporti/correzioni/guardaserieicu: 1 pagine su 1 ora trovano titoli
 - riga per channels.json: "guardaserieicu": "https://guardaseriex.blog",
 
-## CORRETTO IN PARTE (4)
-
-### altadefinizione01
-Sito: https://altadefinizione-01.ws
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- ROTTO: peliculas /lastnews/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_lastnews.html
--   dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati
-- ROTTO: peliculas /cinema/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_cinema.html
--   regex proposta: 60 titoli su 59 card | gruppi persi: duration, episode, genre, plot, quality, rating
--   non applicata al file: la funzione ha piu varianti di regex
-- ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html
--   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (40 card) e peggiore: scelgo i dati incorporati
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli
-- attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
+## CORRETTO IN PARTE (3)
 
 ### cinetecadibologna
 Sito: http://cinestore.cinetecadibologna.it
@@ -123,7 +104,14 @@ Sito: https://il-geniodellostreaming.one
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 - riga per channels.json: "ilgeniodellostreaming_cam": "https://il-geniodellostreaming.blog",
 
-## ROTTO (5)
+## ROTTO (7)
+
+### accuradio
+Sito: https://www.accuradio.com
+- indirizzo scritto nel canale: https://www.accuradio.com
+- ROTTO: peliculas / | patron non trova titoli
+-   campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html
+-   nessuna regex sostitutiva trovata automaticamente in /
 
 ### cineblog001
 Sito: https://cine-blog01.one
@@ -187,13 +175,26 @@ Sito: https://metalvideo.com
 -   campione della pagina salvato in rapporti/correzioni/metalvideo/pagina_peliculas_videos_top.html
 -   nessuna regex sostitutiva trovata automaticamente in /videos/top
 
+### streamingcommunity
+Sito: https://streamingcommunityz.place
+- home https://streamingcommunityz.place: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Pagina film (sliders) | /it/movies non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Pagina serie TV (sliders) | /it/tv-shows non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Archivio | /it/archive non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Archivio film | /it/archive?type=movie non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Archivio serie TV | /it/archive?type=tv non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Archivio per nome | /it/archive?sort=name non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Ricerca | /it/search?q=matrix non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: Generi | /it/movies non trova props.genres FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- PROBLEMA: nessuna serie trovata in /it/archive?type=tv per provare stagioni ed episodi
+
 ### tantifilm
 Sito: https://tanti-film.blog
 - sito protetto da Cloudflare: pagine scaricate con FlareSolverr
 - il sito reindirizza a un altro indirizzo: https://tanti-film.cv (in channels.json c'e https://tanti-film.blog)
 - ROTTO: peliculas /film | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html
--   regex proposta: 164 titoli su 164 card | gruppi persi: quality
+-   regex proposta: 165 titoli su 164 card | gruppi persi: quality
 -   non applicata al file: la funzione ha piu varianti di regex
 - ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html
@@ -213,16 +214,16 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27504 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27626 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5650 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5670 byte): non e un cambio di struttura
-- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5663 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5638 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5666 byte): non e un cambio di struttura
+- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5659 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (9)
 
@@ -262,11 +263,25 @@ Sito: http://ww25.mondoserietv.club
 Sito: https://piratestreaming.design
 - il nome del sito non esiste piu (DNS) (https://piratestreaming.design)
 
+## CLOUDFLARE (3)
+
+### altadefinizione01
+Sito: https://altadefinizione-01.ws
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizione-01.ws)
+
+### altadefinizioneclick
+Sito: https://altadefinizionex.ink
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizionex.ink)
+
+### eurostreaming
+Sito: https://eurostream.buzz
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl (https://eurostream.buzz)
+
 ## NON VERIFICATO (5)
 
 ### animeunity
 Sito: https://animeunity.cv
-- home https://animeunity.cv: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
+- home https://animeunity.cv: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds.
 - non controllabile senza parametri: https://animeunity.cv/archive (FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl)
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
@@ -285,9 +300,10 @@ Sito: https://streamingita.homes
 
 ### vixsrc
 Sito: https://vixsrc.to
+- home https://vixsrc.to: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (20)
+## OK (16)
 
 ### 1337x
 Sito: https://1337x.to
@@ -295,19 +311,6 @@ Sito: https://1337x.to
 - sito protetto da Cloudflare: pagine scaricate con FlareSolverr
 - OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati
 - OK: peliculas /movie-library/1/ | 25 risultati
-
-### accuradio
-Sito: https://www.accuradio.com
-- indirizzo scritto nel canale: https://www.accuradio.com
-- OK: peliculas / | 48 risultati
-
-### altadefinizioneclick
-Sito: https://altadefinizionex.ink
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://altadefinizionex.center (in channels.json c'e https://altadefinizionex.ink)
-- OK: peliculas /film/ | 30 risultati
-- OK: peliculas /serie-tv/ | 30 risultati
-- riga per channels.json: "altadefinizioneclick": "https://altadefinizionex.center",
 
 ### animesaturn
 Sito: https://www.animesaturn.net
@@ -320,7 +323,7 @@ Sito: https://www.animesaturn.net
 Sito: https://www.animeworld.ac
 - OK: peliculas /filter?sort= | 40 risultati
 - OK: peliculas /ongoing | 40 risultati
-- OK: peliculas /updated | 79 risultati
+- OK: peliculas /updated | 78 risultati
 - OK: peliculas /newest | 40 risultati
 
 ### bt4g
@@ -330,14 +333,6 @@ Sito: https://bt4gprx.com
 ### discoveryplus
 Sito: https://www.discoveryplus.com
 - OK: https://eu1-prod-direct.discoveryplus.com | html
-
-### eurostreaming
-Sito: https://eurostream.buzz
-- OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
-- peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati
-- attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
-- OK: peliculas /category/serie-tv-archive/ | 18 risultati
 
 ### hd4me
 Sito: https://hd4me.net
@@ -385,7 +380,7 @@ Sito: https://pluto.tv
 
 ### raiplay
 Sito: https://www.raiplay.it
-- attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.parental_control_level
+- OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata
 - OK: https://www.raiplay.it/dirette | html
 - OK: https://www.raiplay.it/guidatv.json | json, struttura invariata
 - OK: https://www.raiplay.it/guidatv | html
@@ -395,18 +390,6 @@ Sito: https://www.raiplay.it
 - OK: https://www.raiplay.it/serieitaliane | html
 - OK: https://www.raiplay.it/tipologia/serieinternazionali/index.json | json, struttura invariata
 - OK: https://www.raiplay.it/serieinternazionali | html
-
-### streamingcommunity
-Sito: https://streamingcommunityz.place
-- OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles
-- OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles
-- OK: Archivio | 60 titoli in props.titles
-- OK: Archivio film | 60 titoli in props.titles
-- OK: Archivio serie TV | 60 titoli in props.titles
-- OK: Archivio per nome | 60 titoli in props.titles
-- OK: Ricerca | 60 titoli in props.titles
-- OK: Generi | 20 titoli in props.genres
-- OK: serie di esempio /it/titles/66756-who-the-hell-is-hamish | 1 stagioni, 6 episodi nella prima
 
 ### thepiratebay
 Sito: https://apibay.org
