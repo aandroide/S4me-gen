@@ -1,12 +1,8 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 8, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 4, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (8)
-
-### altadefinizioneclick
-Sito: https://altadefinizionex.ink | verdetto: ARRIVA AL VIDEO
-- server vidxgo: VIDEO OK m3u8 200
+## ARRIVA AL VIDEO (7)
 
 ### animesaturn
 Sito: https://www.animesaturn.net | verdetto: ARRIVA AL VIDEO
@@ -36,7 +32,11 @@ Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
 Sito: https://streamingcommunityz.place | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
-## SI FERMA AL SERVER O AL VIDEO (3)
+## SI FERMA AL SERVER O AL VIDEO (4)
+
+### altadefinizioneclick
+Sito: https://altadefinizionex.ink | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
+- server vidxgo: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403) il server non risponde entro 90 secondi
 
 ### cineblog01
 Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO NON RAGGIUNGIBILE
@@ -60,8 +60,9 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista ""Pop with Strings Attached" — Rock and p"
-- passo "lista ""Pop with Strings Attached" — Rock and p"": VUOTO 
+Sito:  | verdetto: SI FERMA A: lista "Most Popular "
+- passo "lista "Most Popular "": VUOTO 
+- passo "lista ""Taylor's Country Years" birthday channe"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -143,10 +144,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Episode 01 "
-- passo "findvideos su "1x01 - Episode 01 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/ulmp5fw1 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - L’Incidente "
+- passo "findvideos su "1x01 - L’Incidente "": ERRORE     itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/tv/689nkuil 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
-- passo "findvideos su "1x01 - C’era una volta a Haju 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/3vbshs45cpge 
+- passo "findvideos su "1x01 - L’Incidente "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/t27ldasgh71p 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
@@ -223,10 +224,10 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Serie TV"": VUOTO 
 
 ### mediasetplay
-Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red"
-- passo "findvideos su "Red"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Maigret e il crocevia dei misteri"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Tolo tolo"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Homefront"
+- passo "findvideos su "Homefront"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Bagnomaria"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+- passo "findvideos su "Harry Potter e il principe mezzosangue"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "

@@ -50,6 +50,10 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 16 
+   SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str17 13 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
@@ -58,10 +62,6 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Rai 2 -> OK 41 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str15 11 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 31 
-   SEZIONE str14 10 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
    SEZIONE Novità -> OK 22 
    SEZIONE Da non perdere -> OK 24 
@@ -71,7 +71,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie tratte da libri -> OK 25 
    SEZIONE Serie italiane -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 24 
+   SEZIONE Da non perdere -> OK 25 
    SEZIONE Drama -> OK 13 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie Internazionali -> SOTTOMENU  
@@ -79,19 +79,19 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 24 
+   SEZIONE Da non perdere -> OK 25 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 30 
-   SEZIONE Popcorn & Slitte -> OK 45 
+   SEZIONE I regali di RaiPlay Bambini -> OK 31 
+   SEZIONE Popcorn & Slitte -> OK 46 
    SEZIONE I Cult dei Bambini -> OK 22 
    SEZIONE Bambini -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 38 
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Next Star -> OK 22 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 30 
+   SEZIONE Da non perdere -> OK 31 
    SEZIONE Natale in casa De Filippo -> OK 25 
    SEZIONE Musica classica -> OK 25 
    SEZIONE Musica e Teatro -> SOTTOMENU  
@@ -110,8 +110,8 @@ Canale raiplay | indirizzo https://www.raiplay.it
       PROBLEMA: tipo undefined, in Kodi appare come cartella: To be
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Fumbleland
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Cicatrici
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream
+      PROBLEMA: tipo undefined, in Kodi appare come cartella: Cicatrici
 SEZIONI: 13 ok su 14
    SEZIONE SENZA TITOLI: Learning | ERRORE JSONDecodeError
 VERDETTO: ARRIVA AL VIDEO

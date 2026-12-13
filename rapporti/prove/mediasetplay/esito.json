@@ -10,22 +10,22 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 122
+   "voci": 123
   },
   {
-   "passo": "findvideos su \"Red\"",
+   "passo": "findvideos su \"Homefront\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 20
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"Maigret e il crocevia dei misteri\"",
+   "passo": "findvideos su \"Bagnomaria\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Tolo tolo\"",
+   "passo": "findvideos su \"Harry Potter e il principe mezzosangue\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 55
+   "titoli": 52
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -126,10 +126,10 @@
      "titoli": 4
     },
     {
-     "voce": "Airport Security USA 2",
+     "voce": "Will & Grace 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 7
     }
    ]
   },
@@ -198,22 +198,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "One Piece 18",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
-    },
-    {
      "voce": "Orizzonti Pokémon",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
     },
     {
+     "voce": "One Piece 18",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
+    {
      "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 15
+     "titoli": 12
     }
    ]
   },
@@ -236,10 +236,10 @@
      "titoli": 5
     },
     {
-     "voce": "NCIS: Los Angeles 7",
+     "voce": "The middle 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 10
     }
    ]
   },
@@ -256,10 +256,10 @@
      "titoli": 4
     },
     {
-     "voce": "My Sweet Lie",
+     "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     },
     {
      "voce": "Love For Rent",
@@ -282,16 +282,16 @@
      "titoli": 4
     },
     {
-     "voce": "Le Iene 2026/2027",
+     "voce": "Tu Si Que Vales 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
     },
     {
-     "voce": "Panariello sotto l'albero 2026",
+     "voce": "Le Iene 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 6
     }
    ]
   },
@@ -308,16 +308,16 @@
      "titoli": 4
     },
     {
-     "voce": "Realpolitik 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
-    },
-    {
      "voce": "Verissimo 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 7
+    },
+    {
+     "voce": "Amici 26",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
     }
    ]
   },
@@ -334,16 +334,16 @@
      "titoli": 10
     },
     {
+     "voce": "Tu Si Que Vales 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Uomini e Donne 2026/2027",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
-    },
-    {
-     "voce": "Il prossimo capitolo - 5 aziende, 5 storie, 1 sfida: il passaggio generazionale",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
     }
    ]
   },
@@ -392,10 +392,10 @@
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 11
     },
     {
-     "voce": "La casa delle bambole di Gabby",
+     "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
@@ -415,16 +415,16 @@
      "titoli": 51
     },
     {
-     "voce": "Evelyn e la magia di un sogno d'amore",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 15
-    },
-    {
      "voce": "Holly e Benji Forever",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 52
+    },
+    {
+     "voce": "Evelyn e la magia di un sogno d'amore",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 15
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 15
+   "titoli": 16
   },
   {
    "voce": "•• Documentari più visti",
@@ -450,19 +450,19 @@
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 9
+    },
+    {
+     "voce": "Al confine della realtà - I casi italiani",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     },
     {
      "voce": "Universo ai raggi X 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 8
-    },
-    {
-     "voce": "La città che non ti aspetti - Milano in controluce",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
     }
    ]
   },
@@ -484,5 +484,5 @@
  ],
  "sezioni_riepilogo": "24 ok su 24",
  "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"Red\""
+ "verdetto": "SI FERMA A: findvideos su \"Homefront\""
 }

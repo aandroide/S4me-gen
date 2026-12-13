@@ -7,16 +7,18 @@ Canale altadefinizioneclick | indirizzo https://altadefinizionex.ink
       genres | •• Generi | https://altadefinizionex.ink/serie-tv/
 == lista "• Film"
    -> 13 voci
+      findvideos | Storie di seduzione | https://altadefinizionex.ink/drammatico/45147-storie-di-seduzione-streaming.html
+      findvideos | Bad Day | https://altadefinizionex.ink/commedia/45750-bad-day-streaming.html
       findvideos | La vendetta perfetta - Bear Country | https://altadefinizionex.ink/azione/44614-la-vendetta-perfetta-bear-country-streaming.html
       findvideos | The Beast | https://altadefinizionex.ink/azione/45756-the-beast-streaming.html
-      findvideos | Ragione e sentimento | https://altadefinizionex.ink/drammatico/45748-ragione-e-sentimento-streaming.html
-      findvideos | Un'altra notte violenta e silenziosa | https://altadefinizionex.ink/azione/45754-unaltra-notte-violenta-e-silenziosa-streaming.html
-== findvideos su "La vendetta perfetta - Bear Country"
+== findvideos su "Storie di seduzione"
    -> 2 voci
-      play | La vendetta perfetta - Bear Country | https://v.vidxgo.co/32321803
-      add_pelicula_to_library | txt30161 %s | https://altadefinizionex.ink/azione/44614-la-vendetta-perfetta-bear-country-streaming.html
-== risoluzione vidxgo https://v.vidxgo.co/32321803
-   -> VIDEO OK m3u8 200 
+      play | Storie di seduzione | https://v.vidxgo.co/8493504
+      add_pelicula_to_library | txt30161 %s | https://altadefinizionex.ink/drammatico/45147-storie-di-seduzione-streaming.html
+== risoluzione vidxgo https://v.vidxgo.co/8493504
+   api /t/ 8493504 referer https://v.vidxgo.co/8493504 -> 502 {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502/","
+   api /t/ 8493504 referer https://altadefinizionex.ink/ -> 502 <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--> <!--[if IE 7]>    <html class
+   -> NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)  il server non risponde entro 90 secondi
 == voci dichiarate in mainlist (4)
     film | '/film/'
     film | ('Generi', ['/film/', 'genres', 'genres'])
@@ -41,4 +43,4 @@ Canale altadefinizioneclick | indirizzo https://altadefinizionex.ink
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar: La via dell'acqua
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Anatar
 SEZIONI: 5 ok su 5
-VERDETTO: ARRIVA AL VIDEO
+VERDETTO: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)

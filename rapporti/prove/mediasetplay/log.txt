@@ -6,12 +6,12 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 122 voci
-      findvideos | Red | https://mediasetinfinity.mediaset.it/movie/red/red_F303700601000103
+   -> 123 voci
+      findvideos | Homefront | https://mediasetinfinity.mediaset.it/movie/homefront/homefront_F305545201000103
+      findvideos | Stolen | https://mediasetinfinity.mediaset.it/movie/stolen/stolen_F306185101000102
       findvideos | Land of bad | https://mediasetinfinity.mediaset.it/movie/landofbad/land-of-bad_F313391301000103
       findvideos | Bumblebee | https://mediasetinfinity.mediaset.it/movie/bumblebee/bumblebee_F309330601000102
-      findvideos | Midway | https://mediasetinfinity.mediaset.it/movie/midway/midway_F309947801000102
-== findvideos su "Red"
+== findvideos su "Homefront"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -25,12 +25,12 @@ Traceback (most recent call last):
 KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
-   -> 20 voci
-      findvideos | Maigret e il crocevia dei misteri | https://mediasetinfinity.mediaset.it/movie/maigreteilcroceviadeimisteri/maigret-e-il-crocevia-dei-mi
-      findvideos | I bambini del treno | https://mediasetinfinity.mediaset.it/movie/ibambinideltreno/i-bambini-del-treno_F312100201000104
-      findvideos | Via del Corso | https://mediasetinfinity.mediaset.it/movie/viadelcorso/via-del-corso_F010845801000101
-      findvideos | Amici come noi | https://mediasetinfinity.mediaset.it/movie/amicicomenoi/amici-come-noi_F305626501000101
-== findvideos su "Maigret e il crocevia dei misteri"
+   -> 21 voci
+      findvideos | Bagnomaria | https://mediasetinfinity.mediaset.it/movie/bagnomaria/bagnomaria_F010131401000101
+      findvideos | Fuga da Reuma Park | https://mediasetinfinity.mediaset.it/movie/fugadareumapark/fuga-da-reuma-park_F305195301000101
+      findvideos | Homefront | https://mediasetinfinity.mediaset.it/movie/homefront/homefront_F305545201000103
+      findvideos | Christmas wedding runaway | https://mediasetinfinity.mediaset.it/movie/christmasweddingrunaway/christmas-wedding-runaway_F311243
+== findvideos su "Bagnomaria"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -41,15 +41,15 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos
     res = session.post(
           ^^^^^^^^^^^^^
-KeyError: 'response'
+KeyError: 'mediaSelector'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
+      findvideos | Harry Potter e il principe mezzosangue | https://mediasetinfinity.mediaset.it/movie/harrypottereilprincipemezzosangue/harry-potter-e-il-princ
       findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
       findvideos | Mamma, ho riperso l'aereo: mi sono smarrito a New York | https://mediasetinfinity.mediaset.it/movie/mammahoripersolaereomisonosmarritoanewyork/mamma-ho-riper
-      findvideos | Land of bad | https://mediasetinfinity.mediaset.it/movie/landofbad/land-of-bad_F313391301000103
-      findvideos | Il primo Natale | https://mediasetinfinity.mediaset.it/movie/ilprimonatale/il-primo-natale_F307705301000101
-== findvideos su "Tolo tolo"
+      findvideos | La bella e la bestia (di C. Gans) - La bella e la bestia | https://mediasetinfinity.mediaset.it/movie/labellaelabestiadicgans/la-bella-e-la-bestia_F30594300100
+== findvideos su "Harry Potter e il principe mezzosangue"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -90,14 +90,14 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 42 
    SEZIONE Replay -> OK 21 
-   SEZIONE •• Tutti i Film -> OK 55 
+   SEZIONE •• Tutti i Film -> OK 52 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
    SEZIONE •• Tutte le Serie TV -> OK 6 
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE Viola come il mare - Terza stagione -> OK 4 
-   SEZIONE Airport Security USA 2 -> OK 8 
+   SEZIONE Will & Grace 5 -> OK 7 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE My Sweet Lie -> OK 6 
@@ -108,29 +108,29 @@ Nessuna voce da riprodurre trovata
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
-   SEZIONE One Piece 18 -> OK 2 
    SEZIONE Orizzonti Pokémon -> OK 3 
-   SEZIONE Dragon Ball GT -> OK 15 
+   SEZIONE One Piece 18 -> OK 2 
+   SEZIONE Dragon Ball GT -> OK 12 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE I Simpson -> OK 5 
-   SEZIONE NCIS: Los Angeles 7 -> OK 8 
+   SEZIONE The middle 5 -> OK 10 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
-   SEZIONE My Sweet Lie -> OK 6 
+   SEZIONE Forbidden Fruit 5 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
    SEZIONE •• Serie Turche -> SOTTOMENU  
    SEZIONE This is me 2026 -> OK 4 
+   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Le Iene 2026/2027 -> OK 6 
-   SEZIONE Panariello sotto l'albero 2026 -> OK 4 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
    SEZIONE OK, il prezzo è giusto! -> OK 4 
-   SEZIONE Realpolitik 2026/2027 -> OK 2 
    SEZIONE Verissimo 2026/2027 -> OK 7 
+   SEZIONE Amici 26 -> OK 10 
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
    SEZIONE Amici 26 -> OK 10 
+   SEZIONE Tu Si Que Vales 2026 -> OK 6 
    SEZIONE Uomini e Donne 2026/2027 -> OK 10 
-   SEZIONE Il prossimo capitolo - 5 aziende, 5 storie, 1 sfida: il passaggio generazionale -> OK 2 
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Lo straordinario mondo di Gumball -> OK 9 
    SEZIONE Teen Titans Go! -> OK 5 
@@ -138,22 +138,22 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Simone -> OK 25 
-   SEZIONE Hey Duggee -> OK 10 
-   SEZIONE La casa delle bambole di Gabby -> OK 5 
+   SEZIONE Hey Duggee -> OK 11 
+   SEZIONE Paw Patrol -> OK 5 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
-   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 15 
    SEZIONE Holly e Benji Forever -> OK 52 
+   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 15 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 15 
+   SEZIONE •• Tutti i Documentari -> OK 16 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE Enigmi alieni 5 -> OK 10 
+   SEZIONE Enigmi alieni 5 -> OK 9 
+   SEZIONE Al confine della realtà - I casi italiani -> OK 2 
    SEZIONE Universo ai raggi X 5 -> OK 8 
-   SEZIONE La città che non ti aspetti - Milano in controluce -> OK 2 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE txt70741 … -> OK 20 
 SEZIONI: 24 ok su 24
-VERDETTO: SI FERMA A: findvideos su "Red"
+VERDETTO: SI FERMA A: findvideos su "Homefront"
