@@ -34,21 +34,78 @@
  },
  {
   "canale": "altadefinizione01",
-  "stato": "CLOUDFLARE",
+  "stato": "CORRETTO IN PARTE",
   "dettagli": [
-   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizione-01.ws)"
+   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://altadefinizione-01.club (in channels.json c'e https://altadefinizione-01.ws)",
+   "ROTTO: peliculas /lastnews/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_lastnews.html",
+   "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati",
+   "ROTTO: peliculas /cinema/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_cinema.html",
+   "  regex proposta: 60 titoli su 59 card | gruppi persi: duration, episode, genre, plot, quality, rating",
+   "  non applicata al file: la funzione ha piu varianti di regex",
+   "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
+   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
+   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (37 card) e peggiore: scelgo i dati incorporati",
+   "  peliculas: riscritta dai dati incorporati",
+   "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
+   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
   ],
-  "correzione": false,
-  "host": "https://altadefinizione-01.ws"
+  "correzione": true,
+  "host": "https://altadefinizione-01.ws",
+  "nuovo_host": "https://altadefinizione-01.club",
+  "proposte": [
+   {
+    "funzione": "peliculas",
+    "pagina": "/cinema/",
+    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
+    "esempi": [
+     {
+      "title": "Avengers: Doomsday",
+      "url": "/1003596-avengers-doomsday-streaming",
+      "thumb": "https://img.altadefinizione-01.club/t/p/w342/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "Hunger Games - L'alba sulla mietitura",
+      "url": "/1300968-hunger-games-l-alba-sulla-mietitura-streaming",
+      "thumb": "https://img.altadefinizione-01.club/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "Dune - Parte tre",
+      "url": "/1170608-dune-parte-tre-streaming",
+      "thumb": "https://img.altadefinizione-01.club/t/p/w342/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+      "year": "2026"
+     }
+    ],
+    "perse": [
+     "duration",
+     "episode",
+     "genre",
+     "plot",
+     "quality",
+     "rating"
+    ]
+   }
+  ],
+  "rigenerabile": true
  },
  {
   "canale": "altadefinizioneclick",
-  "stato": "CLOUDFLARE",
+  "stato": "OK",
   "dettagli": [
-   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizionex.ink)"
+   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.center (in channels.json c'e https://altadefinizionex.ink)",
+   "OK: peliculas /film/ | 30 risultati",
+   "OK: peliculas /serie-tv/ | 30 risultati"
   ],
   "correzione": false,
-  "host": "https://altadefinizionex.ink"
+  "host": "https://altadefinizionex.ink",
+  "nuovo_host": "https://altadefinizionex.center"
  },
  {
   "canale": "altadefinizionecommunity",
@@ -93,7 +150,7 @@
   "canale": "animeunity",
   "stato": "NON VERIFICATO",
   "dettagli": [
-   "home https://animeunity.cv: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds.",
+   "home https://animeunity.cv: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
    "non controllabile senza parametri: https://animeunity.cv/archive (FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl)",
    "nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici"
   ],
@@ -172,6 +229,12 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Sing - La gara di ballo delle vacanze",
+      "url": "/gratis/1866031-sing-la-gara-di-ballo-delle-vacanze-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/gratis/1227739-homebound-storia-di-un-amicizia-in-india-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
@@ -181,12 +244,6 @@
       "title": "The Beast",
       "url": "/gratis/1185344-the-beast-2026-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Caught in the Crackdown",
-      "url": "/gratis/1667973-caught-in-the-crackdown-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
       "year": "2026"
      }
     ],
@@ -200,6 +257,11 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "TIMBERLAKE",
+      "url": "/gratis/343253-timberlake-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+     },
+     {
       "title": "Garfield",
       "url": "/gratis/255834-garfield-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
@@ -208,11 +270,6 @@
       "title": "Prisoner 951",
       "url": "/gratis/306502-prisoner-951-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
-     },
-     {
-      "title": "L'omicidio di JonBenét Ramsey",
-      "url": "/gratis/270596-l-omicidio-di-jonbenet-ramsey-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
      }
     ],
     "perse": [
@@ -225,6 +282,11 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "TIMBERLAKE",
+      "url": "/gratis/343253-timberlake-streaming",
+      "thumb": "https://img.casa-cinema.icu/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+     },
+     {
       "title": "Garfield",
       "url": "/gratis/255834-garfield-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
@@ -233,11 +295,6 @@
       "title": "Prisoner 951",
       "url": "/gratis/306502-prisoner-951-streaming",
       "thumb": "https://img.casa-cinema.icu/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
-     },
-     {
-      "title": "L'omicidio di JonBenét Ramsey",
-      "url": "/gratis/270596-l-omicidio-di-jonbenet-ramsey-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
      }
     ],
     "perse": [
@@ -285,6 +342,12 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Sing - La gara di ballo delle vacanze",
+      "url": "/cb01-streaming/1866031-sing-la-gara-di-ballo-delle-vacanze",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/cb01-streaming/1227739-homebound-storia-di-un-amicizia-in-india",
       "thumb": "https://img.cine-blog01.click/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
@@ -294,12 +357,6 @@
       "title": "The Beast",
       "url": "/cb01-streaming/1185344-the-beast-2026",
       "thumb": "https://img.cine-blog01.click/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Caught in the Crackdown",
-      "url": "/cb01-streaming/1667973-caught-in-the-crackdown",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
       "year": "2026"
      }
     ],
@@ -311,6 +368,11 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "TIMBERLAKE",
+      "url": "/cb01-streaming/343253-timberlake",
+      "thumb": "https://img.cine-blog01.click/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+     },
+     {
       "title": "Garfield",
       "url": "/cb01-streaming/255834-garfield",
       "thumb": "https://img.cine-blog01.click/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
@@ -319,11 +381,6 @@
       "title": "Prisoner 951",
       "url": "/cb01-streaming/306502-prisoner-951",
       "thumb": "https://img.cine-blog01.click/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
-     },
-     {
-      "title": "L'omicidio di JonBenét Ramsey",
-      "url": "/cb01-streaming/270596-l-omicidio-di-jonbenet-ramsey",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
      }
     ],
     "perse": []
@@ -366,10 +423,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5659 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5654 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5674 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5667 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -475,22 +532,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/there-is-also-a-hole-in-the-student-organization.TA0Wy/hdNVCcaFOP",
-      "thumb": "https://img.animeworld.ac/locandine/TA0Wy.png",
-      "title": "Even the Student Council Has Its Holes!",
+      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/dreamland.oQSzc/7R24RpApEA",
-      "thumb": "https://img.animeworld.ac/locandine/oQSzc.png",
-      "title": "Dreamland",
-      "lang": null
+      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
+      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
+      "title": "Overgeared",
+      "lang": "ITA"
      },
      {
-      "url": "/play/detective-conan-ag.D2-hr/C4pRFp03Fz",
-      "thumb": "https://img.animeworld.ac/locandine/EiAIP2.jpg",
-      "title": "Detective Conan (AG)",
-      "lang": null
+      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
+      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
+      "title": "Tank Chair",
+      "lang": "ITA"
      }
     ],
     "perse": [
@@ -504,22 +561,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/there-is-also-a-hole-in-the-student-organization.TA0Wy/hdNVCcaFOP",
-      "thumb": "https://img.animeworld.ac/locandine/TA0Wy.png",
-      "title": "Even the Student Council Has Its Holes!",
+      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/dreamland.oQSzc/7R24RpApEA",
-      "thumb": "https://img.animeworld.ac/locandine/oQSzc.png",
-      "title": "Dreamland",
-      "lang": null
+      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
+      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
+      "title": "Overgeared",
+      "lang": "ITA"
      },
      {
-      "url": "/play/detective-conan-ag.D2-hr/C4pRFp03Fz",
-      "thumb": "https://img.animeworld.ac/locandine/EiAIP2.jpg",
-      "title": "Detective Conan (AG)",
-      "lang": null
+      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
+      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
+      "title": "Tank Chair",
+      "lang": "ITA"
      }
     ],
     "perse": [
@@ -533,22 +590,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/there-is-also-a-hole-in-the-student-organization.TA0Wy/hdNVCcaFOP",
-      "thumb": "https://img.animeworld.ac/locandine/TA0Wy.png",
-      "title": "Even the Student Council Has Its Holes!",
+      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/dreamland.oQSzc/7R24RpApEA",
-      "thumb": "https://img.animeworld.ac/locandine/oQSzc.png",
-      "title": "Dreamland",
-      "lang": null
+      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
+      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
+      "title": "Overgeared",
+      "lang": "ITA"
      },
      {
-      "url": "/play/detective-conan-ag.D2-hr/C4pRFp03Fz",
-      "thumb": "https://img.animeworld.ac/locandine/EiAIP2.jpg",
-      "title": "Detective Conan (AG)",
-      "lang": null
+      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
+      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
+      "title": "Tank Chair",
+      "lang": "ITA"
      }
     ],
     "perse": [
@@ -562,22 +619,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/there-is-also-a-hole-in-the-student-organization.TA0Wy/hdNVCcaFOP",
-      "thumb": "https://img.animeworld.ac/locandine/TA0Wy.png",
-      "title": "Even the Student Council Has Its Holes!",
+      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
+      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
+      "title": "Onegai AiPri",
       "lang": null
      },
      {
-      "url": "/play/dreamland.oQSzc/7R24RpApEA",
-      "thumb": "https://img.animeworld.ac/locandine/oQSzc.png",
-      "title": "Dreamland",
-      "lang": null
+      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
+      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
+      "title": "Overgeared",
+      "lang": "ITA"
      },
      {
-      "url": "/play/detective-conan-ag.D2-hr/C4pRFp03Fz",
-      "thumb": "https://img.animeworld.ac/locandine/EiAIP2.jpg",
-      "title": "Detective Conan (AG)",
-      "lang": null
+      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
+      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
+      "title": "Tank Chair",
+      "lang": "ITA"
      }
     ],
     "perse": [
@@ -589,9 +646,13 @@
  },
  {
   "canale": "eurostreaming",
-  "stato": "CLOUDFLARE",
+  "stato": "OK",
   "dettagli": [
-   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl (https://eurostream.buzz)"
+   "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
+   "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 89 risultati",
+   "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
+   "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
   "correzione": false,
   "host": "https://eurostream.buzz"
@@ -873,7 +934,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
+   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.parental_control_level",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -891,25 +952,24 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27626 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27673 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
  },
  {
   "canale": "streamingcommunity",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
-   "home https://streamingcommunityz.place: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Pagina film (sliders) | /it/movies non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Pagina serie TV (sliders) | /it/tv-shows non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Archivio | /it/archive non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Archivio film | /it/archive?type=movie non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Archivio serie TV | /it/archive?type=tv non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Archivio per nome | /it/archive?sort=name non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Ricerca | /it/search?q=matrix non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: Generi | /it/movies non trova props.genres FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
-   "PROBLEMA: nessuna serie trovata in /it/archive?type=tv per provare stagioni ed episodi"
+   "OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles",
+   "OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles",
+   "OK: Archivio | 60 titoli in props.titles",
+   "OK: Archivio film | 60 titoli in props.titles",
+   "OK: Archivio serie TV | 60 titoli in props.titles",
+   "OK: Archivio per nome | 60 titoli in props.titles",
+   "OK: Ricerca | 60 titoli in props.titles",
+   "OK: Generi | 20 titoli in props.genres",
+   "OK: serie di esempio /it/titles/66770-garfield | 1 stagioni, 17 episodi nella prima"
   ],
   "correzione": false,
   "host": "https://streamingcommunityz.place"
@@ -955,6 +1015,12 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Sing - La gara di ballo delle vacanze",
+      "url": "/guarda/1866031-sing-la-gara-di-ballo-delle-vacanze-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/guarda/1227739-homebound-storia-di-un-amicizia-in-india-streaming",
       "thumb": "https://img.tanti-film.cv/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
@@ -964,12 +1030,6 @@
       "title": "The Beast",
       "url": "/guarda/1185344-the-beast-2026-streaming",
       "thumb": "https://img.tanti-film.cv/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Caught in the Crackdown",
-      "url": "/guarda/1667973-caught-in-the-crackdown-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/jsZaXyvx2K5Z0nsU1mlJQdGTUlj.jpg",
       "year": "2026"
      }
     ],
@@ -983,6 +1043,11 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "TIMBERLAKE",
+      "url": "/guarda/343253-timberlake-streaming",
+      "thumb": "https://img.tanti-film.cv/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+     },
+     {
       "title": "Garfield",
       "url": "/guarda/255834-garfield-streaming",
       "thumb": "https://img.tanti-film.cv/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
@@ -991,11 +1056,6 @@
       "title": "Prisoner 951",
       "url": "/guarda/306502-prisoner-951-streaming",
       "thumb": "https://img.tanti-film.cv/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
-     },
-     {
-      "title": "L'omicidio di JonBenét Ramsey",
-      "url": "/guarda/270596-l-omicidio-di-jonbenet-ramsey-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
      }
     ],
     "perse": [
@@ -1057,7 +1117,6 @@
   "canale": "vixsrc",
   "stato": "NON VERIFICATO",
   "dettagli": [
-   "home https://vixsrc.to: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
    "nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici"
   ],
   "correzione": false,
