@@ -49,7 +49,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (37 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -99,13 +99,13 @@
   "stato": "OK",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.center (in channels.json c'e https://altadefinizionex.ink)",
+   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.press (in channels.json c'e https://altadefinizionex.ink)",
    "OK: peliculas /film/ | 30 risultati",
    "OK: peliculas /serie-tv/ | 30 risultati"
   ],
   "correzione": false,
   "host": "https://altadefinizionex.ink",
-  "nuovo_host": "https://altadefinizionex.center"
+  "nuovo_host": "https://altadefinizionex.press"
  },
  {
   "canale": "altadefinizionecommunity",
@@ -204,7 +204,7 @@
   "stato": "CORRETTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://casa-cinema.icu (in channels.json c'e https://casa-cinema.best)",
+   "il sito reindirizza a un altro indirizzo: https://casa-cinema.work (in channels.json c'e https://casa-cinema.best)",
    "ROTTO: peliculas /film | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/casacinema/pagina_peliculas_film.html",
    "  regex proposta: 47 titoli su 48 card | gruppi persi: quality1",
@@ -221,7 +221,7 @@
   ],
   "correzione": true,
   "host": "https://casa-cinema.best",
-  "nuovo_host": "https://casa-cinema.icu",
+  "nuovo_host": "https://casa-cinema.work",
   "proposte": [
    {
     "funzione": "peliculas",
@@ -229,22 +229,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Buddy",
+      "url": "/gratis/1514026-buddy-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Sing - La gara di ballo delle vacanze",
       "url": "/gratis/1866031-sing-la-gara-di-ballo-delle-vacanze-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
       "year": "2026"
      },
      {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/gratis/1227739-homebound-storia-di-un-amicizia-in-india-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
       "year": "2025"
-     },
-     {
-      "title": "The Beast",
-      "url": "/gratis/1185344-the-beast-2026-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
      }
     ],
     "perse": [
@@ -257,19 +257,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "TIMBERLAKE",
-      "url": "/gratis/343253-timberlake-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+      "title": "Una storia più grande di noi",
+      "url": "/gratis/345653-una-storia-piu-grande-di-noi-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      },
      {
-      "title": "Garfield",
-      "url": "/gratis/255834-garfield-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
+      "title": "Andrew Tate: Toxic Empire",
+      "url": "/gratis/343245-andrew-tate-toxic-empire-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/2WiOzg59SvGveBuZFTnfXdALcdv.jpg"
      },
      {
-      "title": "Prisoner 951",
-      "url": "/gratis/306502-prisoner-951-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
+      "title": "Bienvenidos a El Bulli",
+      "url": "/gratis/301391-bienvenidos-a-el-bulli-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg"
      }
     ],
     "perse": [
@@ -282,19 +282,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "TIMBERLAKE",
-      "url": "/gratis/343253-timberlake-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+      "title": "Una storia più grande di noi",
+      "url": "/gratis/345653-una-storia-piu-grande-di-noi-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      },
      {
-      "title": "Garfield",
-      "url": "/gratis/255834-garfield-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
+      "title": "Andrew Tate: Toxic Empire",
+      "url": "/gratis/343245-andrew-tate-toxic-empire-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/2WiOzg59SvGveBuZFTnfXdALcdv.jpg"
      },
      {
-      "title": "Prisoner 951",
-      "url": "/gratis/306502-prisoner-951-streaming",
-      "thumb": "https://img.casa-cinema.icu/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
+      "title": "Bienvenidos a El Bulli",
+      "url": "/gratis/301391-bienvenidos-a-el-bulli-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg"
      }
     ],
     "perse": [
@@ -318,7 +318,7 @@
   "stato": "ROTTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://cine-blog01.click (in channels.json c'e https://cine-blog01.one)",
+   "il sito reindirizza a un altro indirizzo: https://cine-blog01.my (in channels.json c'e https://cine-blog01.one)",
    "ROTTO: peliculas /film/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html",
    "  regex proposta: 47 titoli su 48 card",
@@ -334,7 +334,7 @@
   ],
   "correzione": false,
   "host": "https://cine-blog01.one",
-  "nuovo_host": "https://cine-blog01.click",
+  "nuovo_host": "https://cine-blog01.my",
   "proposte": [
    {
     "funzione": "peliculas",
@@ -342,22 +342,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Buddy",
+      "url": "/cb01-streaming/1514026-buddy",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Sing - La gara di ballo delle vacanze",
       "url": "/cb01-streaming/1866031-sing-la-gara-di-ballo-delle-vacanze",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
       "year": "2026"
      },
      {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/cb01-streaming/1227739-homebound-storia-di-un-amicizia-in-india",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
       "year": "2025"
-     },
-     {
-      "title": "The Beast",
-      "url": "/cb01-streaming/1185344-the-beast-2026",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
      }
     ],
     "perse": []
@@ -368,19 +368,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "TIMBERLAKE",
-      "url": "/cb01-streaming/343253-timberlake",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+      "title": "Una storia più grande di noi",
+      "url": "/cb01-streaming/345653-una-storia-piu-grande-di-noi",
+      "thumb": "https://img.cine-blog01.my/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      },
      {
-      "title": "Garfield",
-      "url": "/cb01-streaming/255834-garfield",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
+      "title": "Andrew Tate: Toxic Empire",
+      "url": "/cb01-streaming/343245-andrew-tate-toxic-empire",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/2WiOzg59SvGveBuZFTnfXdALcdv.jpg"
      },
      {
-      "title": "Prisoner 951",
-      "url": "/cb01-streaming/306502-prisoner-951",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
+      "title": "Bienvenidos a El Bulli",
+      "url": "/cb01-streaming/301391-bienvenidos-a-el-bulli",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg"
      }
     ],
     "perse": []
@@ -398,12 +398,12 @@
      {
       "title": "Hunger Games - L'alba sulla mietitura",
       "url": "/cb01-streaming/1300968-hunger-games-l-alba-sulla-mietitura",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg"
+      "thumb": "https://img.cine-blog01.my/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg"
      },
      {
       "title": "Spider-Man: Brand New Day",
       "url": "/cb01-streaming/969681-spider-man-brand-new-day",
-      "thumb": "https://img.cine-blog01.click/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg"
+      "thumb": "https://img.cine-blog01.my/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg"
      }
     ],
     "perse": []
@@ -423,10 +423,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
    "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5654 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5674 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5667 byte): non e un cambio di struttura"
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -532,22 +532,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/with-vengeance-sincerely-your-broken-saintess-2.y686a/3CA4CuUgha",
+      "thumb": "https://img.animeworld.ac/locandine/y686a.png",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess 2",
       "lang": null
      },
      {
-      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
-      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
-      "title": "Overgeared",
-      "lang": "ITA"
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/OQ0ohjw6Y0",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "lang": null
      },
      {
-      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
-      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
-      "title": "Tank Chair",
-      "lang": "ITA"
+      "url": "/play/psyren.3pGZY/I0EKhSsXKE",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
+      "lang": null
      }
     ],
     "perse": [
@@ -561,22 +561,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/with-vengeance-sincerely-your-broken-saintess-2.y686a/3CA4CuUgha",
+      "thumb": "https://img.animeworld.ac/locandine/y686a.png",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess 2",
       "lang": null
      },
      {
-      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
-      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
-      "title": "Overgeared",
-      "lang": "ITA"
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/OQ0ohjw6Y0",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "lang": null
      },
      {
-      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
-      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
-      "title": "Tank Chair",
-      "lang": "ITA"
+      "url": "/play/psyren.3pGZY/I0EKhSsXKE",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
+      "lang": null
      }
     ],
     "perse": [
@@ -590,22 +590,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/with-vengeance-sincerely-your-broken-saintess-2.y686a/3CA4CuUgha",
+      "thumb": "https://img.animeworld.ac/locandine/y686a.png",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess 2",
       "lang": null
      },
      {
-      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
-      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
-      "title": "Overgeared",
-      "lang": "ITA"
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/OQ0ohjw6Y0",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "lang": null
      },
      {
-      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
-      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
-      "title": "Tank Chair",
-      "lang": "ITA"
+      "url": "/play/psyren.3pGZY/I0EKhSsXKE",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
+      "lang": null
      }
     ],
     "perse": [
@@ -619,22 +619,22 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/onegai-aipri.xMK9p/jP04wM6d8Z",
-      "thumb": "https://img.animeworld.ac/locandine/xMK9p.png",
-      "title": "Onegai AiPri",
+      "url": "/play/with-vengeance-sincerely-your-broken-saintess-2.y686a/3CA4CuUgha",
+      "thumb": "https://img.animeworld.ac/locandine/y686a.png",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess 2",
       "lang": null
      },
      {
-      "url": "/play/overgeared-ita.vxLLy/NFlGY5rf3F",
-      "thumb": "https://img.animeworld.ac/locandine/vxLLy.png",
-      "title": "Overgeared",
-      "lang": "ITA"
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/OQ0ohjw6Y0",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "lang": null
      },
      {
-      "url": "/play/tank-chair-ita.hnz4o/FsdTRKhR5g",
-      "thumb": "https://img.animeworld.ac/locandine/61EWe.png",
-      "title": "Tank Chair",
-      "lang": "ITA"
+      "url": "/play/psyren.3pGZY/I0EKhSsXKE",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
+      "lang": null
      }
     ],
     "perse": [
@@ -662,7 +662,7 @@
   "stato": "CORRETTO IN PARTE",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.blog (in channels.json c'e https://guardaseriex.bid)",
+   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)",
    "ROTTO: peliculas /animazione/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
@@ -676,7 +676,7 @@
   ],
   "correzione": true,
   "host": "https://guardaseriex.bid",
-  "nuovo_host": "https://guardaseriex.blog",
+  "nuovo_host": "https://guardaseriex.my",
   "rigenerabile": true
  },
  {
@@ -702,7 +702,7 @@
   "stato": "CORRETTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.blog (in channels.json c'e https://guardaseriex.bid)",
+   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)",
    "ROTTO: peliculas /serietv-streaming | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/guardaseriecam/pagina_peliculas_serietv_streaming.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
@@ -712,7 +712,7 @@
   ],
   "correzione": true,
   "host": "https://guardaseriex.bid",
-  "nuovo_host": "https://guardaseriex.blog",
+  "nuovo_host": "https://guardaseriex.my",
   "rigenerabile": true
  },
  {
@@ -730,7 +730,7 @@
   "dettagli": [
    "indirizzo scritto nel canale: https://guardaseriex.cyou",
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.blog (in channels.json c'e https://guardaseriex.cyou)",
+   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.cyou)",
    "ROTTO: peliculas /serietv-streaming/page/1/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/guardaserieicu/pagina_peliculas_serietv_streaming_page_1.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
@@ -740,7 +740,7 @@
   ],
   "correzione": true,
   "host": "https://guardaseriex.cyou",
-  "nuovo_host": "https://guardaseriex.blog",
+  "nuovo_host": "https://guardaseriex.my",
   "rigenerabile": true
  },
  {
@@ -775,7 +775,7 @@
   "stato": "CORRETTO IN PARTE",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.blog (in channels.json c'e https://il-geniodellostreaming.one)",
+   "il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.bid (in channels.json c'e https://il-geniodellostreaming.one)",
    "ROTTO: peliculas /catalog/all | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_catalog_all.html",
    "  nessuna regex sostitutiva trovata automaticamente in /catalog/all",
@@ -789,7 +789,7 @@
   ],
   "correzione": true,
   "host": "https://il-geniodellostreaming.one",
-  "nuovo_host": "https://il-geniodellostreaming.blog",
+  "nuovo_host": "https://il-geniodellostreaming.bid",
   "rigenerabile": true
  },
  {
@@ -934,7 +934,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].nextItem.parental_control_level",
+   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].currentItem.parental_control_level",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -952,7 +952,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27673 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27615 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -969,10 +969,10 @@
    "OK: Archivio per nome | 60 titoli in props.titles",
    "OK: Ricerca | 60 titoli in props.titles",
    "OK: Generi | 20 titoli in props.genres",
-   "OK: serie di esempio /it/titles/66770-garfield | 1 stagioni, 17 episodi nella prima"
+   "OK: serie di esempio /it/titles/66778-tantara | 1 stagioni, 8 episodi nella prima"
   ],
   "correzione": false,
-  "host": "https://streamingcommunityz.place"
+  "host": "https://streamingcommunityz.sarl"
  },
  {
   "canale": "streamingita",
@@ -995,7 +995,7 @@
   "stato": "ROTTO",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://tanti-film.cv (in channels.json c'e https://tanti-film.blog)",
+   "il sito reindirizza a un altro indirizzo: https://tanti-film.life (in channels.json c'e https://tanti-film.blog)",
    "ROTTO: peliculas /film | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html",
    "  regex proposta: 165 titoli su 164 card | gruppi persi: quality",
@@ -1007,7 +1007,7 @@
   ],
   "correzione": false,
   "host": "https://tanti-film.blog",
-  "nuovo_host": "https://tanti-film.cv",
+  "nuovo_host": "https://tanti-film.life",
   "proposte": [
    {
     "funzione": "peliculas",
@@ -1015,22 +1015,22 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Buddy",
+      "url": "/guarda/1514026-buddy-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Sing - La gara di ballo delle vacanze",
       "url": "/guarda/1866031-sing-la-gara-di-ballo-delle-vacanze-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "thumb": "https://img.tanti-film.life/t/p/w342/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
       "year": "2026"
      },
      {
       "title": "Homebound - Storia di un'amicizia in India",
       "url": "/guarda/1227739-homebound-storia-di-un-amicizia-in-india-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
+      "thumb": "https://img.tanti-film.life/t/p/w342/6ULzT87XdexyTk4xiDSCoSuVBTO.jpg",
       "year": "2025"
-     },
-     {
-      "title": "The Beast",
-      "url": "/guarda/1185344-the-beast-2026-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
-      "year": "2026"
      }
     ],
     "perse": [
@@ -1043,19 +1043,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "TIMBERLAKE",
-      "url": "/guarda/343253-timberlake-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/87llfIAwCIlIqiDpMb4x932qTqE.jpg"
+      "title": "Una storia più grande di noi",
+      "url": "/guarda/345653-una-storia-piu-grande-di-noi-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      },
      {
-      "title": "Garfield",
-      "url": "/guarda/255834-garfield-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg"
+      "title": "Andrew Tate: Toxic Empire",
+      "url": "/guarda/343245-andrew-tate-toxic-empire-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/2WiOzg59SvGveBuZFTnfXdALcdv.jpg"
      },
      {
-      "title": "Prisoner 951",
-      "url": "/guarda/306502-prisoner-951-streaming",
-      "thumb": "https://img.tanti-film.cv/t/p/w342/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg"
+      "title": "Bienvenidos a El Bulli",
+      "url": "/guarda/301391-bienvenidos-a-el-bulli-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg"
      }
     ],
     "perse": [
