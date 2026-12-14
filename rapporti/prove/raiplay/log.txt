@@ -24,7 +24,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
       peliculas | C | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
       peliculas | D | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
 == peliculas su "A"
-   -> 12 voci
+   -> 13 voci
       findvideos | A caccia del vedovo d'oro | https://www.raiplay.it/programmi/acacciadelvedovodoro
       findvideos | A ciascuno il suo | https://www.raiplay.it/programmi/aciascunoilsuo
       findvideos | A mano disarmata | https://www.raiplay.it/programmi/amanodisarmata
@@ -49,22 +49,22 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Learning {bold}', ['/learning', 'menu', '/tipologia/learning/index.json'])
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 16 
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str17 13 str32 -> SOTTOMENU SENZA TITOLI  
+   SEZIONE Dirette -> OK 15 
    SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 2 -> OK 29 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str16 12 str32 -> SOTTOMENU SENZA TITOLI  
+   SEZIONE str11 14 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> OK 41 
+   SEZIONE Rai 2 -> OK 30 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str15 11 str32 -> SOTTOMENU  
+   SEZIONE str17 13 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
+   SEZIONE Rai 2 -> OK 38 
+   SEZIONE Rai 3 -> OK 31 
+   SEZIONE str16 12 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 22 
-   SEZIONE Da non perdere -> OK 24 
+   SEZIONE Novità -> OK 21 
+   SEZIONE Da non perdere -> OK 25 
    SEZIONE Un Natale da Favola -> OK 29 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 27 
@@ -79,11 +79,11 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 24 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 31 
+   SEZIONE I regali di RaiPlay Bambini -> OK 33 
    SEZIONE Popcorn & Slitte -> OK 46 
    SEZIONE I Cult dei Bambini -> OK 22 
    SEZIONE Bambini -> SOTTOMENU  
