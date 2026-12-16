@@ -13,12 +13,10 @@
  },
  {
   "canale": "accuradio",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "ROTTO: peliculas / | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /"
+   "OK: peliculas / | 48 risultati"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -49,6 +47,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (37 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -95,12 +94,16 @@
  },
  {
   "canale": "altadefinizioneclick",
-  "stato": "CLOUDFLARE",
+  "stato": "OK",
   "dettagli": [
-   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizionex.ink)"
+   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.press (in channels.json c'e https://altadefinizionex.ink)",
+   "OK: peliculas /film/ | 30 risultati",
+   "OK: peliculas /serie-tv/ | 30 risultati"
   ],
   "correzione": false,
-  "host": "https://altadefinizionex.ink"
+  "host": "https://altadefinizionex.ink",
+  "nuovo_host": "https://altadefinizionex.press"
  },
  {
   "canale": "altadefinizionecommunity",
@@ -224,21 +227,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Patlabor EZY File 1",
-      "url": "/gratis/1631504-patlabor-ezy-file-1-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w342/9W1lZhy9O0xQSSCSdwTsl4Qamxl.jpg",
+      "title": "A ondate",
+      "url": "/gratis/947502-a-ondate-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/iy0macjJYpKhcDbNVidDxQDYClX.jpg",
       "year": "2026"
      },
      {
-      "title": "Omega",
-      "url": "/gratis/1796104-omega-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w342/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "url": "/gratis/1831555-a-deadly-affair-the-pamela-smart-story-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "year": "2026"
      },
      {
-      "title": "Campioni",
-      "url": "/gratis/1620662-campioni-2026-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+      "title": "Jean-Michel Basquiat",
+      "url": "/gratis/1158642-jean-michel-basquiat-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
       "year": "2026"
      }
     ],
@@ -252,19 +255,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Red River",
+      "url": "/gratis/314054-red-river-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg"
+     },
+     {
+      "title": "La gabbia",
+      "url": "/gratis/230003-la-gabbia-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg"
+     },
+     {
       "title": "Lupus: chi mente?",
       "url": "/gratis/345445-lupus-chi-mente-streaming",
       "thumb": "https://img.casa-cinema.work/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
-     },
-     {
-      "title": "Sunshine Girls",
-      "url": "/gratis/331822-sunshine-girls-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
-     },
-     {
-      "title": "Una storia più grande di noi",
-      "url": "/gratis/345653-una-storia-piu-grande-di-noi-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      }
     ],
     "perse": [
@@ -277,19 +280,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Red River",
+      "url": "/gratis/314054-red-river-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg"
+     },
+     {
+      "title": "La gabbia",
+      "url": "/gratis/230003-la-gabbia-streaming",
+      "thumb": "https://img.casa-cinema.work/t/p/w342/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg"
+     },
+     {
       "title": "Lupus: chi mente?",
       "url": "/gratis/345445-lupus-chi-mente-streaming",
       "thumb": "https://img.casa-cinema.work/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
-     },
-     {
-      "title": "Sunshine Girls",
-      "url": "/gratis/331822-sunshine-girls-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
-     },
-     {
-      "title": "Una storia più grande di noi",
-      "url": "/gratis/345653-una-storia-piu-grande-di-noi-streaming",
-      "thumb": "https://img.casa-cinema.work/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      }
     ],
     "perse": [
@@ -337,21 +340,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Patlabor EZY File 1",
-      "url": "/cb01-streaming/1631504-patlabor-ezy-file-1",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/9W1lZhy9O0xQSSCSdwTsl4Qamxl.jpg",
+      "title": "A ondate",
+      "url": "/cb01-streaming/947502-a-ondate",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/iy0macjJYpKhcDbNVidDxQDYClX.jpg",
       "year": "2026"
      },
      {
-      "title": "Omega",
-      "url": "/cb01-streaming/1796104-omega",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "url": "/cb01-streaming/1831555-a-deadly-affair-the-pamela-smart-story",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "year": "2026"
      },
      {
-      "title": "Campioni",
-      "url": "/cb01-streaming/1620662-campioni-2026",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+      "title": "Jean-Michel Basquiat",
+      "url": "/cb01-streaming/1158642-jean-michel-basquiat",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
       "year": "2026"
      }
     ],
@@ -363,19 +366,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Red River",
+      "url": "/cb01-streaming/314054-red-river",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg"
+     },
+     {
+      "title": "La gabbia",
+      "url": "/cb01-streaming/230003-la-gabbia",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg"
+     },
+     {
       "title": "Lupus: chi mente?",
       "url": "/cb01-streaming/345445-lupus-chi-mente",
       "thumb": "https://img.cine-blog01.my/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
-     },
-     {
-      "title": "Sunshine Girls",
-      "url": "/cb01-streaming/331822-sunshine-girls",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
-     },
-     {
-      "title": "Una storia più grande di noi",
-      "url": "/cb01-streaming/345653-una-storia-piu-grande-di-noi",
-      "thumb": "https://img.cine-blog01.my/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      }
     ],
     "perse": []
@@ -391,14 +394,14 @@
       "thumb": "/brand/cineblog01/logo.png"
      },
      {
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "url": "/cb01-streaming/1584720-recep-ivedik-8-bolum-1-veresiye",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg"
+     },
+     {
       "title": "Hunger Games - L'alba sulla mietitura",
       "url": "/cb01-streaming/1300968-hunger-games-l-alba-sulla-mietitura",
       "thumb": "https://img.cine-blog01.my/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg"
-     },
-     {
-      "title": "Spider-Man: Brand New Day",
-      "url": "/cb01-streaming/969681-spider-man-brand-new-day",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg"
      }
     ],
     "perse": []
@@ -419,7 +422,7 @@
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
    "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
    "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
    "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5659 byte): non e un cambio di struttura"
   ],
@@ -527,21 +530,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/he-does-a-body-good.yMFc-/9zLjUlXJaX",
-      "thumb": "https://img.animeworld.ac/locandine/yMFc-.jpg",
-      "title": "He Does a Body Good",
+      "url": "/play/magic-knight-rayearth-2026-ita.dVFs7/8fmP8Dvw9c",
+      "thumb": "https://img.animeworld.ac/locandine/vPQng.jpg",
+      "title": "Magic Knight Rayearth (2026)",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/paw-and-palaces.zoZiA/Fn89rF5pBR",
+      "thumb": "https://img.animeworld.ac/locandine/zoZiA.jpg",
+      "title": "Paw &amp; Palaces",
       "lang": null
      },
      {
-      "url": "/play/suikoden-the-anime.j3VlW/7oqrrEGT6h",
-      "thumb": "https://img.animeworld.ac/locandine/j3VlW.jpg",
-      "title": "Suikoden: The Anime",
-      "lang": null
-     },
-     {
-      "url": "/play/magical-girl-raising-project-restart.aT5Oj/uTB64b4iAh",
-      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
-      "title": "Magical Girl Raising Project: Restart",
+      "url": "/play/the-detective-is-already-dead-2.9d0Kh/eVgYmf19o3",
+      "thumb": "https://img.animeworld.ac/locandine/9d0Kh.jpg",
+      "title": "The Detective Is Already Dead 2",
       "lang": null
      }
     ],
@@ -556,21 +559,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/he-does-a-body-good.yMFc-/9zLjUlXJaX",
-      "thumb": "https://img.animeworld.ac/locandine/yMFc-.jpg",
-      "title": "He Does a Body Good",
+      "url": "/play/magic-knight-rayearth-2026-ita.dVFs7/8fmP8Dvw9c",
+      "thumb": "https://img.animeworld.ac/locandine/vPQng.jpg",
+      "title": "Magic Knight Rayearth (2026)",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/paw-and-palaces.zoZiA/Fn89rF5pBR",
+      "thumb": "https://img.animeworld.ac/locandine/zoZiA.jpg",
+      "title": "Paw &amp; Palaces",
       "lang": null
      },
      {
-      "url": "/play/suikoden-the-anime.j3VlW/7oqrrEGT6h",
-      "thumb": "https://img.animeworld.ac/locandine/j3VlW.jpg",
-      "title": "Suikoden: The Anime",
-      "lang": null
-     },
-     {
-      "url": "/play/magical-girl-raising-project-restart.aT5Oj/uTB64b4iAh",
-      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
-      "title": "Magical Girl Raising Project: Restart",
+      "url": "/play/the-detective-is-already-dead-2.9d0Kh/eVgYmf19o3",
+      "thumb": "https://img.animeworld.ac/locandine/9d0Kh.jpg",
+      "title": "The Detective Is Already Dead 2",
       "lang": null
      }
     ],
@@ -585,21 +588,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/he-does-a-body-good.yMFc-/9zLjUlXJaX",
-      "thumb": "https://img.animeworld.ac/locandine/yMFc-.jpg",
-      "title": "He Does a Body Good",
+      "url": "/play/magic-knight-rayearth-2026-ita.dVFs7/8fmP8Dvw9c",
+      "thumb": "https://img.animeworld.ac/locandine/vPQng.jpg",
+      "title": "Magic Knight Rayearth (2026)",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/paw-and-palaces.zoZiA/Fn89rF5pBR",
+      "thumb": "https://img.animeworld.ac/locandine/zoZiA.jpg",
+      "title": "Paw &amp; Palaces",
       "lang": null
      },
      {
-      "url": "/play/suikoden-the-anime.j3VlW/7oqrrEGT6h",
-      "thumb": "https://img.animeworld.ac/locandine/j3VlW.jpg",
-      "title": "Suikoden: The Anime",
-      "lang": null
-     },
-     {
-      "url": "/play/magical-girl-raising-project-restart.aT5Oj/uTB64b4iAh",
-      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
-      "title": "Magical Girl Raising Project: Restart",
+      "url": "/play/the-detective-is-already-dead-2.9d0Kh/eVgYmf19o3",
+      "thumb": "https://img.animeworld.ac/locandine/9d0Kh.jpg",
+      "title": "The Detective Is Already Dead 2",
       "lang": null
      }
     ],
@@ -614,21 +617,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/he-does-a-body-good.yMFc-/9zLjUlXJaX",
-      "thumb": "https://img.animeworld.ac/locandine/yMFc-.jpg",
-      "title": "He Does a Body Good",
+      "url": "/play/magic-knight-rayearth-2026-ita.dVFs7/8fmP8Dvw9c",
+      "thumb": "https://img.animeworld.ac/locandine/vPQng.jpg",
+      "title": "Magic Knight Rayearth (2026)",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/paw-and-palaces.zoZiA/Fn89rF5pBR",
+      "thumb": "https://img.animeworld.ac/locandine/zoZiA.jpg",
+      "title": "Paw &amp; Palaces",
       "lang": null
      },
      {
-      "url": "/play/suikoden-the-anime.j3VlW/7oqrrEGT6h",
-      "thumb": "https://img.animeworld.ac/locandine/j3VlW.jpg",
-      "title": "Suikoden: The Anime",
-      "lang": null
-     },
-     {
-      "url": "/play/magical-girl-raising-project-restart.aT5Oj/uTB64b4iAh",
-      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
-      "title": "Magical Girl Raising Project: Restart",
+      "url": "/play/the-detective-is-already-dead-2.9d0Kh/eVgYmf19o3",
+      "thumb": "https://img.animeworld.ac/locandine/9d0Kh.jpg",
+      "title": "The Detective Is Already Dead 2",
       "lang": null
      }
     ],
@@ -641,66 +644,34 @@
  },
  {
   "canale": "eurostreaming",
-  "stato": "OK",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
-   "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
-   "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
-   "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl (https://eurostream.buzz)"
   ],
   "correzione": false,
   "host": "https://eurostream.buzz"
  },
  {
   "canale": "eurostreaming_actor",
-  "stato": "ROTTO",
+  "stato": "CORRETTO IN PARTE",
   "dettagli": [
    "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
    "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)",
    "ROTTO: peliculas /animazione/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html",
-   "  regex proposta: 55 titoli su 75 card | gruppi persi: episode, lang, title2",
-   "  non applicata al file: la funzione ha piu varianti di regex",
+   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
    "ROTTO: peliculas /aggiornamento-episodi/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_aggiornamento_episodi.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /aggiornamento-episodi/"
+   "  nessuna regex sostitutiva trovata automaticamente in /aggiornamento-episodi/",
+   "  peliculas: riscritta dai dati incorporati",
+   "file corretto scritto in rapporti/correzioni/eurostreaming_actor: 1 pagine su 2 ora trovano titoli",
+   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
   ],
-  "correzione": false,
+  "correzione": true,
   "host": "https://guardaseriex.bid",
   "nuovo_host": "https://guardaseriex.my",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/animazione/",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
-    "esempi": [
-     {
-      "title": "Hunger Games - L'alba sulla mietitura",
-      "url": "/film/1300968-hunger-games-l-alba-sulla-mietitura-streaming",
-      "thumb": "https://img.il-geniodellostreaming.bid/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Avengers: Doomsday",
-      "url": "/film/1003596-avengers-doomsday-streaming",
-      "thumb": "https://img.il-geniodellostreaming.bid/t/p/w342/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Spider-Man: Brand New Day",
-      "url": "/film/969681-spider-man-brand-new-day-streaming",
-      "thumb": "https://img.il-geniodellostreaming.bid/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-      "year": "2026"
-     }
-    ],
-    "perse": [
-     "episode",
-     "lang",
-     "title2"
-    ]
-   }
-  ]
+  "rigenerabile": true
  },
  {
   "canale": "filmpertutti",
@@ -795,12 +766,25 @@
  },
  {
   "canale": "ilgeniodellostreaming_cam",
-  "stato": "CLOUDFLARE",
+  "stato": "CORRETTO IN PARTE",
   "dettagli": [
-   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://il-geniodellostreaming.one)"
+   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
+   "il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.bid (in channels.json c'e https://il-geniodellostreaming.one)",
+   "ROTTO: peliculas /catalog/all | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_catalog_all.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /catalog/all",
+   "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_serie_tv.html",
+   "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
+   "  la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati",
+   "  peliculas: riscritta dai dati incorporati",
+   "file corretto scritto in rapporti/correzioni/ilgeniodellostreaming_cam: 1 pagine su 2 ora trovano titoli",
+   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
   ],
-  "correzione": false,
-  "host": "https://il-geniodellostreaming.one"
+  "correzione": true,
+  "host": "https://il-geniodellostreaming.one",
+  "nuovo_host": "https://il-geniodellostreaming.bid",
+  "rigenerabile": true
  },
  {
   "canale": "italiafilm",
@@ -944,7 +928,7 @@
   "canale": "raiplay",
   "stato": "OK",
   "dettagli": [
-   "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
+   "attenzione: https://www.raiplay.it/palinsesto/onAir.json | chiavi sparite (non lette dal canale): on_air[].currentItem.parental_control_level, on_air[].nextItem.parental_control_level",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
@@ -962,27 +946,28 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27522 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27412 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
  },
  {
   "canale": "streamingcommunity",
-  "stato": "OK",
+  "stato": "ROTTO",
   "dettagli": [
-   "OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles",
-   "OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles",
-   "OK: Archivio | 60 titoli in props.titles",
-   "OK: Archivio film | 60 titoli in props.titles",
-   "OK: Archivio serie TV | 60 titoli in props.titles",
-   "OK: Archivio per nome | 60 titoli in props.titles",
-   "OK: Ricerca | 60 titoli in props.titles",
-   "OK: Generi | 20 titoli in props.genres",
-   "OK: serie di esempio /it/titles/66780-sunshine-girls | 1 stagioni, 10 episodi nella prima"
+   "home https://streamingcommunityz.meme: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Pagina film (sliders) | /it/movies non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Pagina serie TV (sliders) | /it/tv-shows non trova props.sliders.0.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Archivio | /it/archive non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Archivio film | /it/archive?type=movie non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Archivio serie TV | /it/archive?type=tv non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Archivio per nome | /it/archive?sort=name non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Ricerca | /it/search?q=matrix non trova props.titles FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: Generi | /it/movies non trova props.genres FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
+   "PROBLEMA: nessuna serie trovata in /it/archive?type=tv per provare stagioni ed episodi"
   ],
   "correzione": false,
-  "host": "https://streamingcommunityz.sarl"
+  "host": "https://streamingcommunityz.meme"
  },
  {
   "canale": "streamingita",
@@ -1025,21 +1010,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
-      "title": "Patlabor EZY File 1",
-      "url": "/guarda/1631504-patlabor-ezy-file-1-streaming",
-      "thumb": "https://img.tanti-film.life/t/p/w342/9W1lZhy9O0xQSSCSdwTsl4Qamxl.jpg",
+      "title": "A ondate",
+      "url": "/guarda/947502-a-ondate-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/iy0macjJYpKhcDbNVidDxQDYClX.jpg",
       "year": "2026"
      },
      {
-      "title": "Omega",
-      "url": "/guarda/1796104-omega-streaming",
-      "thumb": "https://img.tanti-film.life/t/p/w342/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "url": "/guarda/1831555-a-deadly-affair-the-pamela-smart-story-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "year": "2026"
      },
      {
-      "title": "Campioni",
-      "url": "/guarda/1620662-campioni-2026-streaming",
-      "thumb": "https://img.tanti-film.life/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+      "title": "Jean-Michel Basquiat",
+      "url": "/guarda/1158642-jean-michel-basquiat-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
       "year": "2026"
      }
     ],
@@ -1053,19 +1038,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Red River",
+      "url": "/guarda/314054-red-river-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg"
+     },
+     {
+      "title": "La gabbia",
+      "url": "/guarda/230003-la-gabbia-streaming",
+      "thumb": "https://img.tanti-film.life/t/p/w342/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg"
+     },
+     {
       "title": "Lupus: chi mente?",
       "url": "/guarda/345445-lupus-chi-mente-streaming",
       "thumb": "https://img.tanti-film.life/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
-     },
-     {
-      "title": "Sunshine Girls",
-      "url": "/guarda/331822-sunshine-girls-streaming",
-      "thumb": "https://img.tanti-film.life/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
-     },
-     {
-      "title": "Una storia più grande di noi",
-      "url": "/guarda/345653-una-storia-piu-grande-di-noi-streaming",
-      "thumb": "https://img.tanti-film.life/t/p/w500/4Yas8lrZQmjflEDJabC90hgXcTR.jpg"
      }
     ],
     "perse": [
@@ -1127,6 +1112,7 @@
   "canale": "vixsrc",
   "stato": "NON VERIFICATO",
   "dettagli": [
+   "home https://vixsrc.to: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl",
    "nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici"
   ],
   "correzione": false,
