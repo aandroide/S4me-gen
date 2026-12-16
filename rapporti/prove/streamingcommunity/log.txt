@@ -1,22 +1,22 @@
-Canale streamingcommunity | indirizzo https://streamingcommunityz.sarl
+Canale streamingcommunity | indirizzo https://streamingcommunityz.meme
 == mainlist
    -> 17 voci
-      peliculas | • Film | https://streamingcommunityz.sarl/it/movies
-      peliculas | •• Aggiunti di recente | https://streamingcommunityz.sarl/it/movies
-      peliculas | •• Top 10 film di oggi | https://streamingcommunityz.sarl/it/movies
-      peliculas | • Serie TV | https://streamingcommunityz.sarl/it/tv-shows
+      peliculas | • Film | https://streamingcommunityz.meme/it/movies
+      peliculas | •• Aggiunti di recente | https://streamingcommunityz.meme/it/movies
+      peliculas | •• Top 10 film di oggi | https://streamingcommunityz.meme/it/movies
+      peliculas | • Serie TV | https://streamingcommunityz.meme/it/tv-shows
 == lista "• Film"
    -> 21 voci
-      findvideos | Chiara  | https://streamingcommunityz.sarl/it/watch/66660
-      findvideos | Scontrarsi a Natale  | https://streamingcommunityz.sarl/it/watch/66659
-      findvideos | Perfetti bugiardi  | https://streamingcommunityz.sarl/it/watch/66641
-      findvideos | Hunger Games - L'alba sulla mietitura  | https://streamingcommunityz.sarl/it/watch/49895
+      findvideos | Chiara  | https://streamingcommunityz.meme/it/watch/66660
+      findvideos | Scontrarsi a Natale  | https://streamingcommunityz.meme/it/watch/66659
+      findvideos | Perfetti bugiardi  | https://streamingcommunityz.meme/it/watch/66641
+      findvideos | Hunger Games - L'alba sulla mietitura  | https://streamingcommunityz.meme/it/watch/49895
 == findvideos su "Chiara "
    -> 2 voci
-      play | Chiara  | https://streamingcommunityz.sarl/it/iframe/66660
-      add_pelicula_to_library | txt30161 %s | https://streamingcommunityz.sarl/it/watch/66660
-   play del canale -> streamingcommunityws https://streamingcommunityz.sarl/it/iframe/66660
-== risoluzione streamingcommunityws https://streamingcommunityz.sarl/it/iframe/66660
+      play | Chiara  | https://streamingcommunityz.meme/it/iframe/66660
+      add_pelicula_to_library | txt30161 %s | https://streamingcommunityz.meme/it/watch/66660
+   play del canale -> streamingcommunityws https://streamingcommunityz.meme/it/iframe/66660
+== risoluzione streamingcommunityws https://streamingcommunityz.meme/it/iframe/66660
    -> VIDEO OK m3u8 200 
 == voci dichiarate in mainlist (15)
     film | '/it/movies'
@@ -47,14 +47,12 @@ Canale streamingcommunity | indirizzo https://streamingcommunityz.sarl
    SEZIONE Generi -> SOTTOMENU  
    SEZIONE Archivio -> OK 20 
    SEZIONE •• Archivio Film -> OK 20 
-   SEZIONE •• Archivio Serie TV -> ERRORE KeyError
+   SEZIONE •• Archivio Serie TV -> OK 20 
    SEZIONE •• Archivio per data aggiornamento -> OK 20 
    SEZIONE •• Archivio per data aggiunta -> OK 20 
    SEZIONE •• Archivio per valutazione -> OK 20 
    SEZIONE •• Archivio per numero visioni -> OK 20 
    SEZIONE •• Archivio per nome -> OK 20 
-   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://streamingcommunityz.sarl/it/search?q=avatar', 'status': "HTTPSConnectionPool(host='streamingcommunityz.sarl', port=443): Read timed out. (read timeout=5)", 'byte': 0, 'titolo_pagina': ''}
-SEZIONI: 14 ok su 16
-   SEZIONE SENZA TITOLI: •• Archivio Serie TV | ERRORE KeyError
-   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+   SEZIONE txt70741 … -> OK 10 
+SEZIONI: 16 ok su 16
 VERDETTO: ARRIVA AL VIDEO

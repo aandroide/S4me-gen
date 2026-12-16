@@ -74,33 +74,7 @@
     {
      "voce": "str13 16 str32",
      "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 1
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 1
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 4
-      }
-     ]
-    },
-    {
-     "voce": "str12 15 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
+     "esito": "SOTTOMENU SENZA TITOLI",
      "sottovoci": 15,
      "figli": [
       {
@@ -118,10 +92,38 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       }
-     ]
+     ],
+     "pagine": []
+    },
+    {
+     "voce": "str12 15 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ],
+     "pagine": []
     },
     {
      "voce": "str11 14 str32",
@@ -239,7 +241,7 @@
      "voce": "Intrattenimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 27
     },
     {
      "voce": "Territori e itinerari",
@@ -291,7 +293,7 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 34
+     "titoli": 35
     },
     {
      "voce": "Popcorn & Slitte",
@@ -447,7 +449,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.6,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

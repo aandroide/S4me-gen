@@ -13,14 +13,14 @@
    "voci": 19
   },
   {
-   "passo": "episodios su \"9-1-1\"",
+   "passo": "episodios su \"Honey\"",
    "esito": "OK",
-   "voci": 294
+   "voci": 5
   },
   {
-   "passo": "findvideos su \"1x01 - Emergenze \"",
+   "passo": "findvideos su \"1x01 - Episodio 01 \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/sk6sv20201ro\n"
+   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/kw0mclb8401s\n"
   },
   {
    "passo": "lista \"• Anime\"",
@@ -43,14 +43,14 @@
    "voci": 21
   },
   {
-   "passo": "episodios su \"10x03 - 9-1-1 - Strade di fuoco\"",
+   "passo": "episodios su \"1x04 - Honey (2026) - Episodio 04 \"",
    "esito": "OK",
-   "voci": 294
+   "voci": 5
   },
   {
-   "passo": "findvideos su \"1x01 - Emergenze \"",
+   "passo": "findvideos su \"1x01 - Episodio 01 \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/sk6sv20201ro\n"
+   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/kw0mclb8401s\n"
   }
  ],
  "video": [],
@@ -75,6 +75,9 @@
   {
    "voce": "• Aggiornamenti",
    "azione": "peliculas",
+   "problemi": [
+    "titolo rovinato: 3x09 - Ranma ½ (2024) - Ryoga torna a casa , 3x10 Il sapone impermeabi"
+   ],
    "esito": "OK",
    "titoli": 20
   },
@@ -87,80 +90,83 @@
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "VUOTA",
-   "pagine": [
-    {
-     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
-     "status": 403,
-     "byte": 5708,
-     "titolo_pagina": "Just a moment..."
-    },
-    {
-     "url": "https://eurostream.buzz/?s=avatar",
-     "status": 403,
-     "byte": 5708,
-     "titolo_pagina": "Just a moment..."
-    }
-   ]
+   "esito": "OK",
+   "titoli": 11
   }
  ],
- "sezioni_riepilogo": "4 ok su 5",
+ "sezioni_riepilogo": "5 ok su 5",
  "rete": [
   {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 43824,
-   "secondi": 5.0,
+   "byte": 43509,
+   "secondi": 0.9,
    "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://eurostream.buzz/9-1-1-serie-tv-22/",
+   "url": "https://eurostream.buzz/honey-2026/",
    "status": 200,
-   "byte": 104978,
-   "secondi": 0.7,
-   "titolo_pagina": "9-1-1 streaming Serie Tv - euroStreaming",
+   "byte": 34530,
+   "secondi": 0.3,
+   "titolo_pagina": "Honey (2026) streaming Serie TV - euroStreaming",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/sk6sv20201ro",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/szh6a0ccf2bi",
    "status": 403,
-   "byte": 5660,
-   "secondi": 0.4,
-   "titolo_pagina": "Just a moment...",
+   "byte": 6521,
+   "secondi": 0.5,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://clicka.cc/delta/sk6sv20201ro",
-   "status": 403,
-   "byte": 5660,
-   "secondi": 0.5,
-   "titolo_pagina": "Just a moment...",
-   "file": "pagine/04.html"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/auren0h798zf",
+   "url": "https://uprot.net/msf/szh6a0ccf2bi",
    "status": 403,
    "byte": 6521,
    "secondi": 0.6,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
+   "file": "pagine/04.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/delta/kw0mclb8401s",
+   "status": 403,
+   "byte": 5657,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://uprot.net/msf/auren0h798zf",
+   "url": "https://clicka.cc/delta/kw0mclb8401s",
    "status": 403,
-   "byte": 6521,
-   "secondi": 0.7,
-   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
+   "byte": 5657,
+   "secondi": 0.6,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/06.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/mix/ibak287y",
+   "status": 403,
+   "byte": 5631,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://clicka.cc/mix/ibak287y",
+   "status": 403,
+   "byte": 5631,
+   "secondi": 0.7,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/08.html"
   },
   {
    "url": "https://eurostream.buzz/category/anime-cartoni-animati/",
    "status": 200,
    "byte": 45257,
-   "secondi": 0.7,
+   "secondi": 0.8,
    "titolo_pagina": "Anime / Cartoni Archives - euroStreaming :: Serie TV e Film in Streaming",
-   "file": "pagine/07.html"
+   "file": "pagine/09.html"
   },
   {
    "url": "https://eurostream.buzz/bass-x-machina/",
@@ -168,28 +174,12 @@
    "byte": 35280,
    "secondi": 0.5,
    "titolo_pagina": "Bass X Machina streaming Serie TV - euroStreaming",
-   "file": "pagine/08.html"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/zu6q34wimke8",
-   "status": 403,
-   "byte": 6521,
-   "secondi": 0.4,
-   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
-   "file": "pagine/09.html"
-  },
-  {
-   "url": "https://uprot.net/msf/zu6q34wimke8",
-   "status": 403,
-   "byte": 6521,
-   "secondi": 0.5,
-   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/10.html"
   },
   {
    "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/delta/pcmgkril78mk",
    "status": 403,
-   "byte": 5660,
+   "byte": 5654,
    "secondi": 0.4,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/11.html"
@@ -197,7 +187,7 @@
   {
    "url": "https://clicka.cc/delta/pcmgkril78mk",
    "status": 403,
-   "byte": 5660,
+   "byte": 5654,
    "secondi": 0.5,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/12.html"
@@ -205,67 +195,95 @@
   {
    "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/mix/2ri018ty",
    "status": 403,
-   "byte": 5632,
-   "secondi": 1.5,
+   "byte": 5628,
+   "secondi": 0.4,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/13.html"
   },
   {
    "url": "https://clicka.cc/mix/2ri018ty",
    "status": 403,
-   "byte": 5632,
-   "secondi": 1.6,
+   "byte": 5628,
+   "secondi": 0.5,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/14.html"
   },
   {
-   "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
-   "status": 200,
-   "byte": 47618,
-   "secondi": 0.6,
-   "titolo_pagina": "Aggiornamento Episodi - euroStreaming",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/zu6q34wimke8",
+   "status": 403,
+   "byte": 6521,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/15.html"
   },
   {
-   "url": "https://eurostream.buzz/9-1-1-serie-tv-22/",
-   "status": 200,
-   "byte": 104978,
-   "secondi": 0.8,
-   "titolo_pagina": "9-1-1 streaming Serie Tv - euroStreaming"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/auren0h798zf",
+   "url": "https://uprot.net/msf/zu6q34wimke8",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.3,
+   "secondi": 0.6,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
   },
   {
-   "url": "https://uprot.net/msf/auren0h798zf",
+   "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
+   "status": 200,
+   "byte": 47616,
+   "secondi": 0.7,
+   "titolo_pagina": "Aggiornamento Episodi - euroStreaming"
+  },
+  {
+   "url": "https://eurostream.buzz/honey-2026/",
+   "status": 200,
+   "byte": 34530,
+   "secondi": 0.5,
+   "titolo_pagina": "Honey (2026) streaming Serie TV - euroStreaming"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/szh6a0ccf2bi",
    "status": 403,
    "byte": 6521,
    "secondi": 0.4,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/delta/sk6sv20201ro",
+   "url": "https://uprot.net/msf/szh6a0ccf2bi",
    "status": 403,
-   "byte": 5659,
+   "byte": 6521,
+   "secondi": 0.5,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/delta/kw0mclb8401s",
+   "status": 403,
+   "byte": 5656,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://clicka.cc/delta/kw0mclb8401s",
+   "status": 403,
+   "byte": 5656,
    "secondi": 0.5,
    "titolo_pagina": "Just a moment..."
   },
   {
-   "url": "https://clicka.cc/delta/sk6sv20201ro",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/mix/ibak287y",
    "status": 403,
-   "byte": 5659,
-   "secondi": 0.6,
+   "byte": 5628,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://clicka.cc/mix/ibak287y",
+   "status": 403,
+   "byte": 5628,
+   "secondi": 0.5,
    "titolo_pagina": "Just a moment..."
   },
   {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 43824,
-   "secondi": 0.6,
+   "byte": 43509,
+   "secondi": 0.7,
    "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming"
   },
   {
@@ -278,31 +296,31 @@
   {
    "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
    "status": 200,
-   "byte": 47618,
-   "secondi": 0.7,
+   "byte": 47616,
+   "secondi": 0.6,
    "titolo_pagina": "Aggiornamento Episodi - euroStreaming"
   },
   {
    "url": "https://eurostream.buzz/category/serie-tv-archive/",
    "status": 200,
    "byte": 43763,
-   "secondi": 0.5,
+   "secondi": 0.6,
    "titolo_pagina": "SERIE TV ARCHIVIO Archives - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
-   "status": 403,
-   "byte": 5708,
-   "secondi": 0.5,
-   "titolo_pagina": "Just a moment..."
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/?s=avatar",
+   "status": 200,
+   "byte": 44463,
+   "secondi": 1.5,
+   "titolo_pagina": "Hai cercato avatar - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
    "url": "https://eurostream.buzz/?s=avatar",
-   "status": 403,
-   "byte": 5708,
-   "secondi": 0.5,
-   "titolo_pagina": "Just a moment..."
+   "status": 200,
+   "byte": 44463,
+   "secondi": 1.6,
+   "titolo_pagina": "Hai cercato avatar - euroStreaming :: Serie TV e Film in Streaming"
   }
  ],
- "verdetto": "SI FERMA A: findvideos su \"1x01 - Emergenze \""
+ "verdetto": "SI FERMA A: findvideos su \"1x01 - Episodio 01 \""
 }

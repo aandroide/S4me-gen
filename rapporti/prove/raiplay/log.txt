@@ -50,14 +50,14 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> OK 1 
-   SEZIONE Rai 2 -> OK 1 
-   SEZIONE Rai 3 -> OK 4 
-   SEZIONE str13 16 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 31 
-   SEZIONE str12 15 str32 -> SOTTOMENU  
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str13 16 str32 -> SOTTOMENU SENZA TITOLI  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str12 15 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> OK 30 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
@@ -75,7 +75,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Drama -> OK 13 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie Internazionali -> SOTTOMENU  
-   SEZIONE Intrattenimento -> OK 26 
+   SEZIONE Intrattenimento -> OK 27 
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
@@ -83,7 +83,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 34 
+   SEZIONE I regali di RaiPlay Bambini -> OK 35 
    SEZIONE Popcorn & Slitte -> OK 46 
    SEZIONE I Cult dei Bambini -> OK 22 
    SEZIONE Bambini -> SOTTOMENU  
