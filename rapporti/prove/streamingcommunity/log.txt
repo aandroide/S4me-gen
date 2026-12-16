@@ -47,12 +47,14 @@ Canale streamingcommunity | indirizzo https://streamingcommunityz.sarl
    SEZIONE Generi -> SOTTOMENU  
    SEZIONE Archivio -> OK 20 
    SEZIONE •• Archivio Film -> OK 20 
-   SEZIONE •• Archivio Serie TV -> OK 20 
+   SEZIONE •• Archivio Serie TV -> ERRORE KeyError
    SEZIONE •• Archivio per data aggiornamento -> OK 20 
    SEZIONE •• Archivio per data aggiunta -> OK 20 
    SEZIONE •• Archivio per valutazione -> OK 20 
    SEZIONE •• Archivio per numero visioni -> OK 20 
    SEZIONE •• Archivio per nome -> OK 20 
-   SEZIONE txt70741 … -> OK 10 
-SEZIONI: 16 ok su 16
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://streamingcommunityz.sarl/it/search?q=avatar', 'status': "HTTPSConnectionPool(host='streamingcommunityz.sarl', port=443): Read timed out. (read timeout=5)", 'byte': 0, 'titolo_pagina': ''}
+SEZIONI: 14 ok su 16
+   SEZIONE SENZA TITOLI: •• Archivio Serie TV | ERRORE KeyError
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
 VERDETTO: ARRIVA AL VIDEO

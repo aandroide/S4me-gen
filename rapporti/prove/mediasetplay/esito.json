@@ -10,20 +10,20 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 122
+   "voci": 124
   },
   {
-   "passo": "findvideos su \"Non stop\"",
+   "passo": "findvideos su \"Red snake\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 20
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"Teste di cocco\"",
+   "passo": "findvideos su \"Matrimonio a Parigi\"",
    "esito": "ERRORE",
    "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Tolo tolo\"",
+   "passo": "findvideos su \"Il primo Natale\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -69,19 +69,19 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 42
+   "titoli": 44
   },
   {
    "voce": "Replay",
    "azione": "restart",
    "esito": "OK",
-   "titoli": 21
+   "titoli": 22
   },
   {
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 53
+   "titoli": 52
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,8 +111,14 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 19,
    "figli": [
+    {
+     "voce": "The O.C.",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
     {
      "voce": "Il Gattopardo",
      "azione": "epmenu",
@@ -124,12 +130,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "I Simpson",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
     }
    ]
   },
@@ -166,6 +166,12 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
+    },
+    {
      "voce": "La promessa",
      "azione": "epmenu",
      "esito": "OK",
@@ -173,12 +179,6 @@
     },
     {
      "voce": "Tutto per la mia famiglia 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
-     "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -210,10 +210,10 @@
      "titoli": 2
     },
     {
-     "voce": "Captain Tsubasa",
+     "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 37
+     "titoli": 12
     }
    ]
   },
@@ -250,6 +250,12 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Racconto di una notte",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
+    },
+    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
@@ -260,12 +266,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
-    },
-    {
-     "voce": "Forbidden Fruit 5",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
     }
    ]
   },
@@ -273,7 +273,7 @@
    "voce": "•• Programmi TV Prima serata",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 15,
+   "sottovoci": 17,
    "figli": [
     {
      "voce": "This is me 2026",
@@ -282,16 +282,16 @@
      "titoli": 4
     },
     {
+     "voce": "Eros Ramazzotti - Una storia importante",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
+    },
+    {
      "voce": "Zelig On - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Tu Si Que Vales 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 6
     }
    ]
   },
@@ -340,10 +340,10 @@
      "titoli": 11
     },
     {
-     "voce": "Tu Si Que Vales 2026",
+     "voce": "This is me 2026",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     }
    ]
   },
@@ -366,7 +366,7 @@
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 10
     },
     {
      "voce": "Orizzonti Pokémon",
@@ -380,7 +380,7 @@
    "voce": "•• Kids Cartoonito",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 19,
    "figli": [
     {
      "voce": "Simone",
@@ -398,7 +398,7 @@
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     }
    ]
   },
@@ -421,10 +421,10 @@
      "titoli": 52
     },
     {
-     "voce": "I pinguini di Madagascar",
+     "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 21
     }
    ]
   },
@@ -450,19 +450,19 @@
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 7
+    },
+    {
+     "voce": "Lo sapevi che? 2024",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 25
     },
     {
      "voce": "Al confine della realtà - I casi italiani",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
-    },
-    {
-     "voce": "Universo ai raggi X 5",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 8
     }
    ]
   },
@@ -484,5 +484,5 @@
  ],
  "sezioni_riepilogo": "24 ok su 24",
  "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"Non stop\""
+ "verdetto": "SI FERMA A: findvideos su \"Red snake\""
 }

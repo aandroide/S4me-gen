@@ -23,7 +23,7 @@
    "server": "streamingcommunityws",
    "url": "https://streamingcommunityz.sarl/it/iframe/66660",
    "tipo": "film",
-   "finale": "https://vixcloud.cc/playlist/801846?token=443724879727fbb335841b103b19f549&expires=1802473484&asn=",
+   "finale": "https://vixcloud.cc/playlist/801846?token=82db35ee82373f42ed19a342de2b0136&expires=1802568767&asn=",
    "esito": "VIDEO OK",
    "dettaglio": "m3u8 200"
   }
@@ -123,8 +123,15 @@
   {
    "voce": "•• Archivio Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "ERRORE KeyError",
+   "pagine": [
+    {
+     "url": "https://streamingcommunityz.sarl/it/archive?type=tv",
+     "status": "HTTPSConnectionPool(host='streamingcommunityz.meme', port=443): Read timed out. (read timeout=5)",
+     "byte": 0,
+     "titolo_pagina": ""
+    }
+   ]
   },
   {
    "voce": "•• Archivio per data aggiornamento",
@@ -159,17 +166,24 @@
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "OK",
-   "titoli": 10
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://streamingcommunityz.sarl/it/search?q=avatar",
+     "status": "HTTPSConnectionPool(host='streamingcommunityz.sarl', port=443): Read timed out. (read timeout=5)",
+     "byte": 0,
+     "titolo_pagina": ""
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "16 ok su 16",
+ "sezioni_riepilogo": "14 ok su 16",
  "rete": [
   {
    "url": "https://streamingcommunityz.sarl/it/movies",
    "status": 200,
-   "byte": 299766,
-   "secondi": 1.1,
+   "byte": 299720,
+   "secondi": 1.0,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   },
@@ -177,7 +191,7 @@
    "url": "https://streamingcommunityz.sarl/it/iframe/66660",
    "status": 200,
    "byte": 1778,
-   "secondi": 0.2,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/02.html"
   },
@@ -185,12 +199,12 @@
    "url": "https://streamingcommunityz.sarl/it/iframe/66660",
    "status": 200,
    "byte": 1778,
-   "secondi": 0.2,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://vixcloud.cc/embed/801846?token=0cec49e18e680a1b759ae7af69806ddd&t=Q2hpYXJh&referer=1&expires=1797289494&lang=it&scz=1",
+   "url": "https://vixcloud.cc/embed/801846?token=12b174b1a25c210dcfc02a222ccca76b&t=Q2hpYXJh&referer=1&expires=1797384776&lang=it&scz=1",
    "status": 200,
    "byte": 7726,
    "secondi": 0.2,
@@ -200,7 +214,7 @@
   {
    "url": "https://streamingcommunityz.sarl/it/movies",
    "status": 200,
-   "byte": 299766,
+   "byte": 299720,
    "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/05.html"
@@ -208,7 +222,7 @@
   {
    "url": "https://streamingcommunityz.sarl/it/movies",
    "status": 200,
-   "byte": 299766,
+   "byte": 299720,
    "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/06.html"
@@ -216,55 +230,55 @@
   {
    "url": "https://streamingcommunityz.sarl/it/movies",
    "status": 200,
-   "byte": 299766,
-   "secondi": 0.3,
+   "byte": 299720,
+   "secondi": 1.2,
    "titolo_pagina": "",
    "file": "pagine/07.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/tv-shows",
    "status": 200,
-   "byte": 316800,
-   "secondi": 0.3,
+   "byte": 317791,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/08.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/tv-shows",
    "status": 200,
-   "byte": 316802,
-   "secondi": 0.6,
+   "byte": 317791,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/09.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/tv-shows",
    "status": 200,
-   "byte": 316802,
-   "secondi": 0.6,
+   "byte": 317791,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/10.html"
   },
   {
    "url": "https://streamingcommunityz.sarl",
    "status": 200,
-   "byte": 319797,
-   "secondi": 0.5,
+   "byte": 321222,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/11.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?genre[]=4",
    "status": 200,
-   "byte": 234242,
-   "secondi": 0.5,
+   "byte": 234009,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/12.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?genre[]=13",
    "status": 200,
-   "byte": 237541,
+   "byte": 237365,
    "secondi": 0.8,
    "titolo_pagina": "",
    "file": "pagine/13.html"
@@ -273,72 +287,72 @@
    "url": "https://streamingcommunityz.sarl/it/archive?genre[]=11",
    "status": 200,
    "byte": 237694,
-   "secondi": 0.7,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/14.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive",
    "status": 200,
-   "byte": 223316,
-   "secondi": 0.6,
+   "byte": 222702,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/15.html"
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?type=movie",
    "status": 200,
-   "byte": 223676,
+   "byte": 223594,
    "secondi": 0.6,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?type=tv",
-   "status": 200,
-   "byte": 223350,
-   "secondi": 0.3,
+   "status": "HTTPSConnectionPool(host='streamingcommunityz.meme', port=443): Read timed out. (read timeout=5)",
+   "byte": 0,
+   "secondi": 5.3,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?sort=last_air_date",
    "status": 200,
-   "byte": 237854,
-   "secondi": 0.6,
+   "byte": 237014,
+   "secondi": 0.7,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?sort=created_at",
    "status": 200,
-   "byte": 223311,
-   "secondi": 0.6,
+   "byte": 222663,
+   "secondi": 0.7,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?sort=score",
    "status": 200,
    "byte": 260774,
-   "secondi": 0.7,
+   "secondi": 0.6,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?sort=views",
    "status": 200,
    "byte": 287995,
-   "secondi": 0.8,
+   "secondi": 0.7,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/archive?sort=name",
    "status": 200,
    "byte": 269977,
-   "secondi": 0.7,
+   "secondi": 1.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://streamingcommunityz.sarl/it/search?q=avatar",
-   "status": 200,
-   "byte": 85746,
-   "secondi": 0.3,
+   "status": "HTTPSConnectionPool(host='streamingcommunityz.sarl', port=443): Read timed out. (read timeout=5)",
+   "byte": 0,
+   "secondi": 5.0,
    "titolo_pagina": ""
   }
  ],

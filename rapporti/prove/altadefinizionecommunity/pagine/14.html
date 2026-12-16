@@ -1,6 +1,4 @@
 <!DOCTYPE html>
-<!-- background inline su html: il foglio di stile arriva dopo, senza questo il
-     browser dipinge bianco per ~100ms prima del primo fotogramma scuro. -->
 <html lang="it" style="background:#00050D">
   <head>
     <script id="session-bootstrap">(function(){const sessionMePath=function sessionMePath(access) {
@@ -137,22 +135,11 @@
 })();</script>
 
     <meta charset="UTF-8" />
-    <!-- Il sito ha già un tema scuro: evita una seconda conversione automatica. -->
     <meta name="color-scheme" content="dark" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="no-referrer" />
     <meta name="description" content="Guarda film e serie TV in streaming su Altadefinizione. Catalogo aggiornato, qualità HD e 4K." />
     <title>Altadefinizione — Film e Serie TV in streaming</title>
-    <!-- Grello 4876: icone quadrate vere per schede, preferiti e schermata Home.
-         Senza questi file /favicon.ico e /apple-touch-icon.png tornavano l'HTML
-         della SPA e Safari/Chrome mostravano solo una lettera.
-         Grello 6030: la cache del CDN di altapremium.tv tiene dal 16/10 un 301
-         di /favicon.ico verso se stesso (ciclo): l'icona 48x48 ha un percorso
-         suo, /favicon.ico resta per chi lo chiede senza link. -->
-    <!-- Grello 6685: alcuni nodi del CDN di altapremium.tv tengono in cache un 301 verso
-         se stesso anche per /favicon.png, /icona-48.ico e /icon-192.png (dal 19 e 23/10):
-         lì nessun file è scaricabile e la scheda mostra il globo. L'icona 32x32 è inline
-         (stessi byte di public/favicon.png), così non dipende dalla cache del CDN. -->
     <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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" />
     <link rel="icon" href="/icona-48.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
@@ -163,15 +150,10 @@
     <link rel="preload" href="/fonts/NetflixSans-Regular-latin.woff2?v=2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/NetflixSans-Medium-latin.woff2?v=2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/NetflixSans-Bold-latin.woff2?v=2" as="font" type="font/woff2" crossorigin />
-    <!-- Host immagini catalogo (HDMario) — è la sorgente del backdrop hero (LCP)
-         e di tutte le locandine. preconnect anticipa DNS+TCP+TLS sul critical path. -->
     <link rel="preconnect" href="https://images.hdmario.dev" />
     <link rel="dns-prefetch" href="https://images.hdmario.dev" />
     <link rel="dns-prefetch" href="https://image.tmdb.org" />
     <script id="public-hero-bootstrap">
-      // Public home only: start its tiny critical response during HTML parsing,
-      // not after downloading/evaluating the application. Never reuse it for
-      // an authenticated account or a Kids profile.
       (function () {
         try {
           if (location.pathname !== '/' || /altaregistrazione/.test(location.hostname)
@@ -208,11 +190,9 @@
             }
             return data;
           }).catch(function () { return null; });
-        } catch (_) { /* Disabled storage/old browser: use normal authenticated loader. */ }
+        } catch (_) {  }
       })();
     </script>
-    <!-- Google Analytics 4 — usato anche per i segnali di trending/genre-chips
-         lato backend (job notturno che aggrega GA4 → /api/catalog/home). -->
     
           <script id="analytics-bootstrap">
             window.dataLayer = window.dataLayer || [];
@@ -229,7 +209,7 @@
                 document.removeEventListener('visibilitychange', hidden);
                 var queued = window.dataLayer.slice();
                 (function (navigator) {
-                  !(function(w,p,f,c){if(!window.crossOriginIsolated && !navigator.serviceWorker) return;c=w[p]=w[p]||{};c[f]=(c[f]||[])})(window,'partytown','forward');/* Partytown 0.14.4 - MIT QwikDev */
+                  !(function(w,p,f,c){if(!window.crossOriginIsolated && !navigator.serviceWorker) return;c=w[p]=w[p]||{};c[f]=(c[f]||[])})(window,'partytown','forward');
 !function(){const t=(t,e,r)=>{var n;if(void 0===(r=globalThis)._pttt){r._pttt=null;try{r._pttt=(null===(n=r.trustedTypes)||void 0===n?void 0:n.createPolicy("partytown",{createHTML:t=>t,createScript:t=>t,createScriptURL:t=>t}))||null}catch(t){}}return r._pttt?r._pttt[t](e):e},e={preserveBehavior:!1},r=t=>{if("string"==typeof t)return[t,e];const[r,n=e]=t;return[r,{...e,...n}]},n=Object.freeze((t=>{const e=new Set;let r=[];do{Object.getOwnPropertyNames(r).forEach((t=>{"function"==typeof r[t]&&e.add(t)}))}while((r=Object.getPrototypeOf(r))!==Object.prototype);return Array.from(e)})());!function(e,o,i,a,c,l,s,p,d,u,y=e,f){function h(){f||(f=1,"/"==(s=(l.lib||"/~partytown/")+(l.debug?"debug/":""))[0]&&(d=o.querySelectorAll('script[type="text/partytown"]'),a!=e&&function(){try{return!!a.dispatchEvent}catch(t){return!1}}()?a.dispatchEvent(new CustomEvent("pt1",{detail:e})):(0!=(null==l?void 0:l.fallbackTimeout)&&(p=setTimeout(w,(null==l?void 0:l.fallbackTimeout)||1e4),o.addEventListener("pt0",m)),c?v(1):i.serviceWorker?i.serviceWorker.register(t("createScriptURL",s+(l.swPath||"partytown-sw.js")),{scope:s}).then((function(t){t.active?v():t.installing&&t.installing.addEventListener("statechange",(function(t){"activated"==t.target.state&&v()}))}),(function(t){console.error(t),w()})):w())))}function v(r){u=o.createElement(r?"script":"iframe"),e._pttab=Date.now(),r||(u.style.display="block",u.style.width="0",u.style.height="0",u.style.border="0",u.style.visibility="hidden",u.setAttribute("aria-hidden",!0)),u.src=r?t("createScriptURL",s+"partytown-atomics.js?v=0.14.4"):s+"partytown-sandbox-sw.html?"+e._pttab,o.querySelector(l.sandboxParent||"body").appendChild(u)}function w(t,n){for(m(),a==e&&(l.forward||[]).map((function(t){const[n]=r(t);delete e[n.split(".")[0]]})),d=o.querySelectorAll('script[type="text/partytown"]'),t=0;t<d.length;t++)b(d[t]);"undefined"!=typeof MutationObserver&&new MutationObserver((function(t){t.map((function(t){for(var e=0;e<t.addedNodes.length;e++){var r=t.addedNodes[e];1==r.nodeType&&("SCRIPT"==r.nodeName&&"text/partytown"==r.type?b(r):r.querySelectorAll&&r.querySelectorAll('script[type="text/partytown"]').forEach(b))}}))})).observe(o.documentElement,{childList:!0,subtree:!0}),u&&u.parentNode.removeChild(u)}function b(e,r){r=o.createElement("script"),e.src?r.src=t("createScriptURL",e.src):r.innerHTML=t("createHTML",e.innerHTML),r.nonce=l.nonce,e.type+="-x",o.head.appendChild(r)}function m(){clearTimeout(p)}l=e.partytown||{},a==e&&(l.forward||[]).map((function(t){const[o,{preserveBehavior:i}]=r(t);y=e,o.split(".").map((function(t,r,o){var a;y=y[o[r]]=r+1<o.length?y[o[r]]||(a=o[r+1],n.includes(a)?[]:{}):(()=>{let t=null;if(i){const{methodOrProperty:r,thisObject:n}=((t,e)=>{let r=t;for(let t=0;t<e.length-1;t+=1)r=r[e[t]];return{thisObject:r,methodOrProperty:e.length>0?r[e[e.length-1]]:void 0}})(e,o);"function"==typeof r&&(t=(...t)=>r.apply(n,...t))}return"push"==o[r]&&Array.isArray(y)&&y.map((function(t){(e._ptf=e._ptf||[]).push(o,[t])})),function(){let r;return t&&(r=t(arguments)),(e._ptf=e._ptf||[]).push(o,arguments),r}})()}))})),"complete"==o.readyState?h():(e.addEventListener("DOMContentLoaded",h),e.addEventListener("load",h))}(window,document,navigator,top,window.crossOriginIsolated)}();
                 })((function navigatorAnalytics(nav) {
   var sw;
@@ -275,8 +255,6 @@
             window.gtag('config', 'G-CVXD7Q9X8E', { page_location: location.href, page_title: document.title });
           </script>
         
-    <!-- WebSite + SearchAction (Google sitelinks searchbox). Domain è propagato
-         a runtime: il template è generico, Google legge sia con o senza host. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -294,22 +272,11 @@
     }
     </script>
     <script>
-      // Early device + TV detection — add classes BEFORE first paint to avoid FOUC
       (function() {
         var el = document.documentElement;
 
-        // --- TV auto-detection ---
-        // Firme UA misurate sui log V4 del 15-29/11/2026. Test: npm run test:tv-rilevamento.
-        // Restano fuori di proposito i Linux aarch64 generici e Silk con UA da PC:
-        // la stessa firma arriva anche da computer e tablet.
         var ua = navigator.userAgent || '';
-        // SMART-TV solo come piattaforma «(SMART-TV; …»: in un suffisso può essere un'app.
         var tvRx = /SmartTV|\(SMART-TV;|Tizen|WebOS|web0s|NetCast|VIDAA|Hisense|HbbTV|FireTV|GoogleTV|PlayStation|Xbox|Roku|Viera|BRAVIA|NETTV|Saphi|Andr0id|\bOMI\/|Opera TV|Vewd|TiVoOS|TitanOS|\(TV;|TvBrowser|Odin\//i;
-        // Android: le firme di box e TV valgono solo nel campo modello (Fire TV AFT…,
-        // «Thomson TV», MatrixTV, SWTV, TIMVISION, Philips TPM…), così il nome di un'app o
-        // un telefono Sharp AQUOS non portano su /tv. La WebView di questi box dice «Mobile».
-        // «TV» conta da parola o dopo una minuscola: BTV-W09 (tablet Huawei), STV100
-        // (BlackBerry) e BNTV (Nook) restano fuori. Senza modello non si legge la build.
         var mod = /\(Linux; (?:U; )?Android [^;)]*; (?:[a-zA-Z]{2}[-_][a-zA-Z]{2}; )?(?!Build\/)([^;)]+?)(?: Build\/[^;)]*)?(?:;|\))/.exec(ua);
         var modello = mod ? mod[1] : '';
         var modelloTv = /\bTV\b|[a-z]TV|ATV(?:\d|\b)|^SWTV|4KTV|UHDTV|AKAITV|AQUOS_TV|SMART_TV|TVBOX|TIMVISION|Chromecast|MIBOX|^AFT[A-Z0-9]+$|^TPM\d/.test(modello);
@@ -337,7 +304,6 @@
           var s = document.createElement('style');
           s.textContent = '* { cursor: none !important }';
           document.head.appendChild(s);
-          // Redirect se non già su /tv
           var p = location.pathname;
           if (p.indexOf('/tv') !== 0 && p.indexOf('/play/') !== 0 && p.indexOf('/admin') !== 0) {
             var tp = '/tv';
@@ -346,11 +312,9 @@
           }
         }
 
-        // --- Device classification ---
         var hasTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
         var w = screen.width || window.innerWidth || 1920;
         if (isTV) {
-          // TV classes already set above
         } else if (hasTouch && w < 768) {
           el.classList.add('device-mobile');
           el.classList.add('input-touch');
@@ -364,13 +328,12 @@
           el.classList.add('device-desktop');
           el.classList.add('input-mouse');
         }
-        // Screen size class
         var sw = window.innerWidth || screen.width || 1920;
         var bp = sw >= 1536 ? '2xl' : sw >= 1280 ? 'xl' : sw >= 1024 ? 'lg' : sw >= 768 ? 'md' : sw >= 640 ? 'sm' : 'xs';
         el.classList.add('screen-' + bp);
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-5L8w8qXD.js"></script>
+    <script type="module" crossorigin src="/assets/index-DAoTtVs2.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-preact-C4sQgyYV.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-icons-Bbz6pVvA.js">
     <link rel="stylesheet" crossorigin href="/assets/index-Bqml43H6.css">
@@ -381,7 +344,7 @@
             if (location.pathname !== '/' || /altaregistrazione/.test(location.hostname)) return;
             var probe = document.createElement('link');
             if (!probe.relList || !probe.relList.supports('modulepreload')) return;
-            ["assets/Home-BsEMeExL.js","assets/vendor-preact-C4sQgyYV.js","assets/index-5L8w8qXD.js","assets/vendor-icons-Bbz6pVvA.js","assets/righePersonali-px9hUjZv.js","assets/Badge-C1Gaq24P.js","assets/qualita-CX-HlkBw.js","assets/Carousel-CTMU9zJZ.js","assets/cardLayout-wkG70Hzn.js","assets/playbackAction-BfHaUQWg.js","assets/responsiveImages-BrvwIdVT.js","assets/clicLink-CEjDQp2W.js","assets/ContentCard-BdmHYdrp.js","assets/CardBadge-5zze8WoB.js","assets/cwRemoval-ahV6fTOf.js","assets/SkeletonLoader-DnZbb-o5.js","assets/righeInEvidenza-2egbjdTm.js","assets/useRotellaOrizzontale-CE39I_iU.js","assets/gusti-BPUybk5r.js"].forEach(function (file) {
+            ["assets/Home-D5eeowA5.js","assets/vendor-preact-C4sQgyYV.js","assets/index-DAoTtVs2.js","assets/vendor-icons-Bbz6pVvA.js","assets/righePersonali-DhTPsedN.js","assets/Badge-C1Gaq24P.js","assets/qualita-CX-HlkBw.js","assets/Carousel-BS0VyjLh.js","assets/cardLayout-ClnIn4HC.js","assets/playbackAction-Dot553ao.js","assets/responsiveImages-BrvwIdVT.js","assets/clicLink-CEjDQp2W.js","assets/ContentCard-AP1mcEia.js","assets/CardBadge-5zze8WoB.js","assets/cwRemoval-WI8rpSoR.js","assets/SkeletonLoader-DnZbb-o5.js","assets/righeInEvidenza-Bf1YUYcm.js","assets/useRotellaOrizzontale-CE39I_iU.js","assets/gusti-B1DMuFo6.js"].forEach(function (file) {
               var href = '/' + file;
               if (document.querySelector('link[rel="modulepreload"][href="' + href + '"]')) return;
               var link = document.createElement('link');
@@ -404,7 +367,7 @@
     <style>@keyframes tfboot{to{transform:rotate(360deg)}}</style>
     <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
     <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-CKSpZkv2.js"></script>
-    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-CP9p6yKJ.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-CtnEQoLL.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"387fd2a3371e4afa8ec2d4722c8d6360","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

@@ -6,7 +6,17 @@ Canale lordchannel | indirizzo https://lordchannel.net
       peliculas | • Serie TV | https://lordchannel.net/serietv/
       genres | •• Generi | https://lordchannel.net/serietv/
 == lista "• Film"
-   -> 0 voci
+Traceback (most recent call last):
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
+    r = f()
+        ^^^
+  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 166, in <lambda>
+    lista = passo('lista "%s"' % re.sub(r'\[[^\]]*\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kh/addon/core/support.py", line 614, in wrapper
+    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)
+platformcode.logger.WebErrorException
+
 == lista "•• Generi"
    -> 0 voci
 == lista "• Serie TV"
@@ -26,7 +36,7 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Serie TV -> VUOTA   | ultima pagina: {'url': 'https://lordchannel.net/serietv/', 'status': 503, 'byte': 1534, 'titolo_pagina': 'Manutenzione – LC3Remix'}
    SEZIONE •• Generi -> VUOTA   | ultima pagina: {'url': 'https://lordchannel.net/serietv/', 'status': 503, 'byte': 1534, 'titolo_pagina': 'Manutenzione – LC3Remix'}
    SEZIONE • Anime -> VUOTA   | ultima pagina: {'url': 'https://lordchannel.net/anime/anime-ita/', 'status': 503, 'byte': 1534, 'titolo_pagina': 'Manutenzione – LC3Remix'}
-   SEZIONE •• Generi -> VUOTA   | ultima pagina: {'url': 'https://lordchannel.net/anime/anime-ita/', 'status': 503, 'byte': 1534, 'titolo_pagina': 'Manutenzione – LC3Remix'}
+   SEZIONE •• Generi -> ERRORE WebErrorException
    SEZIONE •• Anime SUB-Ita -> VUOTA   | ultima pagina: {'url': 'https://lordchannel.net/anime/anime-sub-ita/', 'status': 503, 'byte': 1534, 'titolo_pagina': 'Manutenzione – LC3Remix'}
    SEZIONE txt70741 … -> OK 5 
       PROBLEMA: tipo undefined, in Kodi appare come cartella: Avatar 1
@@ -40,6 +50,6 @@ SEZIONI: 1 ok su 8
    SEZIONE SENZA TITOLI: • Serie TV | VUOTA
    SEZIONE SENZA TITOLI: •• Generi | VUOTA
    SEZIONE SENZA TITOLI: • Anime | VUOTA
-   SEZIONE SENZA TITOLI: •• Generi | VUOTA
+   SEZIONE SENZA TITOLI: •• Generi | ERRORE WebErrorException
    SEZIONE SENZA TITOLI: •• Anime SUB-Ita | VUOTA
 VERDETTO: SI FERMA A: lista "• Film"

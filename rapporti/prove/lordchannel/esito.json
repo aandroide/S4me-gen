@@ -9,8 +9,8 @@
   },
   {
    "passo": "lista \"• Film\"",
-   "esito": "VUOTO",
-   "voci": 0
+   "esito": "ERRORE",
+   "errore": "sta = passo('lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/core/support.py\", line 614, in wrapper\n    raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel)\nplatformcode.logger.WebErrorException\n"
   },
   {
    "passo": "lista \"•• Generi\"",
@@ -40,7 +40,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -59,7 +59,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -78,7 +78,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serietv/",
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serietv/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -97,7 +97,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serietv/",
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/serietv/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -116,7 +116,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/anime/anime-ita/",
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-ita/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -132,19 +132,19 @@
   {
    "voce": "•• Generi",
    "azione": "genres",
-   "esito": "VUOTA",
+   "esito": "ERRORE WebErrorException",
    "pagine": [
     {
      "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-ita/",
-     "status": 503,
-     "byte": 1534,
-     "titolo_pagina": "Manutenzione – LC3Remix"
+     "status": "HTTPSConnectionPool(host='u88929j98eijdjskfkls.lcbtcnob.workers.dev', port=443): Read timed out. (read timeout=5)",
+     "byte": 0,
+     "titolo_pagina": ""
     },
     {
      "url": "https://lordchannel.net/anime/anime-ita/",
-     "status": 503,
-     "byte": 1534,
-     "titolo_pagina": "Manutenzione – LC3Remix"
+     "status": "HTTPSConnectionPool(host='u88929j98eijdjskfkls.lcbtcnob.workers.dev', port=443): Read timed out. (read timeout=5)",
+     "byte": 0,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -154,7 +154,7 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/anime/anime-sub-ita/",
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-sub-ita/",
      "status": 503,
      "byte": 1534,
      "titolo_pagina": "Manutenzione – LC3Remix"
@@ -184,76 +184,20 @@
  "sezioni_riepilogo": "1 ok su 8",
  "rete": [
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.1,
-   "titolo_pagina": "Manutenzione – LC3Remix",
+   "url": "https://lordchannel.net/film/",
+   "status": "HTTPSConnectionPool(host='lordchannel.net', port=443): Read timed out. (read timeout=5)",
+   "byte": 0,
+   "secondi": 5.1,
+   "titolo_pagina": "",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://lordchannel.net/film/",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film/",
    "status": 503,
    "byte": 1534,
-   "secondi": 1.7,
+   "secondi": 0.9,
    "titolo_pagina": "Manutenzione – LC3Remix",
    "file": "pagine/02.html"
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.2,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/03.html"
-  },
-  {
-   "url": "https://lordchannel.net/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.4,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/04.html"
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serietv/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.1,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/05.html"
-  },
-  {
-   "url": "https://lordchannel.net/serietv/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.6,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/06.html"
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 0.8,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/07.html"
-  },
-  {
-   "url": "https://lordchannel.net/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.1,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/08.html"
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 0.8,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/09.html"
   },
   {
    "url": "https://lordchannel.net/film/",
@@ -261,26 +205,82 @@
    "byte": 1534,
    "secondi": 1.3,
    "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/10.html"
+   "file": "pagine/03.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serietv/",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/serietv/",
    "status": 503,
    "byte": 1534,
-   "secondi": 0.7,
+   "secondi": 0.8,
    "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/11.html"
+   "file": "pagine/04.html"
   },
   {
    "url": "https://lordchannel.net/serietv/",
    "status": 503,
    "byte": 1534,
+   "secondi": 1.3,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/05.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 0.8,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/06.html"
+  },
+  {
+   "url": "https://lordchannel.net/film/",
+   "status": 503,
+   "byte": 1534,
    "secondi": 1.2,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 0.9,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/08.html"
+  },
+  {
+   "url": "https://lordchannel.net/film/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 1.1,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/09.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serietv/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 0.9,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/10.html"
+  },
+  {
+   "url": "https://lordchannel.net/serietv/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 1.3,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/11.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/serietv/",
+   "status": 503,
+   "byte": 1534,
+   "secondi": 0.6,
    "titolo_pagina": "Manutenzione – LC3Remix",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serietv/",
+   "url": "https://lordchannel.net/serietv/",
    "status": 503,
    "byte": 1534,
    "secondi": 1.0,
@@ -288,44 +288,37 @@
    "file": "pagine/13.html"
   },
   {
-   "url": "https://lordchannel.net/serietv/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.2,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/14.html"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/anime/anime-ita/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 0.9,
-   "titolo_pagina": "Manutenzione – LC3Remix",
-   "file": "pagine/15.html"
-  },
-  {
-   "url": "https://lordchannel.net/anime/anime-ita/",
-   "status": 503,
-   "byte": 1534,
-   "secondi": 1.3,
-   "titolo_pagina": "Manutenzione – LC3Remix"
-  },
-  {
    "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-ita/",
    "status": 503,
    "byte": 1534,
-   "secondi": 1.1,
-   "titolo_pagina": "Manutenzione – LC3Remix"
+   "secondi": 1.0,
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/14.html"
   },
   {
    "url": "https://lordchannel.net/anime/anime-ita/",
    "status": 503,
    "byte": 1534,
    "secondi": 1.5,
-   "titolo_pagina": "Manutenzione – LC3Remix"
+   "titolo_pagina": "Manutenzione – LC3Remix",
+   "file": "pagine/15.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/anime/anime-sub-ita/",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-ita/",
+   "status": "HTTPSConnectionPool(host='u88929j98eijdjskfkls.lcbtcnob.workers.dev', port=443): Read timed out. (read timeout=5)",
+   "byte": 0,
+   "secondi": 5.0,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://lordchannel.net/anime/anime-ita/",
+   "status": "HTTPSConnectionPool(host='u88929j98eijdjskfkls.lcbtcnob.workers.dev', port=443): Read timed out. (read timeout=5)",
+   "byte": 0,
+   "secondi": 5.6,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime/anime-sub-ita/",
    "status": 503,
    "byte": 1534,
    "secondi": 0.9,
@@ -335,14 +328,14 @@
    "url": "https://lordchannel.net/anime/anime-sub-ita/",
    "status": 503,
    "byte": 1534,
-   "secondi": 1.3,
+   "secondi": 1.5,
    "titolo_pagina": "Manutenzione – LC3Remix"
   },
   {
    "url": "https://lordchannel.net/cerca/?q=avatar",
    "status": 200,
    "byte": 29487,
-   "secondi": 0.3,
+   "secondi": 0.5,
    "titolo_pagina": " CERCA "
   }
  ],
