@@ -72,61 +72,33 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str14 17 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 18
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 19
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 13
+      }
+     ]
+    },
+    {
      "voce": "str13 16 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
-    },
-    {
-     "voce": "str12 15 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
-    },
-    {
-     "voce": "str11 14 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -141,13 +113,39 @@
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 30
+       "titoli": 36
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "ERRORE JSONDecodeError",
        "pagine": []
+      }
+     ]
+    },
+    {
+     "voce": "str12 15 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 36
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 31
       }
      ]
     }
@@ -163,13 +161,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 23
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 24
     },
     {
      "voce": "Un Natale da Favola",
@@ -293,13 +291,13 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 35
+     "titoli": 36
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 46
+     "titoli": 47
     },
     {
      "voce": "I Cult dei Bambini",
@@ -449,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.7,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

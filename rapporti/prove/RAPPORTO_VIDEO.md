@@ -29,7 +29,7 @@ Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
 ### streamingcommunity
-Sito: https://streamingcommunityz.meme | verdetto: ARRIVA AL VIDEO
+Sito: https://streamingcommunityz.eat | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
 ## SI FERMA AL SERVER O AL VIDEO (4)
@@ -49,6 +49,7 @@ Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RI
 
 ### toonitalia
 Sito: https://toonitalia.xyz | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
+- server uqload: SERVER NON RISOLVE 
 - server voe: SERVER NON RISOLVE 
 
 ## SI FERMA PRIMA DEL VIDEO (45)
@@ -61,6 +62,8 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 ### accuradio
 Sito:  | verdetto: SI FERMA A: lista "Most Popular "
 - passo "lista "Most Popular "": VUOTO 
+- passo "lista ""Hazy Songs of Winter" — Tunes about ice"": VUOTO 
+- passo "lista "Throwback Thursday: 1981 "": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -107,9 +110,9 @@ Sito: https://bt4gprx.com | verdetto: SI FERMA A: ultimo passo, nessuna voce da 
 
 ### casacinema
 Sito: https://casa-cinema.best | verdetto: SI FERMA A: lista "Generi"
-- passo "lista "Generi"": VUOTO 
-- passo "lista "• Film"": VUOTO 
-- passo "lista "• Serie TV"": VUOTO 
+- passo "lista "Generi"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
+- passo "lista "• Film"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
+- passo "lista "• Serie TV"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 
 ### cb01anime
 Sito: https://cb01new.one | verdetto: SI FERMA A: lista "• Anime"
@@ -142,14 +145,16 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 01 "
-- passo "findvideos su "1x01 - Episodio 01 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/kw0mclb8401s 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Pilot "
+- passo "findvideos su "1x01 - Pilot "": ERRORE .other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/ga/aHR0cHM6Ly9taXhkcm9wLnRvcC9mLzAzMzZvd21nZms5MWVq 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/pcmgkril78mk 
-- passo "findvideos su "1x01 - Episodio 01 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/kw0mclb8401s 
+- passo "findvideos su "1x01 - Pilot "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/mrdfqo4h5c5v 
 
 ### eurostreaming_actor
-Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
-- passo "lista "• Aggiornamenti"": VUOTO 
+Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
+- passo "lista "• Serie TV"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
+- passo "lista "• Anime"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
+- passo "lista "• Aggiornamenti"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
 
 ### filmpertutti
 Sito: https://filmpertuttiiii.nuovo.live | verdetto: SI FERMA A: lista "• Film"
@@ -211,7 +216,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Balle spaziali"
 - passo "findvideos su "Balle spaziali"": VUOTO 
 - passo "findvideos su "Balle spaziali"": VUOTO 
-- passo "findvideos su "Balle spaziali"": VUOTO 
+- passo "findvideos su "Fight Club"": VUOTO 
 
 ### lordchannel
 Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
@@ -220,9 +225,9 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Serie TV"": VUOTO 
 
 ### mediasetplay
-Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Red snake"
-- passo "findvideos su "Red snake"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Matrimonio a Parigi"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Rampage: furia animale"
+- passo "findvideos su "Rampage: furia animale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "I giorni dell'abbandono"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Il primo Natale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo

@@ -10,10 +10,10 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 123
+   "voci": 125
   },
   {
-   "passo": "findvideos su \"Red snake\"",
+   "passo": "findvideos su \"Rampage: furia animale\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Matrimonio a Parigi\"",
+   "passo": "findvideos su \"I giorni dell'abbandono\"",
    "esito": "ERRORE",
-   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
+   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -69,13 +69,13 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 44
+   "titoli": 42
   },
   {
    "voce": "Replay",
    "azione": "restart",
    "esito": "OK",
-   "titoli": 22
+   "titoli": 21
   },
   {
    "voce": "•• Tutti i Film",
@@ -140,16 +140,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "The O.C.",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
-    },
-    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "The O.C.",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
     },
     {
      "voce": "My Sweet Lie",
@@ -166,22 +166,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Tutto per la mia famiglia 2",
+     "voce": "Tempesta d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 3
     },
     {
-     "voce": "Forbidden Fruit 5",
+     "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 3
     },
     {
-     "voce": "Beautiful",
+     "voce": "La promessa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     }
    ]
   },
@@ -230,16 +230,16 @@
      "titoli": 2
     },
     {
-     "voce": "Will & Grace 5",
+     "voce": "I Simpson",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
     },
     {
-     "voce": "I Simpson",
+     "voce": "C.S.I. Scena del crimine 12",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 7
     }
    ]
   },
@@ -249,12 +249,6 @@
    "esito": "SOTTOMENU",
    "sottovoci": 20,
    "figli": [
-    {
-     "voce": "Racconto di una notte",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
     {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
@@ -266,6 +260,12 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
+    },
+    {
+     "voce": "Forbidden Fruit 5",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     }
    ]
   },
@@ -273,10 +273,16 @@
    "voce": "•• Programmi TV Prima serata",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 17,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "This is me 2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
+    {
+     "voce": "Panariello sotto l'albero 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -286,12 +292,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3
-    },
-    {
-     "voce": "Zelig On - Autunno 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
     }
    ]
   },
@@ -302,22 +302,22 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "La ruota della fortuna 2025/2026",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
+    },
+    {
+     "voce": "OK, il prezzo è giusto!",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
+    {
      "voce": "Amici 26",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
-    },
-    {
-     "voce": "Uomini e Donne 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 11
-    },
-    {
-     "voce": "Ore 11",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
     }
    ]
   },
@@ -357,16 +357,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Lo straordinario mondo di Gumball",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 9
-    },
-    {
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
+    },
+    {
+     "voce": "Lo straordinario mondo di Gumball",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 9
     },
     {
      "voce": "Orizzonti Pokémon",
@@ -392,13 +392,13 @@
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 11
     },
     {
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     }
    ]
   },
@@ -424,7 +424,7 @@
      "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 27
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 14
+   "titoli": 17
   },
   {
    "voce": "•• Documentari più visti",
@@ -453,16 +453,16 @@
      "titoli": 7
     },
     {
+     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 8
+    },
+    {
      "voce": "Lo sapevi che? 2024",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 25
-    },
-    {
-     "voce": "Al confine della realtà - I casi italiani",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 2
     }
    ]
   },
@@ -484,5 +484,5 @@
  ],
  "sezioni_riepilogo": "24 ok su 24",
  "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"Red snake\""
+ "verdetto": "SI FERMA A: findvideos su \"Rampage: furia animale\""
 }

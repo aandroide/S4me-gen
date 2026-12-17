@@ -6,12 +6,12 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 123 voci
+   -> 125 voci
+      findvideos | Rampage: furia animale | https://mediasetinfinity.mediaset.it/movie/rampagefuriaanimale/rampage-furia-animale_F30879160100010
+      findvideos | Al vertice della tensione | https://mediasetinfinity.mediaset.it/movie/alverticedellatensione/al-vertice-della-tensione_F0112188
       findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
       findvideos | Torque circuiti di fuoco | https://mediasetinfinity.mediaset.it/movie/torquecircuitidifuoco/torque-circuiti-di-fuoco_F011676101
-      findvideos | Non stop | https://mediasetinfinity.mediaset.it/movie/nonstop/non-stop_F305721201000103
-      findvideos | Homefront | https://mediasetinfinity.mediaset.it/movie/homefront/homefront_F305545201000103
-== findvideos su "Red snake"
+== findvideos su "Rampage: furia animale"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | Matrimonio a Parigi | https://mediasetinfinity.mediaset.it/movie/matrimonioaparigi/matrimonio-a-parigi_F304187401000101
-      findvideos | Ci vuole un gran fisico | https://mediasetinfinity.mediaset.it/movie/civuoleungranfisico/ci-vuole-un-gran-fisico_F304802501000
-      findvideos | L'anno senza Babbo Natale | https://mediasetinfinity.mediaset.it/movie/lannosenzababbonatale/lanno-senza-babbo-natale_F012957001
-      findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
-== findvideos su "Matrimonio a Parigi"
+      findvideos | I giorni dell'abbandono | https://mediasetinfinity.mediaset.it/movie/igiornidellabbandono/i-giorni-dellabbandono_F011960201000
+      findvideos | Al vertice della tensione | https://mediasetinfinity.mediaset.it/movie/alverticedellatensione/al-vertice-della-tensione_F0112188
+      findvideos | Buongiorno papà | https://mediasetinfinity.mediaset.it/movie/buongiornopapa/buongiorno-papa_F304256401000101
+      findvideos | Rampage: furia animale | https://mediasetinfinity.mediaset.it/movie/rampagefuriaanimale/rampage-furia-animale_F30879160100010
+== findvideos su "I giorni dell'abbandono"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -41,13 +41,13 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos
     res = session.post(
           ^^^^^^^^^^^^^
-KeyError: 'mediaSelector'
+KeyError: 'response'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
       findvideos | Il primo Natale | https://mediasetinfinity.mediaset.it/movie/ilprimonatale/il-primo-natale_F307705301000101
       findvideos | Harry Potter e il principe mezzosangue | https://mediasetinfinity.mediaset.it/movie/harrypottereilprincipemezzosangue/harry-potter-e-il-princ
-      findvideos | Tolo tolo | https://mediasetinfinity.mediaset.it/movie/tolotolo/tolo-tolo_F307706201000101
+      findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
       findvideos | La bella e la bestia (di C. Gans) - La bella e la bestia | https://mediasetinfinity.mediaset.it/movie/labellaelabestiadicgans/la-bella-e-la-bestia_F30594300100
 == findvideos su "Il primo Natale"
 Traceback (most recent call last):
@@ -88,8 +88,8 @@ Nessuna voce da riprodurre trovata
     menu | ('Documentari più visti {submenu}', ['/documentari', 'peliculas', {'uxReference': 'documentariPiuVisti24H'}, '
     menu | ('Film Documentari di Focus {submenu}', ['/documentari', 'peliculas', {'uxReference': 'filmDocumentari'}, 'und
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 44 
-   SEZIONE Replay -> OK 22 
+   SEZIONE Dirette -> OK 42 
+   SEZIONE Replay -> OK 21 
    SEZIONE •• Tutti i Film -> OK 51 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
@@ -99,13 +99,13 @@ Nessuna voce da riprodurre trovata
    SEZIONE Il Gattopardo -> OK 2 
    SEZIONE Viola come il mare - Terza stagione -> OK 4 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
-   SEZIONE The O.C. -> OK 2 
    SEZIONE Love For Rent -> OK 3 
+   SEZIONE The O.C. -> OK 2 
    SEZIONE My Sweet Lie -> OK 6 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
-   SEZIONE Tutto per la mia famiglia 2 -> OK 4 
-   SEZIONE Forbidden Fruit 5 -> OK 4 
-   SEZIONE Beautiful -> OK 6 
+   SEZIONE Tempesta d'amore -> OK 3 
+   SEZIONE Love For Rent -> OK 3 
+   SEZIONE La promessa -> OK 7 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE Orizzonti Pokémon -> OK 3 
@@ -113,47 +113,47 @@ Nessuna voce da riprodurre trovata
    SEZIONE Dragon Ball GT -> OK 12 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE Il Gattopardo -> OK 2 
-   SEZIONE Will & Grace 5 -> OK 5 
    SEZIONE I Simpson -> OK 5 
+   SEZIONE C.S.I. Scena del crimine 12 -> OK 7 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
-   SEZIONE Racconto di una notte -> OK 5 
    SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
+   SEZIONE Forbidden Fruit 5 -> OK 4 
    SEZIONE •• Serie Turche -> SOTTOMENU  
    SEZIONE This is me 2026 -> OK 4 
+   SEZIONE Panariello sotto l'albero 2026 -> OK 4 
    SEZIONE Eros Ramazzotti - Una storia importante -> OK 3 
-   SEZIONE Zelig On - Autunno 2026 -> OK 4 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
+   SEZIONE La ruota della fortuna 2025/2026 -> OK 5 
+   SEZIONE OK, il prezzo è giusto! -> OK 4 
    SEZIONE Amici 26 -> OK 10 
-   SEZIONE Uomini e Donne 2026/2027 -> OK 11 
-   SEZIONE Ore 11 -> OK 3 
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
    SEZIONE Amici 26 -> OK 10 
    SEZIONE Uomini e Donne 2026/2027 -> OK 11 
    SEZIONE This is me 2026 -> OK 4 
    SEZIONE •• Talent e reality -> SOTTOMENU  
-   SEZIONE Lo straordinario mondo di Gumball -> OK 9 
    SEZIONE Teen Titans Go! -> OK 10 
+   SEZIONE Lo straordinario mondo di Gumball -> OK 9 
    SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Simone -> OK 25 
-   SEZIONE Hey Duggee -> OK 12 
-   SEZIONE Paw Patrol -> OK 6 
+   SEZIONE Hey Duggee -> OK 11 
+   SEZIONE Paw Patrol -> OK 7 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Holly e Benji Forever -> OK 52 
-   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 24 
+   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 27 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 14 
+   SEZIONE •• Tutti i Documentari -> OK 17 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Enigmi alieni 5 -> OK 7 
+   SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 8 
    SEZIONE Lo sapevi che? 2024 -> OK 25 
-   SEZIONE Al confine della realtà - I casi italiani -> OK 2 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE txt70741 … -> OK 20 
 SEZIONI: 24 ok su 24
-VERDETTO: SI FERMA A: findvideos su "Red snake"
+VERDETTO: SI FERMA A: findvideos su "Rampage: furia animale"
