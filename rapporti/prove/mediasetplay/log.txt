@@ -8,9 +8,9 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
 == lista "•• Tutti i Film"
    -> 125 voci
       findvideos | Rampage: furia animale | https://mediasetinfinity.mediaset.it/movie/rampagefuriaanimale/rampage-furia-animale_F30879160100010
+      findvideos | The Lost City | https://mediasetinfinity.mediaset.it/movie/thelostcity/the-lost-city_F311799901000102
       findvideos | Al vertice della tensione | https://mediasetinfinity.mediaset.it/movie/alverticedellatensione/al-vertice-della-tensione_F0112188
       findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
-      findvideos | Torque circuiti di fuoco | https://mediasetinfinity.mediaset.it/movie/torquecircuitidifuoco/torque-circuiti-di-fuoco_F011676101
 == findvideos su "Rampage: furia animale"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | I giorni dell'abbandono | https://mediasetinfinity.mediaset.it/movie/igiornidellabbandono/i-giorni-dellabbandono_F011960201000
-      findvideos | Al vertice della tensione | https://mediasetinfinity.mediaset.it/movie/alverticedellatensione/al-vertice-della-tensione_F0112188
-      findvideos | Buongiorno papà | https://mediasetinfinity.mediaset.it/movie/buongiornopapa/buongiorno-papa_F304256401000101
-      findvideos | Rampage: furia animale | https://mediasetinfinity.mediaset.it/movie/rampagefuriaanimale/rampage-furia-animale_F30879160100010
-== findvideos su "I giorni dell'abbandono"
+      findvideos | Baciami piccina | https://mediasetinfinity.mediaset.it/movie/baciamipiccina/baciami-piccina_F012275201000101
+      findvideos | La vita è una sola | https://mediasetinfinity.mediaset.it/movie/lavitaeunasola/la-vita-e-una-sola_F010324701000101
+      findvideos | Annabelle 3 | https://mediasetinfinity.mediaset.it/movie/annabelle3/annabelle-3_F309773101000102
+      findvideos | Una notte da dottore | https://mediasetinfinity.mediaset.it/movie/unanottedadottore/una-notte-da-dottore_F310798501000101
+== findvideos su "Baciami piccina"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -41,14 +41,14 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos
     res = session.post(
           ^^^^^^^^^^^^^
-KeyError: 'response'
+KeyError: 'mediaSelector'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
       findvideos | Il primo Natale | https://mediasetinfinity.mediaset.it/movie/ilprimonatale/il-primo-natale_F307705301000101
       findvideos | Harry Potter e il principe mezzosangue | https://mediasetinfinity.mediaset.it/movie/harrypottereilprincipemezzosangue/harry-potter-e-il-princ
-      findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
       findvideos | La bella e la bestia (di C. Gans) - La bella e la bestia | https://mediasetinfinity.mediaset.it/movie/labellaelabestiadicgans/la-bella-e-la-bestia_F30594300100
+      findvideos | Red snake | https://mediasetinfinity.mediaset.it/movie/redsnake/red-snake_F309922101000102
 == findvideos su "Il primo Natale"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -88,9 +88,9 @@ Nessuna voce da riprodurre trovata
     menu | ('Documentari più visti {submenu}', ['/documentari', 'peliculas', {'uxReference': 'documentariPiuVisti24H'}, '
     menu | ('Film Documentari di Focus {submenu}', ['/documentari', 'peliculas', {'uxReference': 'filmDocumentari'}, 'und
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 42 
-   SEZIONE Replay -> OK 21 
-   SEZIONE •• Tutti i Film -> OK 51 
+   SEZIONE Dirette -> OK 40 
+   SEZIONE Replay -> OK 20 
+   SEZIONE •• Tutti i Film -> OK 50 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
@@ -103,13 +103,13 @@ Nessuna voce da riprodurre trovata
    SEZIONE The O.C. -> OK 2 
    SEZIONE My Sweet Lie -> OK 6 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
-   SEZIONE Tempesta d'amore -> OK 3 
+   SEZIONE Tutto per la mia famiglia 2 -> OK 4 
    SEZIONE Love For Rent -> OK 3 
    SEZIONE La promessa -> OK 7 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
-   SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE One Piece 18 -> OK 2 
+   SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE Dragon Ball GT -> OK 12 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
    SEZIONE Il Gattopardo -> OK 2 
@@ -132,8 +132,8 @@ Nessuna voce da riprodurre trovata
    SEZIONE Uomini e Donne 2026/2027 -> OK 11 
    SEZIONE This is me 2026 -> OK 4 
    SEZIONE •• Talent e reality -> SOTTOMENU  
-   SEZIONE Teen Titans Go! -> OK 10 
    SEZIONE Lo straordinario mondo di Gumball -> OK 9 
+   SEZIONE Teen Titans Go! -> OK 10 
    SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
@@ -143,12 +143,12 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Holly e Benji Forever -> OK 52 
-   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 27 
+   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 30 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 17 
+   SEZIONE •• Tutti i Documentari -> OK 14 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE Enigmi alieni 5 -> OK 7 
-   SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 8 
+   SEZIONE Enigmi alieni 5 -> OK 6 
+   SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 12 
    SEZIONE Lo sapevi che? 2024 -> OK 25 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella

@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"I giorni dell'abbandono\"",
+   "passo": "findvideos su \"Baciami piccina\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -69,19 +69,19 @@
    "voce": "Dirette",
    "azione": "live",
    "esito": "OK",
-   "titoli": 42
+   "titoli": 40
   },
   {
    "voce": "Replay",
    "azione": "restart",
    "esito": "OK",
-   "titoli": 21
+   "titoli": 20
   },
   {
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 51
+   "titoli": 50
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 19,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "The O.C.",
@@ -166,10 +166,10 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Tempesta d'amore",
+     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 4
     },
     {
      "voce": "Love For Rent",
@@ -198,16 +198,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Orizzonti Pokémon",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "One Piece 18",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
+    },
+    {
+     "voce": "Orizzonti Pokémon",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     },
     {
      "voce": "Dragon Ball GT",
@@ -273,7 +273,7 @@
    "voce": "•• Programmi TV Prima serata",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 20,
    "figli": [
     {
      "voce": "This is me 2026",
@@ -357,16 +357,16 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Teen Titans Go!",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
-    },
-    {
      "voce": "Lo straordinario mondo di Gumball",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 9
+    },
+    {
+     "voce": "Teen Titans Go!",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
     },
     {
      "voce": "Orizzonti Pokémon",
@@ -380,7 +380,7 @@
    "voce": "•• Kids Cartoonito",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 19,
+   "sottovoci": 18,
    "figli": [
     {
      "voce": "Simone",
@@ -406,7 +406,7 @@
    "voce": "•• Kids Evergreen",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 9,
+   "sottovoci": 8,
    "figli": [
     {
      "voce": "C'era una volta... Pollon",
@@ -424,7 +424,7 @@
      "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 30
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 17
+   "titoli": 14
   },
   {
    "voce": "•• Documentari più visti",
@@ -450,13 +450,13 @@
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 6
     },
     {
      "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 12
     },
     {
      "voce": "Lo sapevi che? 2024",
