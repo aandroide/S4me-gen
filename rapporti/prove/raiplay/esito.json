@@ -72,6 +72,32 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str16 19 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 18
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 12
+      }
+     ]
+    },
+    {
      "voce": "str15 18 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -80,20 +106,20 @@
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 18
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 17
+       "titoli": 37
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 11
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       }
      ]
     },
@@ -122,32 +148,6 @@
        "titoli": 32
       }
      ]
-    },
-    {
-     "voce": "str13 16 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 36
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 30
-      }
-     ]
     }
    ]
   },
@@ -161,19 +161,19 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 25
     },
     {
      "voce": "Un Natale da Favola",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 30
     }
    ]
   },
@@ -265,7 +265,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 22
     },
     {
      "voce": "Docu-serie Original",
@@ -297,7 +297,7 @@
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 47
+     "titoli": 46
     },
     {
      "voce": "Un fantastico anno con RaiPlay Bambini",
@@ -343,7 +343,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 32
+     "titoli": 33
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -447,7 +447,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 1.0,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

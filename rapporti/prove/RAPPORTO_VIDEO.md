@@ -1,6 +1,6 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 4, SI FERMA PRIMA DEL VIDEO 45, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 46, SENZA ESITO 2
 
 ## ARRIVA AL VIDEO (7)
 
@@ -29,10 +29,10 @@ Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK 206 video/mp4
 
 ### streamingcommunity
-Sito: https://streamingcommunityz.ing | verdetto: ARRIVA AL VIDEO
+Sito: https://streamingcommunityz.here | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
-## SI FERMA AL SERVER O AL VIDEO (4)
+## SI FERMA AL SERVER O AL VIDEO (3)
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
@@ -43,16 +43,12 @@ Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO 
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 
-### hd4me
-Sito: https://hd4me.net | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
-- server mega: SERVER NON RISOLVE 
-
 ### toonitalia
 Sito: https://toonitalia.xyz | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
 - server uqload: SERVER NON RISOLVE 
 - server voe: SERVER NON RISOLVE 
 
-## SI FERMA PRIMA DEL VIDEO (45)
+## SI FERMA PRIMA DEL VIDEO (46)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -60,8 +56,8 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista "Most Popular "
-- passo "lista "Most Popular "": VUOTO 
+Sito:  | verdetto: SI FERMA A: lista "Channel of the Day: "Classic Rock Slow R"
+- passo "lista "Channel of the Day: "Classic Rock Slow R"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -143,10 +139,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Passato presente "
-- passo "findvideos su "1x01 - Passato presente "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/hv9gx10y 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - La vita è una stronza. E quella s"
+- passo "findvideos su "1x01 - La vita è una stronza. E quella s"": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/deoum8mt28za 
 - passo "findvideos su "1x01 - Fino ad allora… sono Bass Reeves "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/2ri018ty 
-- passo "findvideos su "1x01 - Passato presente "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/6atc6g084w40 
+- passo "findvideos su "1x01 - La vita è una stronza. E quella s"": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/deoum8mt28za 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
@@ -182,6 +178,10 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 - passo "lista "• Serie TV"": VUOTO 
 - passo "lista "•• Generi"": VUOTO 
+
+### hd4me
+Sito: https://hd4me.net | verdetto: SI FERMA A: findvideos su "Bored to Death – Investigatore per noia "
+- passo "findvideos su "Bored to Death – Investigatore per noia "": VUOTO 
 
 ### ilcorsaronero
 Sito: https://ilcorsaronero.link | verdetto: SI FERMA A: lista "Film"
@@ -223,9 +223,9 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 - passo "lista "• Serie TV"": VUOTO 
 
 ### mediasetplay
-Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Rampage: furia animale"
-- passo "findvideos su "Rampage: furia animale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Baciami piccina"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Divergent"
+- passo "findvideos su "Divergent"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Nella morsa del ragno"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Il primo Natale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo

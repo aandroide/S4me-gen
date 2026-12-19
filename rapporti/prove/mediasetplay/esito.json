@@ -10,22 +10,22 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 125
+   "voci": 124
   },
   {
-   "passo": "findvideos su \"Rampage: furia animale\"",
+   "passo": "findvideos su \"Divergent\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 21
+   "voci": 20
   },
   {
-   "passo": "findvideos su \"Baciami piccina\"",
+   "passo": "findvideos su \"Nella morsa del ragno\"",
    "esito": "ERRORE",
-   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
+   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 18,
+   "sottovoci": 19,
    "figli": [
     {
      "voce": "The O.C.",
@@ -166,22 +166,22 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "La promessa",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 7
+    },
+    {
      "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
     },
     {
-     "voce": "Love For Rent",
+     "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
-    },
-    {
-     "voce": "La promessa",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
+     "titoli": 4
     }
    ]
   },
@@ -213,7 +213,7 @@
      "voce": "Dragon Ball GT",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 12
+     "titoli": 15
     }
    ]
   },
@@ -236,10 +236,10 @@
      "titoli": 5
     },
     {
-     "voce": "C.S.I. Scena del crimine 12",
+     "voce": "NCIS: Los Angeles 8",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 8
     }
    ]
   },
@@ -282,16 +282,16 @@
      "titoli": 4
     },
     {
+     "voce": "Le Iene 2026/2027",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 6
+    },
+    {
      "voce": "Panariello sotto l'albero 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Eros Ramazzotti - Una storia importante",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
     }
    ]
   },
@@ -360,7 +360,7 @@
      "voce": "Lo straordinario mondo di Gumball",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 9
+     "titoli": 10
     },
     {
      "voce": "Teen Titans Go!",
@@ -383,6 +383,12 @@
    "sottovoci": 18,
    "figli": [
     {
+     "voce": "Paw Patrol",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
+    },
+    {
      "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
@@ -393,12 +399,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 11
-    },
-    {
-     "voce": "Paw Patrol",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
     }
    ]
   },
@@ -415,16 +415,16 @@
      "titoli": 51
     },
     {
-     "voce": "Holly e Benji Forever",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 52
-    },
-    {
      "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 30
+    },
+    {
+     "voce": "Holly e Benji Forever",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 52
     }
    ]
   },
@@ -450,7 +450,7 @@
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 7
     },
     {
      "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
@@ -484,5 +484,5 @@
  ],
  "sezioni_riepilogo": "24 ok su 24",
  "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"Rampage: furia animale\""
+ "verdetto": "SI FERMA A: findvideos su \"Divergent\""
 }
