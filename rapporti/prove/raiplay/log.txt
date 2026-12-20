@@ -31,9 +31,9 @@ Canale raiplay | indirizzo https://www.raiplay.it
       findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
    -> 1 voci
-      play | A caccia del vedovo d'oro | https://download-rai-it.akamaized.net/video_no_available.mp4
-== risoluzione directo https://download-rai-it.akamaized.net/video_no_available.mp4
-   -> VIDEO OK 206 video/mp4 
+      play | A caccia del vedovo d'oro | https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
+== risoluzione directo https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
+   -> VIDEO OK m3u8 206 
 == voci dichiarate in mainlist (13)
     top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])
     top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])
@@ -49,22 +49,22 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Learning {bold}', ['/learning', 'menu', '/tipologia/learning/index.json'])
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 15 
+   SEZIONE Dirette -> OK 16 
    SEZIONE Rai 1 -> ERRORE JSONDecodeError
-   SEZIONE Rai 2 -> OK 18 
-   SEZIONE Rai 3 -> OK 12 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str17 20 str32 -> SOTTOMENU SENZA TITOLI  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> OK 26 
    SEZIONE str16 19 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> OK 37 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str15 18 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> OK 36 
-   SEZIONE Rai 3 -> OK 32 
-   SEZIONE str14 17 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 25 
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Novità -> OK 26 
+   SEZIONE Da non perdere -> OK 24 
    SEZIONE Un Natale da Favola -> OK 30 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 27 
@@ -87,11 +87,11 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Popcorn & Slitte -> OK 46 
    SEZIONE Un fantastico anno con RaiPlay Bambini -> OK 47 
    SEZIONE Bambini -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 38 
+   SEZIONE Da non perdere -> OK 37 
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Next Star -> OK 22 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 33 
+   SEZIONE Da non perdere -> OK 34 
    SEZIONE Natale in casa De Filippo -> OK 25 
    SEZIONE Musica classica -> OK 25 
    SEZIONE Musica e Teatro -> SOTTOMENU  
