@@ -13,12 +13,10 @@
  },
  {
   "canale": "accuradio",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "ROTTO: peliculas / | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /"
+   "OK: peliculas / | 48 risultati"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -49,7 +47,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (38 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -172,7 +170,7 @@
   "dettagli": [
    "OK: peliculas /filter?sort= | 40 risultati",
    "OK: peliculas /ongoing | 40 risultati",
-   "OK: peliculas /updated | 79 risultati",
+   "OK: peliculas /updated | 78 risultati",
    "OK: peliculas /newest | 40 risultati"
   ],
   "correzione": false,
@@ -246,21 +244,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Su e giù per Beverly Hills",
+      "url": "/cb01-streaming/9941-su-e-giu-per-beverly-hills",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
+      "year": "1986"
+     },
+     {
+      "title": "Un'altra notte violenta e silenziosa",
+      "url": "/cb01-streaming/1078446-un-altra-notte-violenta-e-silenziosa",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Chor Nikal Ke Bhaga 2",
       "url": "/cb01-streaming/1417487-chor-nikal-ke-bhaga-2",
       "thumb": "https://img.cine-blog01.my/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Felicidades",
-      "url": "/cb01-streaming/1619544-felicidades",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "The Only Living Pickpocket in New York",
-      "url": "/cb01-streaming/1458099-the-only-living-pickpocket-in-new-york",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
       "year": "2026"
      }
     ],
@@ -272,19 +270,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "Lupus: chi mente?",
-      "url": "/cb01-streaming/345445-lupus-chi-mente",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
+      "title": "Dragon Ball Super: Beerus",
+      "url": "/cb01-streaming/312359-dragon-ball-super-beerus",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
      },
      {
-      "title": "Sunshine Girls",
-      "url": "/cb01-streaming/331822-sunshine-girls",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
+      "title": "Demons' Crest",
+      "url": "/cb01-streaming/328010-demons-crest",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg"
      },
      {
-      "title": "Bienvenidos a El Bulli",
-      "url": "/cb01-streaming/301391-bienvenidos-a-el-bulli",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg"
+      "title": "Firefly Wedding",
+      "url": "/cb01-streaming/320909-firefly-wedding",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg"
      }
     ],
     "perse": []
@@ -327,9 +325,9 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
    "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
   ],
   "correzione": false,
@@ -436,21 +434,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-vermilion-mask.03dMB/OMEm0E4ux7",
-      "thumb": "https://img.animeworld.ac/locandine/03dMB.jpg",
-      "title": "The Vermilion Mask",
+      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
+      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      },
      {
-      "url": "/play/rilakkuma.UDw7r/kubuUiMRcI",
-      "thumb": "https://img.animeworld.ac/locandine/UDw7r.png",
-      "title": "Rilakkuma",
-      "lang": null
-     },
-     {
-      "url": "/play/keroro-gunsou.qpFOr/mJCtu51Fud",
-      "thumb": "https://img.animeworld.ac/locandine/qpFOr.png",
-      "title": "Keroro Gunsou☆",
+      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      }
     ],
@@ -465,21 +463,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-vermilion-mask.03dMB/OMEm0E4ux7",
-      "thumb": "https://img.animeworld.ac/locandine/03dMB.jpg",
-      "title": "The Vermilion Mask",
+      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
+      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      },
      {
-      "url": "/play/rilakkuma.UDw7r/kubuUiMRcI",
-      "thumb": "https://img.animeworld.ac/locandine/UDw7r.png",
-      "title": "Rilakkuma",
-      "lang": null
-     },
-     {
-      "url": "/play/keroro-gunsou.qpFOr/mJCtu51Fud",
-      "thumb": "https://img.animeworld.ac/locandine/qpFOr.png",
-      "title": "Keroro Gunsou☆",
+      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      }
     ],
@@ -494,21 +492,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-vermilion-mask.03dMB/OMEm0E4ux7",
-      "thumb": "https://img.animeworld.ac/locandine/03dMB.jpg",
-      "title": "The Vermilion Mask",
+      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
+      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      },
      {
-      "url": "/play/rilakkuma.UDw7r/kubuUiMRcI",
-      "thumb": "https://img.animeworld.ac/locandine/UDw7r.png",
-      "title": "Rilakkuma",
-      "lang": null
-     },
-     {
-      "url": "/play/keroro-gunsou.qpFOr/mJCtu51Fud",
-      "thumb": "https://img.animeworld.ac/locandine/qpFOr.png",
-      "title": "Keroro Gunsou☆",
+      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      }
     ],
@@ -523,21 +521,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-vermilion-mask.03dMB/OMEm0E4ux7",
-      "thumb": "https://img.animeworld.ac/locandine/03dMB.jpg",
-      "title": "The Vermilion Mask",
+      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
+      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
+      "title": "Tougen Anki: Nikko Kegon Falls Arc",
+      "lang": "ITA"
+     },
+     {
+      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      },
      {
-      "url": "/play/rilakkuma.UDw7r/kubuUiMRcI",
-      "thumb": "https://img.animeworld.ac/locandine/UDw7r.png",
-      "title": "Rilakkuma",
-      "lang": null
-     },
-     {
-      "url": "/play/keroro-gunsou.qpFOr/mJCtu51Fud",
-      "thumb": "https://img.animeworld.ac/locandine/qpFOr.png",
-      "title": "Keroro Gunsou☆",
+      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
+      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
+      "title": "Huo Wang",
       "lang": null
      }
     ],
@@ -700,7 +698,7 @@
   "canale": "italiafilm",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 3173 | titolo: italia-film.lifestyle&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;italia f"
+   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 3117 | titolo: italia-film.lifestyle&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;italia f"
   ],
   "correzione": false,
   "host": "https://italia-film.lifestyle"
@@ -845,7 +843,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27694 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27628 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -908,21 +906,21 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Un'altra notte violenta e silenziosa",
+      "url": "/guarda/1078446-un-altra-notte-violenta-e-silenziosa-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+      "year": "2026"
+     },
+     {
+      "title": "Su e giù per Beverly Hills",
+      "url": "/guarda/9941-su-e-giu-per-beverly-hills-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
+      "year": "1986"
+     },
+     {
       "title": "Chor Nikal Ke Bhaga 2",
       "url": "/guarda/1417487-chor-nikal-ke-bhaga-2-streaming",
       "thumb": "https://img.tanti-film.tech/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Ray Gunn",
-      "url": "/guarda/940009-ray-gunn-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "The Chosen: The Three Kings",
-      "url": "/guarda/1822888-the-chosen-the-three-kings-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
       "year": "2026"
      }
     ],
@@ -936,19 +934,19 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
-      "title": "La gabbia",
-      "url": "/guarda/230003-la-gabbia-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg"
+      "title": "Dragon Ball Super: Beerus",
+      "url": "/guarda/312359-dragon-ball-super-beerus-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
      },
      {
-      "title": "Lupus: chi mente?",
-      "url": "/guarda/345445-lupus-chi-mente-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/7twm25tXTRqArAox02rEX16fnJN.jpg"
+      "title": "I sette cavalieri del regno di Marronnier",
+      "url": "/guarda/324326-i-sette-cavalieri-del-regno-di-marronnier-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/u0IhOoV8JwRliyEd7cdVxXYsAyy.jpg"
      },
      {
-      "title": "Sunshine Girls",
-      "url": "/guarda/331822-sunshine-girls-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
+      "title": "Firefly Wedding",
+      "url": "/guarda/320909-firefly-wedding-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg"
      }
     ],
     "perse": [
