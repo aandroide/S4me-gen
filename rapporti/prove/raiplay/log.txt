@@ -6,11 +6,11 @@ Canale raiplay | indirizzo https://www.raiplay.it
       menu | Film | https://www.raiplay.it/film
       menu | Serie italiane | https://www.raiplay.it/serieitaliane
 == lista "Film"
-   -> 14 voci
+   -> 15 voci
       peliculas | Novità | https://www.raiplay.it/film
       peliculas | Da non perdere | https://www.raiplay.it/film
+      peliculas | Il mito Marilyn  - I grandi successi | https://www.raiplay.it/film
       peliculas | Un Natale da Favola | https://www.raiplay.it/film
-      peliculas | La magia del Natale | https://www.raiplay.it/film
 == menu su "Generi"
    -> 10 voci
       genres | Film sottotitolati | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
@@ -31,9 +31,9 @@ Canale raiplay | indirizzo https://www.raiplay.it
       findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
    -> 1 voci
-      play | A caccia del vedovo d'oro | https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-== risoluzione directo https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-   -> VIDEO OK m3u8 206 
+      play | A caccia del vedovo d'oro | https://download-rai-it.akamaized.net/video_no_available.mp4
+== risoluzione directo https://download-rai-it.akamaized.net/video_no_available.mp4
+   -> VIDEO OK 206 video/mp4 
 == voci dichiarate in mainlist (13)
     top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])
     top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])
@@ -49,25 +49,25 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Learning {bold}', ['/learning', 'menu', '/tipologia/learning/index.json'])
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
-   SEZIONE Dirette -> OK 16 
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Dirette -> OK 15 
+   SEZIONE Rai 1 -> OK 18 
+   SEZIONE Rai 2 -> OK 15 
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str11 21 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str17 20 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 26 
-   SEZIONE str16 19 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> OK 37 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str15 18 str32 -> SOTTOMENU  
+   SEZIONE str16 19 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 26 
-   SEZIONE Da non perdere -> OK 24 
-   SEZIONE Un Natale da Favola -> OK 30 
-   SEZIONE Film -> SOTTOMENU  
+   SEZIONE Novità -> OK 25 
    SEZIONE Da non perdere -> OK 27 
+   SEZIONE Il mito Marilyn  - I grandi successi -> OK 10 
+   SEZIONE Film -> SOTTOMENU  
+   SEZIONE Da non perdere -> OK 28 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie tratte da libri -> OK 25 
    SEZIONE Serie italiane -> SOTTOMENU  
@@ -79,21 +79,21 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 22 
+   SEZIONE Da non perdere -> OK 24 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 25 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 36 
+   SEZIONE I regali di RaiPlay Bambini -> OK 35 
    SEZIONE Popcorn & Slitte -> OK 46 
-   SEZIONE Un fantastico anno con RaiPlay Bambini -> OK 47 
+   SEZIONE I Cult dei Bambini -> OK 22 
    SEZIONE Bambini -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 37 
+   SEZIONE Da non perdere -> OK 38 
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Next Star -> OK 22 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 34 
+   SEZIONE Da non perdere -> OK 35 
    SEZIONE Natale in casa De Filippo -> OK 25 
-   SEZIONE Musica classica -> OK 25 
+   SEZIONE Note di Natale -> OK 14 
    SEZIONE Musica e Teatro -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 24 
    SEZIONE BiblioTeche -> OK 24 

@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 126
+   "voci": 125
   },
   {
    "passo": "findvideos su \"Il cavaliere oscuro - Il ritorno\"",
@@ -23,7 +23,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Prova a prendermi\"",
+   "passo": "findvideos su \"Baciami ancora\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 52
+   "titoli": 49
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -111,7 +111,7 @@
    "voce": "•• Fiction e Serie Tv del momento",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 19,
+   "sottovoci": 20,
    "figli": [
     {
      "voce": "The O.C.",
@@ -166,6 +166,12 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
+    },
+    {
      "voce": "La promessa",
      "azione": "epmenu",
      "esito": "OK",
@@ -173,12 +179,6 @@
     },
     {
      "voce": "Forbidden Fruit 5",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
-     "voce": "Tutto per la mia famiglia 2",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -213,7 +213,7 @@
      "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 46
+     "titoli": 48
     }
    ]
   },
@@ -256,16 +256,16 @@
      "titoli": 4
     },
     {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
+    },
+    {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     }
    ]
   },
@@ -282,16 +282,16 @@
      "titoli": 4
     },
     {
-     "voce": "Il Volo - Uno per tutti",
+     "voce": "Zelig On - Autunno 2026",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
     },
     {
-     "voce": "Le Iene 2026/2027",
+     "voce": "Il Volo - Uno per tutti",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     }
    ]
   },
@@ -369,10 +369,10 @@
      "titoli": 10
     },
     {
-     "voce": "Orizzonti Pokémon",
+     "voce": "Looney Tunes Cartoons",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 5
     }
    ]
   },
@@ -386,19 +386,19 @@
      "voce": "Simone",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 25
-    },
-    {
-     "voce": "Paw Patrol",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
+     "titoli": 29
     },
     {
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 11
+    },
+    {
+     "voce": "Paw Patrol",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 5
     }
    ]
   },
@@ -424,7 +424,7 @@
      "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 30
+     "titoli": 33
     }
    ]
   },
@@ -435,7 +435,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 13
+   "titoli": 15
   },
   {
    "voce": "•• Documentari più visti",
@@ -447,22 +447,22 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 12
-    },
-    {
      "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
     },
     {
-     "voce": "Lo sapevi che? 2024",
+     "voce": "Al confine della realtà - I casi italiani",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 3
+    },
+    {
+     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 14
     }
    ]
   },

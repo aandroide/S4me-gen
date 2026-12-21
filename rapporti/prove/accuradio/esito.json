@@ -9,18 +9,18 @@
   },
   {
    "passo": "lista \"Most Popular \"",
-   "esito": "VUOTO",
-   "voci": 0
+   "esito": "OK",
+   "voci": 48
   },
   {
-   "passo": "lista \"\"Curator's Choice: Holidays at Bill's Ho\"",
-   "esito": "VUOTO",
-   "voci": 0
+   "passo": "lista \"\"Curator's Choice: Gary's Christmas Card\"",
+   "esito": "OK",
+   "voci": 48
   },
   {
-   "passo": "lista \"Listeners' Top 5: The '80s \"",
-   "esito": "VUOTO",
-   "voci": 0
+   "passo": "lista \"Listeners' Top 5: Country \"",
+   "esito": "OK",
+   "voci": 48
   }
  ],
  "video": [],
@@ -34,47 +34,209 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
   },
   {
-   "voce": "\"Curator's Choice: Holidays at Bill's House\" —  Bill designs our Country channels.   Enjoy his favorite traditional, rock, and country Christmas songs",
+   "voce": "\"Curator's Choice: Gary's Christmas Card\" —  Gary puts together the Magic Sunny Lite Hits channels. Here's what he's enjoying at the holidays",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7467946908148482",
+       "status": 200,
+       "byte": 45882,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.10652578005709046",
+       "status": 200,
+       "byte": 46485,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.5507880966075883",
+       "status": 200,
+       "byte": 56314,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7467946908148482",
+     "status": 200,
+     "byte": 45882,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.10652578005709046",
+     "status": 200,
+     "byte": 46485,
+     "titolo_pagina": ""
     }
    ]
   },
   {
-   "voce": "Listeners' Top 5: The '80s",
+   "voce": "Listeners' Top 5: Country",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.773107130543547",
+       "status": 200,
+       "byte": 45085,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5320053928836",
+       "status": 200,
+       "byte": 46584,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.9389758576894198",
+       "status": 200,
+       "byte": 56478,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.773107130543547",
+     "status": 200,
+     "byte": 45085,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5320053928836",
+     "status": 200,
+     "byte": 46584,
+     "titolo_pagina": ""
     }
    ]
   },
   {
-   "voce": "Channel of the Day: \"Ed Sullivan welcomes...\"",
+   "voce": "Channel of the Day: \"HitKast Hot\"",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9679907168967398",
+       "status": 200,
+       "byte": 45190,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.28380879381418933",
+       "status": 200,
+       "byte": 47069,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.12163749356124542",
+       "status": 200,
+       "byte": 56617,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9679907168967398",
+     "status": 200,
+     "byte": 45190,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.28380879381418933",
+     "status": 200,
+     "byte": 47069,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -86,7 +248,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -103,9 +265,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.42694799463025557",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.6785924170894133",
        "status": 200,
-       "byte": 43582,
+       "byte": 44291,
        "titolo_pagina": ""
       }
      ]
@@ -116,9 +278,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.12876280191244716",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.9400698928710225",
        "status": 200,
-       "byte": 42585,
+       "byte": 42944,
        "titolo_pagina": ""
       }
      ]
@@ -129,9 +291,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.18240233071736567",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.4203878204129671",
        "status": 200,
-       "byte": 43186,
+       "byte": 43189,
        "titolo_pagina": ""
       }
      ]
@@ -141,19 +303,19 @@
     {
      "url": "https://www.accuradio.com/adult-contemporary",
      "status": 200,
-     "byte": 236867,
+     "byte": 236725,
      "titolo_pagina": "Adult Contemporary - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.42694799463025557",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.6785924170894133",
      "status": 200,
-     "byte": 43582,
+     "byte": 44291,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.12876280191244716",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.9400698928710225",
      "status": 200,
-     "byte": 42585,
+     "byte": 42944,
      "titolo_pagina": ""
     }
    ]
@@ -170,9 +332,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.3424792502469163",
+       "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.9894796024668985",
        "status": 200,
-       "byte": 54269,
+       "byte": 53309,
        "titolo_pagina": ""
       }
      ]
@@ -183,9 +345,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.47722265211480475",
+       "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.5036031625677245",
        "status": 200,
-       "byte": 53030,
+       "byte": 53232,
        "titolo_pagina": ""
       }
      ]
@@ -196,9 +358,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/560d92fbab53e36eaa7c3086/?ando=822&rand=0.45571389282806707",
+       "url": "https://www.accuradio.com/playlist/json/560d92fbab53e36eaa7c3086/?ando=822&rand=0.791577410479585",
        "status": 200,
-       "byte": 44461,
+       "byte": 44296,
        "titolo_pagina": ""
       }
      ]
@@ -208,19 +370,19 @@
     {
      "url": "https://www.accuradio.com/adult-rock",
      "status": 200,
-     "byte": 211991,
+     "byte": 211880,
      "titolo_pagina": "Adult Rock - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.3424792502469163",
+     "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.9894796024668985",
      "status": 200,
-     "byte": 54269,
+     "byte": 53309,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.47722265211480475",
+     "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.5036031625677245",
      "status": 200,
-     "byte": 53030,
+     "byte": 53232,
      "titolo_pagina": ""
     }
    ]
@@ -237,9 +399,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.0344536502760493",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.5754694964509381",
        "status": 200,
-       "byte": 44197,
+       "byte": 43399,
        "titolo_pagina": ""
       }
      ]
@@ -250,9 +412,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.6165165996905387",
+       "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.19327334835298626",
        "status": 200,
-       "byte": 44828,
+       "byte": 45564,
        "titolo_pagina": ""
       }
      ]
@@ -263,9 +425,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562e77d9e74636000260/?ando=1061&rand=0.06042780297351069",
+       "url": "https://www.accuradio.com/playlist/json/4e38562e77d9e74636000260/?ando=1061&rand=0.27242244131747273",
        "status": 200,
-       "byte": 44306,
+       "byte": 45069,
        "titolo_pagina": ""
       }
      ]
@@ -275,19 +437,19 @@
     {
      "url": "https://www.accuradio.com/alt-country",
      "status": 200,
-     "byte": 161892,
+     "byte": 161719,
      "titolo_pagina": "Alt-Country - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.0344536502760493",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.5754694964509381",
      "status": 200,
-     "byte": 44197,
+     "byte": 43399,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.6165165996905387",
+     "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.19327334835298626",
      "status": 200,
-     "byte": 44828,
+     "byte": 45564,
      "titolo_pagina": ""
     }
    ]
@@ -304,9 +466,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8031588777317201",
+       "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8293748523195894",
        "status": 200,
-       "byte": 55146,
+       "byte": 55279,
        "titolo_pagina": ""
       }
      ]
@@ -317,9 +479,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8942551306019461",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8355080936089497",
        "status": 200,
-       "byte": 42815,
+       "byte": 43702,
        "titolo_pagina": ""
       }
      ]
@@ -330,9 +492,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.6257727250340072",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.661217513758826",
        "status": 200,
-       "byte": 42610,
+       "byte": 43139,
        "titolo_pagina": ""
       }
      ]
@@ -342,19 +504,19 @@
     {
      "url": "https://www.accuradio.com/alternative-rock",
      "status": 200,
-     "byte": 214339,
+     "byte": 214166,
      "titolo_pagina": "Alternative Rock - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8031588777317201",
+     "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8293748523195894",
      "status": 200,
-     "byte": 55146,
+     "byte": 55279,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8942551306019461",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8355080936089497",
      "status": 200,
-     "byte": 42815,
+     "byte": 43702,
      "titolo_pagina": ""
     }
    ]
@@ -371,9 +533,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.26275406033292625",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.6919261943775077",
        "status": 200,
-       "byte": 44079,
+       "byte": 43198,
        "titolo_pagina": ""
       }
      ]
@@ -384,9 +546,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.7047616172541004",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.20132277044949243",
        "status": 200,
-       "byte": 43075,
+       "byte": 43573,
        "titolo_pagina": ""
       }
      ]
@@ -397,9 +559,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.8202167768577792",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.3956208803965089",
        "status": 200,
-       "byte": 43061,
+       "byte": 42847,
        "titolo_pagina": ""
       }
      ]
@@ -409,19 +571,19 @@
     {
      "url": "https://www.accuradio.com/modern-rock-classics",
      "status": 200,
-     "byte": 250120,
+     "byte": 249978,
      "titolo_pagina": "Alternative Rock Classics - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.26275406033292625",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.6919261943775077",
      "status": 200,
-     "byte": 44079,
+     "byte": 43198,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.7047616172541004",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.20132277044949243",
      "status": 200,
-     "byte": 43075,
+     "byte": 43573,
      "titolo_pagina": ""
     }
    ]
@@ -429,26 +591,134 @@
   {
    "voce": "• Americana",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.32770139505463747",
+       "status": 200,
+       "byte": 45198,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.6726543653334373",
+       "status": 200,
+       "byte": 45706,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.4425834196926208",
+       "status": 200,
+       "byte": 56558,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.32770139505463747",
+     "status": 200,
+     "byte": 45198,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.6726543653334373",
+     "status": 200,
+     "byte": 45706,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Artist Features",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6926483785313632",
+       "status": 200,
+       "byte": 44336,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4135532136108756",
+       "status": 200,
+       "byte": 47025,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.09081400594756162",
+       "status": 200,
+       "byte": 56581,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6926483785313632",
+     "status": 200,
+     "byte": 44336,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4135532136108756",
+     "status": 200,
+     "byte": 47025,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -464,9 +734,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8545942553729309",
+       "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.009123653249088481",
        "status": 200,
-       "byte": 43306,
+       "byte": 42282,
        "titolo_pagina": ""
       }
      ]
@@ -477,9 +747,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7655232098021141",
+       "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7551014146910398",
        "status": 200,
-       "byte": 43652,
+       "byte": 42166,
        "titolo_pagina": ""
       }
      ]
@@ -490,9 +760,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/556e1979ab53e370ee604e5b/?ando=4281&rand=0.08762360879038267",
+       "url": "https://www.accuradio.com/playlist/json/556e1979ab53e370ee604e5b/?ando=4281&rand=0.7175821136792444",
        "status": 200,
-       "byte": 38098,
+       "byte": 38296,
        "titolo_pagina": ""
       }
      ]
@@ -502,19 +772,19 @@
     {
      "url": "https://www.accuradio.com/beautiful",
      "status": 200,
-     "byte": 169073,
+     "byte": 168900,
      "titolo_pagina": "Beautiful Music - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8545942553729309",
+     "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.009123653249088481",
      "status": 200,
-     "byte": 43306,
+     "byte": 42282,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7655232098021141",
+     "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7551014146910398",
      "status": 200,
-     "byte": 43652,
+     "byte": 42166,
      "titolo_pagina": ""
     }
    ]
@@ -522,13 +792,67 @@
   {
    "voce": "• Blends",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5861025623461684",
+       "status": 200,
+       "byte": 43905,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9732772464423911",
+       "status": 200,
+       "byte": 45918,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.8312426187838964",
+       "status": 200,
+       "byte": 56517,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5861025623461684",
+     "status": 200,
+     "byte": 43905,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9732772464423911",
+     "status": 200,
+     "byte": 45918,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -540,7 +864,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -548,13 +872,67 @@
   {
    "voce": "• Blues",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.583660716998574",
+       "status": 200,
+       "byte": 43906,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.43577441688750485",
+       "status": 200,
+       "byte": 46177,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.10630080846984002",
+       "status": 200,
+       "byte": 55882,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.583660716998574",
+     "status": 200,
+     "byte": 43906,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.43577441688750485",
+     "status": 200,
+     "byte": 46177,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -570,9 +948,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/577c1286ab53e36647e3e846/?ando=3419&rand=0.0048399469693226616",
+       "url": "https://www.accuradio.com/playlist/json/577c1286ab53e36647e3e846/?ando=3419&rand=0.7221674551619559",
        "status": 200,
-       "byte": 49331,
+       "byte": 49827,
        "titolo_pagina": ""
       }
      ]
@@ -583,9 +961,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.5638459579544057",
+       "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.41223861162766695",
        "status": 200,
-       "byte": 51132,
+       "byte": 50592,
        "titolo_pagina": ""
       }
      ]
@@ -596,9 +974,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001af/?ando=915&rand=0.614143696819492",
+       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001af/?ando=915&rand=0.4598933249381426",
        "status": 200,
-       "byte": 47641,
+       "byte": 48088,
        "titolo_pagina": ""
       }
      ]
@@ -608,19 +986,19 @@
     {
      "url": "https://www.accuradio.com/brazilian",
      "status": 200,
-     "byte": 184481,
+     "byte": 184339,
      "titolo_pagina": "Brazilian - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/577c1286ab53e36647e3e846/?ando=3419&rand=0.0048399469693226616",
+     "url": "https://www.accuradio.com/playlist/json/577c1286ab53e36647e3e846/?ando=3419&rand=0.7221674551619559",
      "status": 200,
-     "byte": 49331,
+     "byte": 49827,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.5638459579544057",
+     "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.41223861162766695",
      "status": 200,
-     "byte": 51132,
+     "byte": 50592,
      "titolo_pagina": ""
     }
    ]
@@ -637,9 +1015,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000121/?ando=300&rand=0.6038018422853492",
+       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000121/?ando=300&rand=0.989059534681391",
        "status": 200,
-       "byte": 42833,
+       "byte": 42573,
        "titolo_pagina": ""
       }
      ]
@@ -650,9 +1028,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/61e8983eab53e344fc6d3e24/?ando=3523&rand=0.9302936056882063",
+       "url": "https://www.accuradio.com/playlist/json/61e8983eab53e344fc6d3e24/?ando=3523&rand=0.10044311011348406",
        "status": 200,
-       "byte": 50082,
+       "byte": 50896,
        "titolo_pagina": ""
       }
      ]
@@ -663,9 +1041,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000126/?ando=301&rand=0.3201885264584987",
+       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000126/?ando=301&rand=0.9025590955407021",
        "status": 200,
-       "byte": 42720,
+       "byte": 42769,
        "titolo_pagina": ""
       }
      ]
@@ -675,19 +1053,19 @@
     {
      "url": "https://www.accuradio.com/brit-rock",
      "status": 200,
-     "byte": 174196,
+     "byte": 174054,
      "titolo_pagina": "Brit Rock - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000121/?ando=300&rand=0.6038018422853492",
+     "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000121/?ando=300&rand=0.989059534681391",
      "status": 200,
-     "byte": 42833,
+     "byte": 42573,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/61e8983eab53e344fc6d3e24/?ando=3523&rand=0.9302936056882063",
+     "url": "https://www.accuradio.com/playlist/json/61e8983eab53e344fc6d3e24/?ando=3523&rand=0.10044311011348406",
      "status": 200,
-     "byte": 50082,
+     "byte": 50896,
      "titolo_pagina": ""
     }
    ]
@@ -700,7 +1078,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -708,13 +1086,67 @@
   {
    "voce": "• Cabaret",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6529884399654089",
+       "status": 200,
+       "byte": 44357,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9636343315336224",
+       "status": 200,
+       "byte": 46354,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.14381904296332526",
+       "status": 200,
+       "byte": 56083,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6529884399654089",
+     "status": 200,
+     "byte": 44357,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9636343315336224",
+     "status": 200,
+     "byte": 46354,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -726,7 +1158,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -743,9 +1175,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562777d9e7463600016d/?ando=259&rand=0.08342202918747721",
+       "url": "https://www.accuradio.com/playlist/json/4e38562777d9e7463600016d/?ando=259&rand=0.49829400207276875",
        "status": 200,
-       "byte": 43220,
+       "byte": 42082,
        "titolo_pagina": ""
       }
      ]
@@ -756,9 +1188,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6050b9b3ab53e35eef51ae75/?ando=1826&rand=0.7764182734956372",
+       "url": "https://www.accuradio.com/playlist/json/6050b9b3ab53e35eef51ae75/?ando=1826&rand=0.2793811374746903",
        "status": 200,
-       "byte": 41902,
+       "byte": 42759,
        "titolo_pagina": ""
       }
      ]
@@ -769,9 +1201,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/58ac7da2ab53e3440d3a0bce/?ando=4051&rand=0.46543969056728407",
+       "url": "https://www.accuradio.com/playlist/json/58ac7da2ab53e3440d3a0bce/?ando=4051&rand=0.15277240822245897",
        "status": 200,
-       "byte": 43081,
+       "byte": 42721,
        "titolo_pagina": ""
       }
      ]
@@ -781,19 +1213,19 @@
     {
      "url": "https://www.accuradio.com/celtic-music",
      "status": 200,
-     "byte": 190605,
+     "byte": 190432,
      "titolo_pagina": "Celtic - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562777d9e7463600016d/?ando=259&rand=0.08342202918747721",
+     "url": "https://www.accuradio.com/playlist/json/4e38562777d9e7463600016d/?ando=259&rand=0.49829400207276875",
      "status": 200,
-     "byte": 43220,
+     "byte": 42082,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6050b9b3ab53e35eef51ae75/?ando=1826&rand=0.7764182734956372",
+     "url": "https://www.accuradio.com/playlist/json/6050b9b3ab53e35eef51ae75/?ando=1826&rand=0.2793811374746903",
      "status": 200,
-     "byte": 41902,
+     "byte": 42759,
      "titolo_pagina": ""
     }
    ]
@@ -801,13 +1233,67 @@
   {
    "voce": "• Chill",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.8232348684983578",
+       "status": 200,
+       "byte": 44853,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7723431284998254",
+       "status": 200,
+       "byte": 47043,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.10617788124815486",
+       "status": 200,
+       "byte": 56950,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.8232348684983578",
+     "status": 200,
+     "byte": 44853,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7723431284998254",
+     "status": 200,
+     "byte": 47043,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -819,7 +1305,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -828,7 +1314,7 @@
    "voce": "• Christmas Music",
    "azione": "peliculas",
    "esito": "SOTTOMENU SENZA TITOLI",
-   "sottovoci": 200,
+   "sottovoci": 202,
    "figli": [
     {
      "voce": "Holidays Radio",
@@ -836,9 +1322,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.925423928156677",
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9742880595501376",
        "status": 200,
-       "byte": 44734,
+       "byte": 45208,
        "titolo_pagina": ""
       }
      ]
@@ -849,9 +1335,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.38040088039462705",
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4667980486412554",
        "status": 200,
-       "byte": 45369,
+       "byte": 47438,
        "titolo_pagina": ""
       }
      ]
@@ -862,9 +1348,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.935637968357787",
+       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.3073359001434449",
        "status": 200,
-       "byte": 45934,
+       "byte": 46118,
        "titolo_pagina": ""
       }
      ]
@@ -874,19 +1360,19 @@
     {
      "url": "https://www.accuradio.com/christmas-music",
      "status": 200,
-     "byte": 487802,
+     "byte": 490288,
      "titolo_pagina": "Holiday Channels - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.925423928156677",
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9742880595501376",
      "status": 200,
-     "byte": 44734,
+     "byte": 45208,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.38040088039462705",
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4667980486412554",
      "status": 200,
-     "byte": 45369,
+     "byte": 47438,
      "titolo_pagina": ""
     }
    ]
@@ -903,9 +1389,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562d77d9e7463600024b/?ando=910&rand=0.5899881972536557",
+       "url": "https://www.accuradio.com/playlist/json/4e38562d77d9e7463600024b/?ando=910&rand=0.5068046205714356",
        "status": 200,
-       "byte": 42319,
+       "byte": 41255,
        "titolo_pagina": ""
       }
      ]
@@ -916,9 +1402,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5ef0fd38ab53e36c16cb3553/?ando=4233&rand=0.9490313490809232",
+       "url": "https://www.accuradio.com/playlist/json/5ef0fd38ab53e36c16cb3553/?ando=4233&rand=0.6090635904291721",
        "status": 200,
-       "byte": 42463,
+       "byte": 43151,
        "titolo_pagina": ""
       }
      ]
@@ -929,9 +1415,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e7463600019c/?ando=101&rand=0.11003816645765796",
+       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e7463600019c/?ando=101&rand=0.8250322335644404",
        "status": 200,
-       "byte": 42735,
+       "byte": 42775,
        "titolo_pagina": ""
       }
      ]
@@ -941,19 +1427,19 @@
     {
      "url": "https://www.accuradio.com/classic-hits",
      "status": 200,
-     "byte": 215539,
+     "byte": 215397,
      "titolo_pagina": "Classic Hits - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562d77d9e7463600024b/?ando=910&rand=0.5899881972536557",
+     "url": "https://www.accuradio.com/playlist/json/4e38562d77d9e7463600024b/?ando=910&rand=0.5068046205714356",
      "status": 200,
-     "byte": 42319,
+     "byte": 41255,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5ef0fd38ab53e36c16cb3553/?ando=4233&rand=0.9490313490809232",
+     "url": "https://www.accuradio.com/playlist/json/5ef0fd38ab53e36c16cb3553/?ando=4233&rand=0.6090635904291721",
      "status": 200,
-     "byte": 42463,
+     "byte": 43151,
      "titolo_pagina": ""
     }
    ]
@@ -970,9 +1456,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/500861e00d11406937000128/?ando=3800&rand=0.1742770173686068",
+       "url": "https://www.accuradio.com/playlist/json/500861e00d11406937000128/?ando=3800&rand=0.2029485004404078",
        "status": 200,
-       "byte": 43026,
+       "byte": 42586,
        "titolo_pagina": ""
       }
      ]
@@ -983,9 +1469,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/561d8893ab53e32b06edfeec/?ando=3467&rand=0.7333905122965909",
+       "url": "https://www.accuradio.com/playlist/json/561d8893ab53e32b06edfeec/?ando=3467&rand=0.8613036119893772",
        "status": 200,
-       "byte": 43132,
+       "byte": 43387,
        "titolo_pagina": ""
       }
      ]
@@ -996,9 +1482,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5249f6940d114015bc59ac7f/?ando=4445&rand=0.622271801605224",
+       "url": "https://www.accuradio.com/playlist/json/5249f6940d114015bc59ac7f/?ando=4445&rand=0.7857182859092284",
        "status": 200,
-       "byte": 42635,
+       "byte": 42761,
        "titolo_pagina": ""
       }
      ]
@@ -1008,19 +1494,19 @@
     {
      "url": "https://www.accuradio.com/classic-rock",
      "status": 200,
-     "byte": 290684,
+     "byte": 290542,
      "titolo_pagina": "Classic Rock - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/500861e00d11406937000128/?ando=3800&rand=0.1742770173686068",
+     "url": "https://www.accuradio.com/playlist/json/500861e00d11406937000128/?ando=3800&rand=0.2029485004404078",
      "status": 200,
-     "byte": 43026,
+     "byte": 42586,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/561d8893ab53e32b06edfeec/?ando=3467&rand=0.7333905122965909",
+     "url": "https://www.accuradio.com/playlist/json/561d8893ab53e32b06edfeec/?ando=3467&rand=0.8613036119893772",
      "status": 200,
-     "byte": 43132,
+     "byte": 43387,
      "titolo_pagina": ""
     }
    ]
@@ -1037,9 +1523,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6a4e7f71ab53e36e31ab8b99/?ando=3855&rand=0.05810208435906006",
+       "url": "https://www.accuradio.com/playlist/json/6a4e7f71ab53e36e31ab8b99/?ando=3855&rand=0.2826174766676679",
        "status": 200,
-       "byte": 46433,
+       "byte": 46020,
        "titolo_pagina": ""
       }
      ]
@@ -1050,9 +1536,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/58641912ab53e3439df32625/?ando=1980&rand=0.6741712084547414",
+       "url": "https://www.accuradio.com/playlist/json/58641912ab53e3439df32625/?ando=1980&rand=0.1654336544466769",
        "status": 200,
-       "byte": 41986,
+       "byte": 41034,
        "titolo_pagina": ""
       }
      ]
@@ -1063,9 +1549,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e746360000ab/?ando=111&rand=0.755351276445908",
+       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e746360000ab/?ando=111&rand=0.5261525768867873",
        "status": 200,
-       "byte": 41738,
+       "byte": 42260,
        "titolo_pagina": ""
       }
      ]
@@ -1075,19 +1561,19 @@
     {
      "url": "https://www.accuradio.com/classical",
      "status": 200,
-     "byte": 282624,
+     "byte": 282451,
      "titolo_pagina": "Classical - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6a4e7f71ab53e36e31ab8b99/?ando=3855&rand=0.05810208435906006",
+     "url": "https://www.accuradio.com/playlist/json/6a4e7f71ab53e36e31ab8b99/?ando=3855&rand=0.2826174766676679",
      "status": 200,
-     "byte": 46433,
+     "byte": 46020,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/58641912ab53e3439df32625/?ando=1980&rand=0.6741712084547414",
+     "url": "https://www.accuradio.com/playlist/json/58641912ab53e3439df32625/?ando=1980&rand=0.1654336544466769",
      "status": 200,
-     "byte": 41986,
+     "byte": 41034,
      "titolo_pagina": ""
     }
    ]
@@ -1095,13 +1581,67 @@
   {
    "voce": "• Comedy",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5444737640302499",
+       "status": 200,
+       "byte": 45152,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7069628414144025",
+       "status": 200,
+       "byte": 46227,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.6806714825167816",
+       "status": 200,
+       "byte": 56219,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5444737640302499",
+     "status": 200,
+     "byte": 45152,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7069628414144025",
+     "status": 200,
+     "byte": 46227,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -1117,9 +1657,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80de0ab53e37646ab89bc/?ando=2057&rand=0.6703312897834004",
+       "url": "https://www.accuradio.com/playlist/json/6ac80de0ab53e37646ab89bc/?ando=2057&rand=0.8843015925866758",
        "status": 200,
-       "byte": 57716,
+       "byte": 56880,
        "titolo_pagina": ""
       }
      ]
@@ -1130,9 +1670,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006f/?ando=688&rand=0.5597285906797193",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006f/?ando=688&rand=0.1877266292510209",
        "status": 200,
-       "byte": 41733,
+       "byte": 42279,
        "titolo_pagina": ""
       }
      ]
@@ -1143,9 +1683,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000070/?ando=689&rand=0.3253727274569984",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000070/?ando=689&rand=0.18582582824019644",
        "status": 200,
-       "byte": 42347,
+       "byte": 41759,
        "titolo_pagina": ""
       }
      ]
@@ -1155,19 +1695,19 @@
     {
      "url": "https://www.accuradio.com/country",
      "status": 200,
-     "byte": 294326,
+     "byte": 294184,
      "titolo_pagina": "Country - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac80de0ab53e37646ab89bc/?ando=2057&rand=0.6703312897834004",
+     "url": "https://www.accuradio.com/playlist/json/6ac80de0ab53e37646ab89bc/?ando=2057&rand=0.8843015925866758",
      "status": 200,
-     "byte": 57716,
+     "byte": 56880,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006f/?ando=688&rand=0.5597285906797193",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006f/?ando=688&rand=0.1877266292510209",
      "status": 200,
-     "byte": 41733,
+     "byte": 42279,
      "titolo_pagina": ""
     }
    ]
@@ -1175,26 +1715,134 @@
   {
    "voce": "• Crowdsourced channels",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6477088173379323",
+       "status": 200,
+       "byte": 44919,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.40376272662608126",
+       "status": 200,
+       "byte": 47116,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.5473599915554522",
+       "status": 200,
+       "byte": 56445,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6477088173379323",
+     "status": 200,
+     "byte": 44919,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.40376272662608126",
+     "status": 200,
+     "byte": 47116,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Dance",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.41012552053222484",
+       "status": 200,
+       "byte": 45638,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8628743334575354",
+       "status": 200,
+       "byte": 47033,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.23863081759327187",
+       "status": 200,
+       "byte": 56806,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.41012552053222484",
+     "status": 200,
+     "byte": 45638,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8628743334575354",
+     "status": 200,
+     "byte": 47033,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -1210,9 +1858,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000041/?ando=66&rand=0.35010100123523036",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000041/?ando=66&rand=0.519059431398238",
        "status": 200,
-       "byte": 39971,
+       "byte": 40203,
        "titolo_pagina": ""
       }
      ]
@@ -1223,9 +1871,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562c77d9e74636000235/?ando=641&rand=0.46733594644697496",
+       "url": "https://www.accuradio.com/playlist/json/4e38562c77d9e74636000235/?ando=641&rand=0.244620144437386",
        "status": 200,
-       "byte": 43414,
+       "byte": 43730,
        "titolo_pagina": ""
       }
      ]
@@ -1236,9 +1884,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/59aebea3ab53e3470f5bc2a5/?ando=2838&rand=0.7010096546230553",
+       "url": "https://www.accuradio.com/playlist/json/59aebea3ab53e3470f5bc2a5/?ando=2838&rand=0.6261698354770068",
        "status": 200,
-       "byte": 40541,
+       "byte": 40955,
        "titolo_pagina": ""
       }
      ]
@@ -1248,19 +1896,19 @@
     {
      "url": "https://www.accuradio.com/fifties",
      "status": 200,
-     "byte": 161689,
+     "byte": 161516,
      "titolo_pagina": "Decade: 1950s - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000041/?ando=66&rand=0.35010100123523036",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000041/?ando=66&rand=0.519059431398238",
      "status": 200,
-     "byte": 39971,
+     "byte": 40203,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562c77d9e74636000235/?ando=641&rand=0.46733594644697496",
+     "url": "https://www.accuradio.com/playlist/json/4e38562c77d9e74636000235/?ando=641&rand=0.244620144437386",
      "status": 200,
-     "byte": 43414,
+     "byte": 43730,
      "titolo_pagina": ""
     }
    ]
@@ -1273,7 +1921,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -1290,9 +1938,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/526957140d11401d417f5f7e/?ando=1610&rand=0.3337977827760126",
+       "url": "https://www.accuradio.com/playlist/json/526957140d11401d417f5f7e/?ando=1610&rand=0.8510673622698921",
        "status": 200,
-       "byte": 43737,
+       "byte": 42161,
        "titolo_pagina": ""
       }
      ]
@@ -1303,9 +1951,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6406332cab53e31465eb505a/?ando=3654&rand=0.27874952075356885",
+       "url": "https://www.accuradio.com/playlist/json/6406332cab53e31465eb505a/?ando=3654&rand=0.8048670383441708",
        "status": 200,
-       "byte": 42651,
+       "byte": 42876,
        "titolo_pagina": ""
       }
      ]
@@ -1316,9 +1964,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e746360000a3/?ando=192&rand=0.9235331927174265",
+       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e746360000a3/?ando=192&rand=0.6105707888277669",
        "status": 200,
-       "byte": 50668,
+       "byte": 49619,
        "titolo_pagina": ""
       }
      ]
@@ -1328,19 +1976,19 @@
     {
      "url": "https://www.accuradio.com/seventies",
      "status": 200,
-     "byte": 278742,
+     "byte": 278569,
      "titolo_pagina": "Decade: 1970s - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/526957140d11401d417f5f7e/?ando=1610&rand=0.3337977827760126",
+     "url": "https://www.accuradio.com/playlist/json/526957140d11401d417f5f7e/?ando=1610&rand=0.8510673622698921",
      "status": 200,
-     "byte": 43737,
+     "byte": 42161,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6406332cab53e31465eb505a/?ando=3654&rand=0.27874952075356885",
+     "url": "https://www.accuradio.com/playlist/json/6406332cab53e31465eb505a/?ando=3654&rand=0.8048670383441708",
      "status": 200,
-     "byte": 42651,
+     "byte": 42876,
      "titolo_pagina": ""
     }
    ]
@@ -1348,78 +1996,402 @@
   {
    "voce": "• Decade: 1980s",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9234619783712659",
+       "status": 200,
+       "byte": 45082,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5805269844480773",
+       "status": 200,
+       "byte": 48840,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.3988018337314643",
+       "status": 200,
+       "byte": 56208,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9234619783712659",
+     "status": 200,
+     "byte": 45082,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5805269844480773",
+     "status": 200,
+     "byte": 48840,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Decade: 1990s",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.35972740035613293",
+       "status": 200,
+       "byte": 45060,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.35386448287749117",
+       "status": 200,
+       "byte": 48244,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.47414441335212243",
+       "status": 200,
+       "byte": 56867,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.35972740035613293",
+     "status": 200,
+     "byte": 45060,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.35386448287749117",
+     "status": 200,
+     "byte": 48244,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Decade: 2000s",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5975208422002132",
+       "status": 200,
+       "byte": 44188,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8621648608623065",
+       "status": 200,
+       "byte": 46761,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.45643055072209926",
+       "status": 200,
+       "byte": 56447,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5975208422002132",
+     "status": 200,
+     "byte": 44188,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8621648608623065",
+     "status": 200,
+     "byte": 46761,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Decade: 2010s",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.4777554589366426",
+       "status": 200,
+       "byte": 44859,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4353409805195122",
+       "status": 200,
+       "byte": 47022,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.9179242928604754",
+       "status": 200,
+       "byte": 56643,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.4777554589366426",
+     "status": 200,
+     "byte": 44859,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4353409805195122",
+     "status": 200,
+     "byte": 47022,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Decade: 2020s",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.2861578518133133",
+       "status": 200,
+       "byte": 44967,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.06998311384131517",
+       "status": 200,
+       "byte": 46608,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.012369191819134984",
+       "status": 200,
+       "byte": 56760,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.2861578518133133",
+     "status": 200,
+     "byte": 44967,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.06998311384131517",
+     "status": 200,
+     "byte": 46608,
+     "titolo_pagina": ""
     }
    ]
   },
   {
    "voce": "• Disco",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5147033013876002",
+       "status": 200,
+       "byte": 44094,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.40451034571075717",
+       "status": 200,
+       "byte": 45374,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.6877892064875739",
+       "status": 200,
+       "byte": 56476,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5147033013876002",
+     "status": 200,
+     "byte": 44094,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.40451034571075717",
+     "status": 200,
+     "byte": 45374,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -1431,7 +2403,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -1439,13 +2411,67 @@
   {
    "voce": "• Folk",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.8245960640108216",
+       "status": 200,
+       "byte": 43988,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5261404134813044",
+       "status": 200,
+       "byte": 46970,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.8960561158725694",
+       "status": 200,
+       "byte": 56705,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.8245960640108216",
+     "status": 200,
+     "byte": 43988,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5261404134813044",
+     "status": 200,
+     "byte": 46970,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -1461,9 +2487,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005d/?ando=589&rand=0.9521778648811686",
+       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005d/?ando=589&rand=0.8306478322505136",
        "status": 200,
-       "byte": 42697,
+       "byte": 42690,
        "titolo_pagina": ""
       }
      ]
@@ -1474,9 +2500,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600003c/?ando=593&rand=0.21413712155323117",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600003c/?ando=593&rand=0.8277688813814752",
        "status": 200,
-       "byte": 42638,
+       "byte": 42949,
        "titolo_pagina": ""
       }
      ]
@@ -1487,9 +2513,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005c/?ando=590&rand=0.17531992243594174",
+       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005c/?ando=590&rand=0.7982717558848893",
        "status": 200,
-       "byte": 43004,
+       "byte": 43191,
        "titolo_pagina": ""
       }
      ]
@@ -1499,19 +2525,19 @@
     {
      "url": "https://www.accuradio.com/french-pop",
      "status": 200,
-     "byte": 161787,
+     "byte": 161645,
      "titolo_pagina": "French Pop Classics - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005d/?ando=589&rand=0.9521778648811686",
+     "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e7463600005d/?ando=589&rand=0.8306478322505136",
      "status": 200,
-     "byte": 42697,
+     "byte": 42690,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600003c/?ando=593&rand=0.21413712155323117",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600003c/?ando=593&rand=0.8277688813814752",
      "status": 200,
-     "byte": 42638,
+     "byte": 42949,
      "titolo_pagina": ""
     }
    ]
@@ -1528,9 +2554,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001a5/?ando=99&rand=0.7248030254565903",
+       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001a5/?ando=99&rand=0.878641328126958",
        "status": 200,
-       "byte": 54175,
+       "byte": 54728,
        "titolo_pagina": ""
       }
      ]
@@ -1541,9 +2567,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008c/?ando=284&rand=0.5828844799073429",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008c/?ando=284&rand=0.6197798256093705",
        "status": 200,
-       "byte": 42758,
+       "byte": 42987,
        "titolo_pagina": ""
       }
      ]
@@ -1554,9 +2580,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008d/?ando=286&rand=0.6906263377501002",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008d/?ando=286&rand=0.3816974465010201",
        "status": 200,
-       "byte": 42224,
+       "byte": 42593,
        "titolo_pagina": ""
       }
      ]
@@ -1566,19 +2592,19 @@
     {
      "url": "https://www.accuradio.com/hip-hop",
      "status": 200,
-     "byte": 234163,
+     "byte": 233990,
      "titolo_pagina": "Hip Hop - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001a5/?ando=99&rand=0.7248030254565903",
+     "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001a5/?ando=99&rand=0.878641328126958",
      "status": 200,
-     "byte": 54175,
+     "byte": 54728,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008c/?ando=284&rand=0.5828844799073429",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600008c/?ando=284&rand=0.6197798256093705",
      "status": 200,
-     "byte": 42758,
+     "byte": 42987,
      "titolo_pagina": ""
     }
    ]
@@ -1595,9 +2621,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac8101bab53e37646ab89c2/?ando=31&rand=0.03745833971001111",
+       "url": "https://www.accuradio.com/playlist/json/6ac8101bab53e37646ab89c2/?ando=31&rand=0.2973899894065566",
        "status": 200,
-       "byte": 56289,
+       "byte": 55802,
        "titolo_pagina": ""
       }
      ]
@@ -1608,9 +2634,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5e823cb0ab53e37e7b623fe0/?ando=1684&rand=0.8668386897008954",
+       "url": "https://www.accuradio.com/playlist/json/5e823cb0ab53e37e7b623fe0/?ando=1684&rand=0.607958136365198",
        "status": 200,
-       "byte": 50956,
+       "byte": 52855,
        "titolo_pagina": ""
       }
      ]
@@ -1621,9 +2647,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80e80ab53e37646ab89be/?ando=4843&rand=0.9771315901976255",
+       "url": "https://www.accuradio.com/playlist/json/6ac80e80ab53e37646ab89be/?ando=4843&rand=0.5864794094588508",
        "status": 200,
-       "byte": 54853,
+       "byte": 56251,
        "titolo_pagina": ""
       }
      ]
@@ -1633,19 +2659,19 @@
     {
      "url": "https://www.accuradio.com/top-40-hits",
      "status": 200,
-     "byte": 223635,
+     "byte": 223462,
      "titolo_pagina": "Hits (Top 40) - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac8101bab53e37646ab89c2/?ando=31&rand=0.03745833971001111",
+     "url": "https://www.accuradio.com/playlist/json/6ac8101bab53e37646ab89c2/?ando=31&rand=0.2973899894065566",
      "status": 200,
-     "byte": 56289,
+     "byte": 55802,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5e823cb0ab53e37e7b623fe0/?ando=1684&rand=0.8668386897008954",
+     "url": "https://www.accuradio.com/playlist/json/5e823cb0ab53e37e7b623fe0/?ando=1684&rand=0.607958136365198",
      "status": 200,
-     "byte": 50956,
+     "byte": 52855,
      "titolo_pagina": ""
     }
    ]
@@ -1654,7 +2680,7 @@
    "voce": "• Holiday Music",
    "azione": "peliculas",
    "esito": "SOTTOMENU SENZA TITOLI",
-   "sottovoci": 200,
+   "sottovoci": 202,
    "figli": [
     {
      "voce": "Holidays Radio",
@@ -1662,9 +2688,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.24704514128818877",
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7319942612687226",
        "status": 200,
-       "byte": 45847,
+       "byte": 45654,
        "titolo_pagina": ""
       }
      ]
@@ -1675,9 +2701,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.30727176147577506",
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.45169969332612225",
        "status": 200,
-       "byte": 45636,
+       "byte": 45543,
        "titolo_pagina": ""
       }
      ]
@@ -1688,9 +2714,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.5039930177505998",
+       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.9232686730015935",
        "status": 200,
-       "byte": 46634,
+       "byte": 46437,
        "titolo_pagina": ""
       }
      ]
@@ -1700,19 +2726,19 @@
     {
      "url": "https://www.accuradio.com/holiday-music",
      "status": 200,
-     "byte": 487798,
+     "byte": 490284,
      "titolo_pagina": "Holiday Channels - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.24704514128818877",
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7319942612687226",
      "status": 200,
-     "byte": 45847,
+     "byte": 45654,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.30727176147577506",
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.45169969332612225",
      "status": 200,
-     "byte": 45636,
+     "byte": 45543,
      "titolo_pagina": ""
     }
    ]
@@ -1729,9 +2755,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80ec0ab53e37646ab89bf/?ando=3690&rand=0.934483370879973",
+       "url": "https://www.accuradio.com/playlist/json/6ac80ec0ab53e37646ab89bf/?ando=3690&rand=0.31341981388437967",
        "status": 200,
-       "byte": 54043,
+       "byte": 54373,
        "titolo_pagina": ""
       }
      ]
@@ -1742,9 +2768,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5db755b9ab53e39820c9befd/?ando=4608&rand=0.6829642178260067",
+       "url": "https://www.accuradio.com/playlist/json/5db755b9ab53e39820c9befd/?ando=4608&rand=0.45119152832009757",
        "status": 200,
-       "byte": 43394,
+       "byte": 44647,
        "titolo_pagina": ""
       }
      ]
@@ -1755,9 +2781,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/67929308ab53e34644bec2bf/?ando=1773&rand=0.1611078977062932",
+       "url": "https://www.accuradio.com/playlist/json/67929308ab53e34644bec2bf/?ando=1773&rand=0.6824241562559968",
        "status": 200,
-       "byte": 53435,
+       "byte": 51730,
        "titolo_pagina": ""
       }
      ]
@@ -1767,19 +2793,19 @@
     {
      "url": "https://www.accuradio.com/indie-rock",
      "status": 200,
-     "byte": 240715,
+     "byte": 240604,
      "titolo_pagina": "Indie - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac80ec0ab53e37646ab89bf/?ando=3690&rand=0.934483370879973",
+     "url": "https://www.accuradio.com/playlist/json/6ac80ec0ab53e37646ab89bf/?ando=3690&rand=0.31341981388437967",
      "status": 200,
-     "byte": 54043,
+     "byte": 54373,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5db755b9ab53e39820c9befd/?ando=4608&rand=0.6829642178260067",
+     "url": "https://www.accuradio.com/playlist/json/5db755b9ab53e39820c9befd/?ando=4608&rand=0.45119152832009757",
      "status": 200,
-     "byte": 43394,
+     "byte": 44647,
      "titolo_pagina": ""
     }
    ]
@@ -1792,7 +2818,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -1809,9 +2835,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5f513c89ab53e35d3b691e9b/?ando=431&rand=0.7402299314055767",
+       "url": "https://www.accuradio.com/playlist/json/5f513c89ab53e35d3b691e9b/?ando=431&rand=0.9407344076944779",
        "status": 200,
-       "byte": 56793,
+       "byte": 55748,
        "titolo_pagina": ""
       }
      ]
@@ -1822,9 +2848,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/651b1999ab53e353176dc748/?ando=2111&rand=0.6839219264914657",
+       "url": "https://www.accuradio.com/playlist/json/651b1999ab53e353176dc748/?ando=2111&rand=0.2215053206535581",
        "status": 200,
-       "byte": 51678,
+       "byte": 51588,
        "titolo_pagina": ""
       }
      ]
@@ -1834,19 +2860,19 @@
     {
      "url": "https://www.accuradio.com/k-pop",
      "status": 200,
-     "byte": 157313,
+     "byte": 157171,
      "titolo_pagina": "K-pop (Korean) - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5f513c89ab53e35d3b691e9b/?ando=431&rand=0.7402299314055767",
+     "url": "https://www.accuradio.com/playlist/json/5f513c89ab53e35d3b691e9b/?ando=431&rand=0.9407344076944779",
      "status": 200,
-     "byte": 56793,
+     "byte": 55748,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/651b1999ab53e353176dc748/?ando=2111&rand=0.6839219264914657",
+     "url": "https://www.accuradio.com/playlist/json/651b1999ab53e353176dc748/?ando=2111&rand=0.2215053206535581",
      "status": 200,
-     "byte": 51678,
+     "byte": 51588,
      "titolo_pagina": ""
     }
    ]
@@ -1863,9 +2889,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6ac80f4eab53e37625ab844e/?ando=1545&rand=0.4202939438440053",
+       "url": "https://www.accuradio.com/playlist/json/6ac80f4eab53e37625ab844e/?ando=1545&rand=0.35512415384038665",
        "status": 200,
-       "byte": 55706,
+       "byte": 57674,
        "titolo_pagina": ""
       }
      ]
@@ -1876,9 +2902,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/6a569d50ab53e36e31ab8cd6/?ando=1718&rand=0.36602391784035737",
+       "url": "https://www.accuradio.com/playlist/json/6a569d50ab53e36e31ab8cd6/?ando=1718&rand=0.298468681551029",
        "status": 200,
-       "byte": 54480,
+       "byte": 53373,
        "titolo_pagina": ""
       }
      ]
@@ -1889,9 +2915,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5f77592bab53e338838b2bcd/?ando=3386&rand=0.48196091713952693",
+       "url": "https://www.accuradio.com/playlist/json/5f77592bab53e338838b2bcd/?ando=3386&rand=0.2515021691857149",
        "status": 200,
-       "byte": 54212,
+       "byte": 55261,
        "titolo_pagina": ""
       }
      ]
@@ -1901,19 +2927,19 @@
     {
      "url": "https://www.accuradio.com/latin-music",
      "status": 200,
-     "byte": 227627,
+     "byte": 227485,
      "titolo_pagina": "Latino - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6ac80f4eab53e37625ab844e/?ando=1545&rand=0.4202939438440053",
+     "url": "https://www.accuradio.com/playlist/json/6ac80f4eab53e37625ab844e/?ando=1545&rand=0.35512415384038665",
      "status": 200,
-     "byte": 55706,
+     "byte": 57674,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/6a569d50ab53e36e31ab8cd6/?ando=1718&rand=0.36602391784035737",
+     "url": "https://www.accuradio.com/playlist/json/6a569d50ab53e36e31ab8cd6/?ando=1718&rand=0.298468681551029",
      "status": 200,
-     "byte": 54480,
+     "byte": 53373,
      "titolo_pagina": ""
     }
    ]
@@ -1930,9 +2956,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.35298607499278567",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.6982863973164676",
        "status": 200,
-       "byte": 42689,
+       "byte": 43003,
        "titolo_pagina": ""
       }
      ]
@@ -1943,9 +2969,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.1055360220749435",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.7213834709315797",
        "status": 200,
-       "byte": 43231,
+       "byte": 42541,
        "titolo_pagina": ""
       }
      ]
@@ -1956,9 +2982,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002a/?ando=59&rand=0.5770089523453225",
+       "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002a/?ando=59&rand=0.7490537374120261",
        "status": 200,
-       "byte": 42656,
+       "byte": 43373,
        "titolo_pagina": ""
       }
      ]
@@ -1968,19 +2994,19 @@
     {
      "url": "https://www.accuradio.com/lite-hits",
      "status": 200,
-     "byte": 234059,
+     "byte": 233948,
      "titolo_pagina": "Lite Hits - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.35298607499278567",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.6982863973164676",
      "status": 200,
-     "byte": 42689,
+     "byte": 43003,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.1055360220749435",
+     "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.7213834709315797",
      "status": 200,
-     "byte": 43231,
+     "byte": 42541,
      "titolo_pagina": ""
     }
    ]
@@ -1997,9 +3023,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/582c9fc4ab53e3346c218ee1/?ando=4852&rand=0.9020345779252266",
+       "url": "https://www.accuradio.com/playlist/json/582c9fc4ab53e3346c218ee1/?ando=4852&rand=0.42007925326646833",
        "status": 200,
-       "byte": 42259,
+       "byte": 42322,
        "titolo_pagina": ""
       }
      ]
@@ -2010,9 +3036,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8185173626994118",
+       "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8731905036087785",
        "status": 200,
-       "byte": 42781,
+       "byte": 43048,
        "titolo_pagina": ""
       }
      ]
@@ -2023,9 +3049,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.7163481991257004",
+       "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.8452742429165241",
        "status": 200,
-       "byte": 50821,
+       "byte": 51603,
        "titolo_pagina": ""
       }
      ]
@@ -2035,19 +3061,19 @@
     {
      "url": "https://www.accuradio.com/love-songs",
      "status": 200,
-     "byte": 242990,
+     "byte": 242848,
      "titolo_pagina": "Love Songs - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/582c9fc4ab53e3346c218ee1/?ando=4852&rand=0.9020345779252266",
+     "url": "https://www.accuradio.com/playlist/json/582c9fc4ab53e3346c218ee1/?ando=4852&rand=0.42007925326646833",
      "status": 200,
-     "byte": 42259,
+     "byte": 42322,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8185173626994118",
+     "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8731905036087785",
      "status": 200,
-     "byte": 42781,
+     "byte": 43048,
      "titolo_pagina": ""
     }
    ]
@@ -2064,9 +3090,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/51c0dee20d114058d28ac0ca/?ando=3856&rand=0.3069646971340857",
+       "url": "https://www.accuradio.com/playlist/json/51c0dee20d114058d28ac0ca/?ando=3856&rand=0.9439139703891716",
        "status": 200,
-       "byte": 45576,
+       "byte": 43729,
        "titolo_pagina": ""
       }
      ]
@@ -2077,9 +3103,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e74636000061/?ando=500&rand=0.7733826830290774",
+       "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e74636000061/?ando=500&rand=0.9501043432037825",
        "status": 200,
-       "byte": 44290,
+       "byte": 45500,
        "titolo_pagina": ""
       }
      ]
@@ -2090,9 +3116,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5249f7180d114015bc59ac80/?ando=3401&rand=0.33543554121116725",
+       "url": "https://www.accuradio.com/playlist/json/5249f7180d114015bc59ac80/?ando=3401&rand=0.8009523651473781",
        "status": 200,
-       "byte": 42910,
+       "byte": 42610,
        "titolo_pagina": ""
       }
      ]
@@ -2102,19 +3128,19 @@
     {
      "url": "https://www.accuradio.com/heavy-metal",
      "status": 200,
-     "byte": 186696,
+     "byte": 186554,
      "titolo_pagina": "Metal - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/51c0dee20d114058d28ac0ca/?ando=3856&rand=0.3069646971340857",
+     "url": "https://www.accuradio.com/playlist/json/51c0dee20d114058d28ac0ca/?ando=3856&rand=0.9439139703891716",
      "status": 200,
-     "byte": 45576,
+     "byte": 43729,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e74636000061/?ando=500&rand=0.7733826830290774",
+     "url": "https://www.accuradio.com/playlist/json/4e38561f77d9e74636000061/?ando=500&rand=0.9501043432037825",
      "status": 200,
-     "byte": 44290,
+     "byte": 45500,
      "titolo_pagina": ""
     }
    ]
@@ -2122,13 +3148,67 @@
   {
    "voce": "• Movie & TV music",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7319852490256716",
+       "status": 200,
+       "byte": 43993,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7939435940568275",
+       "status": 200,
+       "byte": 45972,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.011866766225648195",
+       "status": 200,
+       "byte": 57417,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7319852490256716",
+     "status": 200,
+     "byte": 43993,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.7939435940568275",
+     "status": 200,
+     "byte": 45972,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -2144,9 +3224,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5beb2636ab53e3e91bbd14d6/?ando=4783&rand=0.9135008047964924",
+       "url": "https://www.accuradio.com/playlist/json/5beb2636ab53e3e91bbd14d6/?ando=4783&rand=0.824729018640647",
        "status": 200,
-       "byte": 50541,
+       "byte": 49838,
        "titolo_pagina": ""
       }
      ]
@@ -2157,9 +3237,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.018821461187526478",
+       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.0609639756187893",
        "status": 200,
-       "byte": 50949,
+       "byte": 50456,
        "titolo_pagina": ""
       }
      ]
@@ -2170,9 +3250,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/552c44ecab53e37e4c4d614a/?ando=4050&rand=0.8922192478220228",
+       "url": "https://www.accuradio.com/playlist/json/552c44ecab53e37e4c4d614a/?ando=4050&rand=0.8739154062700822",
        "status": 200,
-       "byte": 50974,
+       "byte": 49995,
        "titolo_pagina": ""
       }
      ]
@@ -2182,19 +3262,19 @@
     {
      "url": "https://www.accuradio.com/new-age",
      "status": 200,
-     "byte": 198136,
+     "byte": 197994,
      "titolo_pagina": "New Age (Relaxing) - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5beb2636ab53e3e91bbd14d6/?ando=4783&rand=0.9135008047964924",
+     "url": "https://www.accuradio.com/playlist/json/5beb2636ab53e3e91bbd14d6/?ando=4783&rand=0.824729018640647",
      "status": 200,
-     "byte": 50541,
+     "byte": 49838,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.018821461187526478",
+     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.0609639756187893",
      "status": 200,
-     "byte": 50949,
+     "byte": 50456,
      "titolo_pagina": ""
     }
    ]
@@ -2202,13 +3282,67 @@
   {
    "voce": "• Nordic Folk Songs",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6594931511287169",
+       "status": 200,
+       "byte": 44370,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.28403533189316",
+       "status": 200,
+       "byte": 46647,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.5798624705894708",
+       "status": 200,
+       "byte": 55710,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6594931511287169",
+     "status": 200,
+     "byte": 44370,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.28403533189316",
+     "status": 200,
+     "byte": 46647,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -2220,7 +3354,7 @@
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 173077,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
     }
    ]
@@ -2228,13 +3362,67 @@
   {
    "voce": "• Opera",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.4771058029867681",
+       "status": 200,
+       "byte": 44602,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8440376243396144",
+       "status": 200,
+       "byte": 46770,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.6614707045238086",
+       "status": 200,
+       "byte": 56586,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.4771058029867681",
+     "status": 200,
+     "byte": 44602,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.8440376243396144",
+     "status": 200,
+     "byte": 46770,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -2250,9 +3438,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000c7/?ando=230&rand=0.973417419143854",
+       "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000c7/?ando=230&rand=0.028205719673142227",
        "status": 200,
-       "byte": 46105,
+       "byte": 47030,
        "titolo_pagina": ""
       }
      ]
@@ -2263,9 +3451,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/551c0e3eab53e32d3edaf854/?ando=35&rand=0.43265035175325817",
+       "url": "https://www.accuradio.com/playlist/json/551c0e3eab53e32d3edaf854/?ando=35&rand=0.5296622946799227",
        "status": 200,
-       "byte": 42449,
+       "byte": 42112,
        "titolo_pagina": ""
       }
      ]
@@ -2276,9 +3464,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000bf/?ando=236&rand=0.5017297707465681",
+       "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000bf/?ando=236&rand=0.16374938595563526",
        "status": 200,
-       "byte": 44898,
+       "byte": 45084,
        "titolo_pagina": ""
       }
      ]
@@ -2288,19 +3476,19 @@
     {
      "url": "https://www.accuradio.com/pop-standards",
      "status": 200,
-     "byte": 224023,
+     "byte": 223850,
      "titolo_pagina": "Pop Standards - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000c7/?ando=230&rand=0.973417419143854",
+     "url": "https://www.accuradio.com/playlist/json/4e38562277d9e746360000c7/?ando=230&rand=0.028205719673142227",
      "status": 200,
-     "byte": 46105,
+     "byte": 47030,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/551c0e3eab53e32d3edaf854/?ando=35&rand=0.43265035175325817",
+     "url": "https://www.accuradio.com/playlist/json/551c0e3eab53e32d3edaf854/?ando=35&rand=0.5296622946799227",
      "status": 200,
-     "byte": 42449,
+     "byte": 42112,
      "titolo_pagina": ""
     }
    ]
@@ -2317,9 +3505,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5a1de781ab53e339b155e799/?ando=2412&rand=0.25443201040446184",
+       "url": "https://www.accuradio.com/playlist/json/5a1de781ab53e339b155e799/?ando=2412&rand=0.4713351890037353",
        "status": 200,
-       "byte": 44618,
+       "byte": 46615,
        "titolo_pagina": ""
       }
      ]
@@ -2330,9 +3518,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000134/?ando=863&rand=0.9433063290012662",
+       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000134/?ando=863&rand=0.44699349290228785",
        "status": 200,
-       "byte": 42560,
+       "byte": 43092,
        "titolo_pagina": ""
       }
      ]
@@ -2343,9 +3531,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e7463600013f/?ando=859&rand=0.25402567328766046",
+       "url": "https://www.accuradio.com/playlist/json/4e38562577d9e7463600013f/?ando=859&rand=0.7392989033238914",
        "status": 200,
-       "byte": 41967,
+       "byte": 42251,
        "titolo_pagina": ""
       }
      ]
@@ -2355,19 +3543,19 @@
     {
      "url": "https://www.accuradio.com/punk-rock",
      "status": 200,
-     "byte": 169354,
+     "byte": 169243,
      "titolo_pagina": "Punk &amp; Underground - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/5a1de781ab53e339b155e799/?ando=2412&rand=0.25443201040446184",
+     "url": "https://www.accuradio.com/playlist/json/5a1de781ab53e339b155e799/?ando=2412&rand=0.4713351890037353",
      "status": 200,
-     "byte": 44618,
+     "byte": 46615,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000134/?ando=863&rand=0.9433063290012662",
+     "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000134/?ando=863&rand=0.44699349290228785",
      "status": 200,
-     "byte": 42560,
+     "byte": 43092,
      "titolo_pagina": ""
     }
    ]
@@ -2384,9 +3572,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001ab/?ando=105&rand=0.1823367538890328",
+       "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001ab/?ando=105&rand=0.28126115384676387",
        "status": 200,
-       "byte": 52771,
+       "byte": 53202,
        "titolo_pagina": ""
       }
      ]
@@ -2397,9 +3585,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000098/?ando=497&rand=0.05382492526322835",
+       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000098/?ando=497&rand=0.8692829900364377",
        "status": 200,
-       "byte": 42204,
+       "byte": 42952,
        "titolo_pagina": ""
       }
      ]
@@ -2410,9 +3598,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000092/?ando=498&rand=0.1605151492884993",
+       "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000092/?ando=498&rand=0.07851540184626637",
        "status": 200,
-       "byte": 42122,
+       "byte": 42298,
        "titolo_pagina": ""
       }
      ]
@@ -2422,19 +3610,19 @@
     {
      "url": "https://www.accuradio.com/r-and-b",
      "status": 200,
-     "byte": 278853,
+     "byte": 278711,
      "titolo_pagina": "R&amp;B - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001ab/?ando=105&rand=0.1823367538890328",
+     "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001ab/?ando=105&rand=0.28126115384676387",
      "status": 200,
-     "byte": 52771,
+     "byte": 53202,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000098/?ando=497&rand=0.05382492526322835",
+     "url": "https://www.accuradio.com/playlist/json/4e38562177d9e74636000098/?ando=497&rand=0.8692829900364377",
      "status": 200,
-     "byte": 42204,
+     "byte": 42952,
      "titolo_pagina": ""
     }
    ]
@@ -2442,12 +3630,66 @@
   {
    "voce": "• Reggae",
    "azione": "peliculas",
-   "esito": "ERRORE WebErrorException",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9394551730165334",
+       "status": 200,
+       "byte": 45262,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.2637783238704019",
+       "status": 200,
+       "byte": 45957,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.4433515784720443",
+       "status": 200,
+       "byte": 57324,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
-     "status": "HTTPSConnectionPool(host='www.accuradio.com', port=443): Read timed out. (read timeout=5)",
-     "byte": 0,
+     "status": 200,
+     "byte": 286023,
+     "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9394551730165334",
+     "status": 200,
+     "byte": 45262,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.2637783238704019",
+     "status": 200,
+     "byte": 45957,
      "titolo_pagina": ""
     }
    ]
@@ -2455,13 +3697,67 @@
   {
    "voce": "• Rock",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7654106711597577",
+       "status": 200,
+       "byte": 45389,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9893155902534663",
+       "status": 200,
+       "byte": 46361,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.9559838822720695",
+       "status": 200,
+       "byte": 57198,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173219,
+     "byte": 286054,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7654106711597577",
+     "status": 200,
+     "byte": 45389,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9893155902534663",
+     "status": 200,
+     "byte": 46361,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -2477,9 +3773,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/68b9ac12ab53e335f1bec78a/?ando=2645&rand=0.506524918237189",
+       "url": "https://www.accuradio.com/playlist/json/68b9ac12ab53e335f1bec78a/?ando=2645&rand=0.16310130467879957",
        "status": 200,
-       "byte": 49784,
+       "byte": 49576,
        "titolo_pagina": ""
       }
      ]
@@ -2490,9 +3786,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/563918f4ab53e341fd8de86d/?ando=466&rand=0.15580187561717462",
+       "url": "https://www.accuradio.com/playlist/json/563918f4ab53e341fd8de86d/?ando=466&rand=0.8446511243654545",
        "status": 200,
-       "byte": 42802,
+       "byte": 44145,
        "titolo_pagina": ""
       }
      ]
@@ -2503,9 +3799,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/5639180dab53e350a13aa158/?ando=1469&rand=0.6964906982226183",
+       "url": "https://www.accuradio.com/playlist/json/5639180dab53e350a13aa158/?ando=1469&rand=0.7590471041385949",
        "status": 200,
-       "byte": 45128,
+       "byte": 46636,
        "titolo_pagina": ""
       }
      ]
@@ -2515,19 +3811,19 @@
     {
      "url": "https://www.accuradio.com/smooth-jazz",
      "status": 200,
-     "byte": 235741,
+     "byte": 235568,
      "titolo_pagina": "Smooth Jazz - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/68b9ac12ab53e335f1bec78a/?ando=2645&rand=0.506524918237189",
+     "url": "https://www.accuradio.com/playlist/json/68b9ac12ab53e335f1bec78a/?ando=2645&rand=0.16310130467879957",
      "status": 200,
-     "byte": 49784,
+     "byte": 49576,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/563918f4ab53e341fd8de86d/?ando=466&rand=0.15580187561717462",
+     "url": "https://www.accuradio.com/playlist/json/563918f4ab53e341fd8de86d/?ando=466&rand=0.8446511243654545",
      "status": 200,
-     "byte": 42802,
+     "byte": 44145,
      "titolo_pagina": ""
     }
    ]
@@ -2544,9 +3840,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000088/?ando=295&rand=0.2078732235183508",
+       "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000088/?ando=295&rand=0.9090086856881786",
        "status": 200,
-       "byte": 43015,
+       "byte": 43160,
        "titolo_pagina": ""
       }
      ]
@@ -2557,9 +3853,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/54cbe2f10d11403bbc57baa6/?ando=3101&rand=0.10189087649877937",
+       "url": "https://www.accuradio.com/playlist/json/54cbe2f10d11403bbc57baa6/?ando=3101&rand=0.6400894555797266",
        "status": 200,
-       "byte": 43094,
+       "byte": 42033,
        "titolo_pagina": ""
       }
      ]
@@ -2570,9 +3866,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/599201c6ab53e35fd68eb9ad/?ando=1662&rand=0.498433701616417",
+       "url": "https://www.accuradio.com/playlist/json/599201c6ab53e35fd68eb9ad/?ando=1662&rand=0.3128947478192149",
        "status": 200,
-       "byte": 47115,
+       "byte": 46393,
        "titolo_pagina": ""
       }
      ]
@@ -2582,19 +3878,19 @@
     {
      "url": "https://www.accuradio.com/classic-soul-music",
      "status": 200,
-     "byte": 246940,
+     "byte": 246798,
      "titolo_pagina": "Soul - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000088/?ando=295&rand=0.2078732235183508",
+     "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000088/?ando=295&rand=0.9090086856881786",
      "status": 200,
-     "byte": 43015,
+     "byte": 43160,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/54cbe2f10d11403bbc57baa6/?ando=3101&rand=0.10189087649877937",
+     "url": "https://www.accuradio.com/playlist/json/54cbe2f10d11403bbc57baa6/?ando=3101&rand=0.6400894555797266",
      "status": 200,
-     "byte": 43094,
+     "byte": 42033,
      "titolo_pagina": ""
     }
    ]
@@ -2602,13 +3898,67 @@
   {
    "voce": "• Specialty channels",
    "azione": "peliculas",
-   "esito": "VUOTA",
+   "esito": "SOTTOMENU SENZA TITOLI",
+   "sottovoci": 48,
+   "figli": [
+    {
+     "voce": "Holidays Radio",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6974366060309932",
+       "status": 200,
+       "byte": 43991,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Old-Fashioned Christmas",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.6594620522459448",
+       "status": 200,
+       "byte": 45276,
+       "titolo_pagina": ""
+      }
+     ]
+    },
+    {
+     "voce": "Today's New Country",
+     "azione": "playradio",
+     "esito": "ERRORE AttributeError",
+     "pagine": [
+      {
+       "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.8091895098524735",
+       "status": 200,
+       "byte": 57041,
+       "titolo_pagina": ""
+      }
+     ]
+    }
+   ],
    "pagine": [
     {
      "url": "https://www.accuradio.com/",
      "status": 200,
-     "byte": 173188,
+     "byte": 286023,
      "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6974366060309932",
+     "status": 200,
+     "byte": 43991,
+     "titolo_pagina": ""
+    },
+    {
+     "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.6594620522459448",
+     "status": 200,
+     "byte": 45276,
+     "titolo_pagina": ""
     }
    ]
   },
@@ -2624,9 +3974,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.8397795423027861",
+       "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.700200000768112",
        "status": 200,
-       "byte": 46038,
+       "byte": 45820,
        "titolo_pagina": ""
       }
      ]
@@ -2637,9 +3987,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/513110ef0d114006b3c28fb0/?ando=4135&rand=0.4193494566255147",
+       "url": "https://www.accuradio.com/playlist/json/513110ef0d114006b3c28fb0/?ando=4135&rand=0.9880484052925502",
        "status": 200,
-       "byte": 42786,
+       "byte": 42690,
        "titolo_pagina": ""
       }
      ]
@@ -2650,9 +4000,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/55cb7e1cab53e31c6106b5ac/?ando=3488&rand=0.1080825699207385",
+       "url": "https://www.accuradio.com/playlist/json/55cb7e1cab53e31c6106b5ac/?ando=3488&rand=0.024886564210958362",
        "status": 200,
-       "byte": 43116,
+       "byte": 44646,
        "titolo_pagina": ""
       }
      ]
@@ -2662,19 +4012,19 @@
     {
      "url": "https://www.accuradio.com/top-hundred-songs",
      "status": 200,
-     "byte": 214765,
+     "byte": 214623,
      "titolo_pagina": "Top 100 Songs - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.8397795423027861",
+     "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.700200000768112",
      "status": 200,
-     "byte": 46038,
+     "byte": 45820,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/513110ef0d114006b3c28fb0/?ando=4135&rand=0.4193494566255147",
+     "url": "https://www.accuradio.com/playlist/json/513110ef0d114006b3c28fb0/?ando=4135&rand=0.9880484052925502",
      "status": 200,
-     "byte": 42786,
+     "byte": 42690,
      "titolo_pagina": ""
     }
    ]
@@ -2691,9 +4041,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000108/?ando=376&rand=0.43613666200857426",
+       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000108/?ando=376&rand=0.18488644280454503",
        "status": 200,
-       "byte": 43600,
+       "byte": 41915,
        "titolo_pagina": ""
       }
      ]
@@ -2704,9 +4054,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/53eb8f9f0d11402c84f0088c/?ando=826&rand=0.019548406045283184",
+       "url": "https://www.accuradio.com/playlist/json/53eb8f9f0d11402c84f0088c/?ando=826&rand=0.09663486582187963",
        "status": 200,
-       "byte": 40907,
+       "byte": 40948,
        "titolo_pagina": ""
       }
      ]
@@ -2717,9 +4067,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/599b2a28ab53e30b86879abc/?ando=3106&rand=0.6630811787294493",
+       "url": "https://www.accuradio.com/playlist/json/599b2a28ab53e30b86879abc/?ando=3106&rand=0.39531501297228944",
        "status": 200,
-       "byte": 54497,
+       "byte": 54396,
        "titolo_pagina": ""
       }
      ]
@@ -2729,19 +4079,19 @@
     {
      "url": "https://www.accuradio.com/world-music",
      "status": 200,
-     "byte": 215273,
+     "byte": 215162,
      "titolo_pagina": "World Music - Listen to Free Radio Stations - AccuRadio"
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000108/?ando=376&rand=0.43613666200857426",
+     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000108/?ando=376&rand=0.18488644280454503",
      "status": 200,
-     "byte": 43600,
+     "byte": 41915,
      "titolo_pagina": ""
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/53eb8f9f0d11402c84f0088c/?ando=826&rand=0.019548406045283184",
+     "url": "https://www.accuradio.com/playlist/json/53eb8f9f0d11402c84f0088c/?ando=826&rand=0.09663486582187963",
      "status": 200,
-     "byte": 40907,
+     "byte": 40948,
      "titolo_pagina": ""
     }
    ]
@@ -2758,9 +4108,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.5215218463670215",
+       "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.6999992162474096",
        "status": 200,
-       "byte": 51282,
+       "byte": 50835,
        "titolo_pagina": ""
       }
      ]
@@ -2771,9 +4121,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e74636000220/?ando=1003&rand=0.9477542535490959",
+       "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e74636000220/?ando=1003&rand=0.978930167026557",
        "status": 200,
-       "byte": 53810,
+       "byte": 54483,
        "titolo_pagina": ""
       }
      ]
@@ -2784,9 +4134,9 @@
      "esito": "ERRORE AttributeError",
      "pagine": [
       {
-       "url": "https://www.accuradio.com/playlist/json/513f98b20d114006b3c29790/?ando=2499&rand=0.29308809151926185",
+       "url": "https://www.accuradio.com/playlist/json/513f98b20d114006b3c29790/?ando=2499&rand=0.7923676712597862",
        "status": 200,
-       "byte": 51824,
+       "byte": 50243,
        "titolo_pagina": ""
       }
      ]
@@ -2796,19 +4146,19 @@
     {
      "url": "https://www.accuradio.com/search/avatar",
      "status": 200,
-     "byte": 152807,
+     "byte": 152665,
      "titolo_pagina": "Search - AccuRadio - Listen to Free Radio Stations "
     },
     {
      "url": "https://www.accuradio.com/search/avatar",
      "status": 200,
-     "byte": 152807,
+     "byte": 152665,
      "titolo_pagina": "Search - AccuRadio - Listen to Free Radio Stations "
     },
     {
-     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.5215218463670215",
+     "url": "https://www.accuradio.com/playlist/json/4e38562477d9e74636000105/?ando=490&rand=0.6999992162474096",
      "status": 200,
-     "byte": 51282,
+     "byte": 50835,
      "titolo_pagina": ""
     }
    ]
@@ -2819,438 +4169,438 @@
   {
    "url": "https://www.accuradio.com/c/m/json/brands/",
    "status": 200,
-   "byte": 9288,
-   "secondi": 0.2,
+   "byte": 9246,
+   "secondi": 0.1,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173219,
-   "secondi": 0.3,
+   "byte": 286023,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/02.html"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173188,
-   "secondi": 0.4,
+   "byte": 286023,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/03.html"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173219,
-   "secondi": 0.2,
+   "byte": 286023,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/04.html"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173219,
-   "secondi": 0.2,
+   "byte": 173077,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/05.html"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173188,
-   "secondi": 0.3,
+   "byte": 286054,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://www.accuradio.com/",
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.7467946908148482",
    "status": 200,
-   "byte": 173188,
-   "secondi": 1.3,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online",
+   "byte": 45882,
+   "secondi": 0.2,
+   "titolo_pagina": "",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://www.accuradio.com/",
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.10652578005709046",
    "status": 200,
-   "byte": 173188,
-   "secondi": 0.5,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online",
+   "byte": 46485,
+   "secondi": 0.1,
+   "titolo_pagina": "",
    "file": "pagine/08.html"
   },
   {
-   "url": "https://www.accuradio.com/",
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.5507880966075883",
    "status": 200,
-   "byte": 173219,
-   "secondi": 0.3,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online",
+   "byte": 56314,
+   "secondi": 0.1,
+   "titolo_pagina": "",
    "file": "pagine/09.html"
   },
   {
-   "url": "https://www.accuradio.com/adult-contemporary",
+   "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 236867,
-   "secondi": 0.2,
-   "titolo_pagina": "Adult Contemporary - Listen to Free Radio Stations - AccuRadio",
+   "byte": 286023,
+   "secondi": 0.1,
+   "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.42694799463025557",
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.773107130543547",
    "status": 200,
-   "byte": 43582,
-   "secondi": 0.3,
+   "byte": 45085,
+   "secondi": 0.1,
    "titolo_pagina": "",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.12876280191244716",
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.5320053928836",
    "status": 200,
-   "byte": 42585,
-   "secondi": 0.2,
+   "byte": 46584,
+   "secondi": 0.1,
    "titolo_pagina": "",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.18240233071736567",
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.9389758576894198",
    "status": 200,
-   "byte": 43186,
+   "byte": 56478,
    "secondi": 0.2,
    "titolo_pagina": "",
    "file": "pagine/13.html"
   },
   {
-   "url": "https://www.accuradio.com/adult-rock",
+   "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 211991,
-   "secondi": 0.2,
-   "titolo_pagina": "Adult Rock - Listen to Free Radio Stations - AccuRadio",
+   "byte": 286023,
+   "secondi": 0.1,
+   "titolo_pagina": "Free Internet Radio | AccuRadio Online",
    "file": "pagine/14.html"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.3424792502469163",
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.9679907168967398",
    "status": 200,
-   "byte": 54269,
-   "secondi": 0.3,
+   "byte": 45190,
+   "secondi": 0.1,
    "titolo_pagina": "",
    "file": "pagine/15.html"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.47722265211480475",
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.28380879381418933",
    "status": 200,
-   "byte": 53030,
+   "byte": 47069,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.12163749356124542",
+   "status": 200,
+   "byte": 56617,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/",
+   "status": 200,
+   "byte": 173077,
+   "secondi": 0.2,
+   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+  },
+  {
+   "url": "https://www.accuradio.com/adult-contemporary",
+   "status": 200,
+   "byte": 236725,
+   "secondi": 0.3,
+   "titolo_pagina": "Adult Contemporary - Listen to Free Radio Stations - AccuRadio"
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e7463600002b/?ando=55&rand=0.6785924170894133",
+   "status": 200,
+   "byte": 44291,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000028/?ando=57&rand=0.9400698928710225",
+   "status": 200,
+   "byte": 42944,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38561e77d9e74636000029/?ando=58&rand=0.4203878204129671",
+   "status": 200,
+   "byte": 43189,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/adult-rock",
+   "status": 200,
+   "byte": 211880,
+   "secondi": 0.1,
+   "titolo_pagina": "Adult Rock - Listen to Free Radio Stations - AccuRadio"
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/6ac80d42ab53e37646ab89ba/?ando=4274&rand=0.9894796024668985",
+   "status": 200,
+   "byte": 53309,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/67913f75ab53e34644bec250/?ando=3979&rand=0.5036031625677245",
+   "status": 200,
+   "byte": 53232,
    "secondi": 0.2,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/560d92fbab53e36eaa7c3086/?ando=822&rand=0.45571389282806707",
+   "url": "https://www.accuradio.com/playlist/json/560d92fbab53e36eaa7c3086/?ando=822&rand=0.791577410479585",
    "status": 200,
-   "byte": 44461,
-   "secondi": 0.3,
+   "byte": 44296,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/alt-country",
    "status": 200,
-   "byte": 161892,
-   "secondi": 0.4,
+   "byte": 161719,
+   "secondi": 0.1,
    "titolo_pagina": "Alt-Country - Listen to Free Radio Stations - AccuRadio"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.0344536502760493",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e7463600006a/?ando=569&rand=0.5754694964509381",
    "status": 200,
-   "byte": 44197,
+   "byte": 43399,
+   "secondi": 1.2,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.19327334835298626",
+   "status": 200,
+   "byte": 45564,
    "secondi": 0.2,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4f846a740d11401270000001/?ando=1099&rand=0.6165165996905387",
+   "url": "https://www.accuradio.com/playlist/json/4e38562e77d9e74636000260/?ando=1061&rand=0.27242244131747273",
    "status": 200,
-   "byte": 44828,
+   "byte": 45069,
    "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562e77d9e74636000260/?ando=1061&rand=0.06042780297351069",
-   "status": 200,
-   "byte": 44306,
-   "secondi": 0.6,
    "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/alternative-rock",
    "status": 200,
-   "byte": 214339,
-   "secondi": 0.3,
+   "byte": 214166,
+   "secondi": 0.1,
    "titolo_pagina": "Alternative Rock - Listen to Free Radio Stations - AccuRadio"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8031588777317201",
+   "url": "https://www.accuradio.com/playlist/json/6ac80da1ab53e37646ab89bb/?ando=1359&rand=0.8293748523195894",
    "status": 200,
-   "byte": 55146,
-   "secondi": 0.2,
+   "byte": 55279,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8942551306019461",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.8355080936089497",
    "status": 200,
-   "byte": 42815,
-   "secondi": 0.2,
+   "byte": 43702,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.6257727250340072",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.661217513758826",
    "status": 200,
-   "byte": 42610,
-   "secondi": 0.2,
+   "byte": 43139,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/modern-rock-classics",
    "status": 200,
-   "byte": 250120,
+   "byte": 249978,
    "secondi": 0.2,
    "titolo_pagina": "Alternative Rock Classics - Listen to Free Radio Stations - AccuRadio"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.26275406033292625",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000083/?ando=260&rand=0.6919261943775077",
    "status": 200,
-   "byte": 44079,
+   "byte": 43198,
    "secondi": 0.2,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.7047616172541004",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000080/?ando=265&rand=0.20132277044949243",
    "status": 200,
-   "byte": 43075,
-   "secondi": 0.2,
+   "byte": 43573,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.8202167768577792",
+   "url": "https://www.accuradio.com/playlist/json/4e38562077d9e74636000081/?ando=263&rand=0.3956208803965089",
    "status": 200,
-   "byte": 43061,
-   "secondi": 0.2,
+   "byte": 42847,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173219,
+   "byte": 286054,
    "secondi": 0.2,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online"
   },
   {
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.32770139505463747",
+   "status": 200,
+   "byte": 45198,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.6726543653334373",
+   "status": 200,
+   "byte": 45706,
+   "secondi": 0.4,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.4425834196926208",
+   "status": 200,
+   "byte": 56558,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173219,
-   "secondi": 0.3,
+   "byte": 286023,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.6926483785313632",
+   "status": 200,
+   "byte": 44336,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.4135532136108756",
+   "status": 200,
+   "byte": 47025,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.09081400594756162",
+   "status": 200,
+   "byte": 56581,
+   "secondi": 0.1,
+   "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/beautiful",
    "status": 200,
-   "byte": 169073,
-   "secondi": 0.2,
+   "byte": 168900,
+   "secondi": 0.1,
    "titolo_pagina": "Beautiful Music - Listen to Free Radio Stations - AccuRadio"
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.8545942553729309",
+   "url": "https://www.accuradio.com/playlist/json/5568d338ab53e30ba1d5b2d4/?ando=4058&rand=0.009123653249088481",
    "status": 200,
-   "byte": 43306,
-   "secondi": 0.2,
+   "byte": 42282,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7655232098021141",
+   "url": "https://www.accuradio.com/playlist/json/5009b4f60d114009210000d8/?ando=1058&rand=0.7551014146910398",
    "status": 200,
-   "byte": 43652,
-   "secondi": 0.3,
+   "byte": 42166,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
-   "url": "https://www.accuradio.com/playlist/json/556e1979ab53e370ee604e5b/?ando=4281&rand=0.08762360879038267",
+   "url": "https://www.accuradio.com/playlist/json/556e1979ab53e370ee604e5b/?ando=4281&rand=0.7175821136792444",
    "status": 200,
-   "byte": 38098,
-   "secondi": 0.2,
+   "byte": 38296,
+   "secondi": 0.1,
    "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173188,
-   "secondi": 0.2,
+   "byte": 286023,
+   "secondi": 0.1,
+   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.5861025623461684",
+   "status": 200,
+   "byte": 43905,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.9732772464423911",
+   "status": 200,
+   "byte": 45918,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.8312426187838964",
+   "status": 200,
+   "byte": 56517,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/",
+   "status": 200,
+   "byte": 173077,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online"
   },
   {
    "url": "https://www.accuradio.com/",
    "status": 200,
-   "byte": 173188,
-   "secondi": 0.2,
+   "byte": 286054,
+   "secondi": 0.1,
    "titolo_pagina": "Free Internet Radio | AccuRadio Online"
   },
   {
-   "url": "https://www.accuradio.com/",
+   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.583660716998574",
    "status": 200,
-   "byte": 173188,
+   "byte": 43906,
    "secondi": 0.2,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.43577441688750485",
+   "status": 200,
+   "byte": 46177,
+   "secondi": 0.1,
+   "titolo_pagina": ""
+  },
+  {
+   "url": "https://www.accuradio.com/playlist/json/4e38562877d9e74636000199/?ando=191&rand=0.10630080846984002",
+   "status": 200,
+   "byte": 55882,
+   "secondi": 0.1,
+   "titolo_pagina": ""
   },
   {
    "url": "https://www.accuradio.com/brazilian",
    "status": 200,
-   "byte": 184481,
-   "secondi": 0.2,
+   "byte": 184339,
+   "secondi": 0.1,
    "titolo_pagina": "Brazilian - Listen to Free Radio Stations - AccuRadio"
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/577c1286ab53e36647e3e846/?ando=3419&rand=0.0048399469693226616",
-   "status": 200,
-   "byte": 49331,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/59c59dd6ab53e35581c8f107/?ando=2998&rand=0.5638459579544057",
-   "status": 200,
-   "byte": 51132,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562977d9e746360001af/?ando=915&rand=0.614143696819492",
-   "status": 200,
-   "byte": 47641,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/brit-rock",
-   "status": 200,
-   "byte": 174196,
-   "secondi": 0.2,
-   "titolo_pagina": "Brit Rock - Listen to Free Radio Stations - AccuRadio"
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000121/?ando=300&rand=0.6038018422853492",
-   "status": 200,
-   "byte": 42833,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/61e8983eab53e344fc6d3e24/?ando=3523&rand=0.9302936056882063",
-   "status": 200,
-   "byte": 50082,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562577d9e74636000126/?ando=301&rand=0.3201885264584987",
-   "status": 200,
-   "byte": 42720,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/",
-   "status": 200,
-   "byte": 173188,
-   "secondi": 0.2,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
-  },
-  {
-   "url": "https://www.accuradio.com/",
-   "status": 200,
-   "byte": 173188,
-   "secondi": 0.3,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
-  },
-  {
-   "url": "https://www.accuradio.com/",
-   "status": 200,
-   "byte": 173219,
-   "secondi": 0.2,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
-  },
-  {
-   "url": "https://www.accuradio.com/celtic-music",
-   "status": 200,
-   "byte": 190605,
-   "secondi": 0.2,
-   "titolo_pagina": "Celtic - Listen to Free Radio Stations - AccuRadio"
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562777d9e7463600016d/?ando=259&rand=0.08342202918747721",
-   "status": 200,
-   "byte": 43220,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/6050b9b3ab53e35eef51ae75/?ando=1826&rand=0.7764182734956372",
-   "status": 200,
-   "byte": 41902,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/58ac7da2ab53e3440d3a0bce/?ando=4051&rand=0.46543969056728407",
-   "status": 200,
-   "byte": 43081,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/",
-   "status": 200,
-   "byte": 173188,
-   "secondi": 0.2,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
-  },
-  {
-   "url": "https://www.accuradio.com/",
-   "status": 200,
-   "byte": 173188,
-   "secondi": 0.2,
-   "titolo_pagina": "Free Internet Radio | AccuRadio Online"
-  },
-  {
-   "url": "https://www.accuradio.com/christmas-music",
-   "status": 200,
-   "byte": 487802,
-   "secondi": 0.3,
-   "titolo_pagina": "Holiday Channels - Listen to Free Radio Stations - AccuRadio"
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562b77d9e7463600020f/?ando=342&rand=0.925423928156677",
-   "status": 200,
-   "byte": 44734,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/4e38562a77d9e746360001ed/?ando=357&rand=0.38040088039462705",
-   "status": 200,
-   "byte": 45369,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/playlist/json/529671aa0d114049802b61af/?ando=2581&rand=0.935637968357787",
-   "status": 200,
-   "byte": 45934,
-   "secondi": 0.2,
-   "titolo_pagina": ""
-  },
-  {
-   "url": "https://www.accuradio.com/classic-hits",
-   "status": 200,
-   "byte": 215539,
-   "secondi": 0.2,
-   "titolo_pagina": "Classic Hits - Listen to Free Radio Stations - AccuRadio"
   }
  ],
- "verdetto": "SI FERMA A: lista \"Most Popular \""
+ "verdetto": "SI FERMA A: ultimo passo, nessuna voce da riprodurre"
 }
