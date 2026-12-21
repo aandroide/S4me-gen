@@ -54,7 +54,7 @@ Sito: https://altadefinizione-01.ws
 - ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html
 -   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati
+-   la regex sul codice html (59 card) e peggiore: scelgo i dati incorporati
 -   peliculas: riscritta dai dati incorporati
 - file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
@@ -100,7 +100,7 @@ Sito: https://il-geniodellostreaming.one
 - ROTTO: peliculas /serie-tv/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_serie_tv.html
 -   dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati
+-   la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati
 -   peliculas: riscritta dai dati incorporati
 - file corretto scritto in rapporti/correzioni/ilgeniodellostreaming_cam: 1 pagine su 2 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
@@ -118,7 +118,7 @@ Sito: https://cine-blog01.one
 -   non applicata al file: regex dinamica
 - ROTTO: peliculas /serie-tv/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html
--   regex proposta: 48 titoli su 47 card
+-   regex proposta: 47 titoli su 46 card
 -   non applicata al file: regex dinamica
 - ROTTO: peliculas /sub-ita/ | patron non trova titoli
 -   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html
@@ -165,7 +165,7 @@ Sito: https://tanti-film.blog
 -   non applicata al file: la funzione ha piu varianti di regex
 - ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco
 -   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html
--   regex proposta: 165 titoli su 165 card | gruppi persi: quality, year
+-   regex proposta: 163 titoli su 163 card | gruppi persi: quality, year
 -   non applicata al file: la funzione ha piu varianti di regex
 - riga per channels.json: "tantifilm": "https://tanti-film.tech",
 
@@ -177,7 +177,7 @@ Sito: https://www.domainname.de
 
 ### italiafilm
 Sito: https://italia-film.lifestyle
-- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 3117 | titolo: italia-film.lifestyle&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;italia f
+- la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 114 | titolo: nessuno
 
 ### lordchannel
 Sito: https://lordchannel.net
@@ -185,16 +185,16 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27628 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27767 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5634 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5662 byte): non e un cambio di struttura
-- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5655 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5654 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5674 byte): non e un cambio di struttura
+- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5663 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (10)
 
@@ -317,7 +317,7 @@ Sito: https://www.discoveryplus.com
 Sito: https://eurostream.buzz
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 90 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
 

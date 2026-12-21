@@ -47,7 +47,7 @@
    "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
    "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (59 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -227,7 +227,7 @@
    "  non applicata al file: regex dinamica",
    "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html",
-   "  regex proposta: 48 titoli su 47 card",
+   "  regex proposta: 47 titoli su 46 card",
    "  non applicata al file: regex dinamica",
    "ROTTO: peliculas /sub-ita/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html",
@@ -244,6 +244,12 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Il gatto col cappello",
+      "url": "/cb01-streaming/1117898-il-gatto-col-cappello",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Su e giù per Beverly Hills",
       "url": "/cb01-streaming/9941-su-e-giu-per-beverly-hills",
       "thumb": "https://img.cine-blog01.my/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
@@ -253,12 +259,6 @@
       "title": "Un'altra notte violenta e silenziosa",
       "url": "/cb01-streaming/1078446-un-altra-notte-violenta-e-silenziosa",
       "thumb": "https://img.cine-blog01.my/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Chor Nikal Ke Bhaga 2",
-      "url": "/cb01-streaming/1417487-chor-nikal-ke-bhaga-2",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
       "year": "2026"
      }
     ],
@@ -270,6 +270,11 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
     "esempi": [
      {
+      "title": "Alessandro Borghese - 4 Ristoranti",
+      "url": "/cb01-streaming/96171-alessandro-borghese-4-ristoranti",
+      "thumb": "https://img.cine-blog01.my/t/p/w342/ysiBG6R8e1ahrVFAm95OrQ1wkVB.jpg"
+     },
+     {
       "title": "Dragon Ball Super: Beerus",
       "url": "/cb01-streaming/312359-dragon-ball-super-beerus",
       "thumb": "https://img.cine-blog01.my/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
@@ -278,11 +283,6 @@
       "title": "Demons' Crest",
       "url": "/cb01-streaming/328010-demons-crest",
       "thumb": "https://img.cine-blog01.my/t/p/w342/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg"
-     },
-     {
-      "title": "Firefly Wedding",
-      "url": "/cb01-streaming/320909-firefly-wedding",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg"
      }
     ],
     "perse": []
@@ -325,10 +325,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5634 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5662 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5654 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5674 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -434,21 +434,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
-      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc",
-      "lang": "ITA"
-     },
-     {
-      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "lang": null
+     },
+     {
+      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -463,21 +463,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
-      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc",
-      "lang": "ITA"
-     },
-     {
-      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "lang": null
+     },
+     {
+      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -492,21 +492,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
-      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc",
-      "lang": "ITA"
-     },
-     {
-      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "lang": null
+     },
+     {
+      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -521,21 +521,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z/sxQAfz",
-      "thumb": "https://img.animeworld.ac/locandine/Ox8-z.jpg",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc",
-      "lang": "ITA"
-     },
-     {
-      "url": "/play/huo-wang.NA5TC/tQ9ovX7mEV",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
+      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
+      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
       "lang": null
      },
      {
-      "url": "/play/huo-wang.NA5TC/R03OT0dV4H",
-      "thumb": "https://img.animeworld.ac/locandine/NA5TC.jpg",
-      "title": "Huo Wang",
+      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
+      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "lang": null
+     },
+     {
+      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      }
     ],
@@ -552,7 +552,7 @@
   "dettagli": [
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 90 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
@@ -684,7 +684,7 @@
    "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
    "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_serie_tv.html",
    "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati",
+   "  la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati",
    "  peliculas: riscritta dai dati incorporati",
    "file corretto scritto in rapporti/correzioni/ilgeniodellostreaming_cam: 1 pagine su 2 ora trovano titoli",
    "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
@@ -698,7 +698,7 @@
   "canale": "italiafilm",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 3117 | titolo: italia-film.lifestyle&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;italia f"
+   "la home di https://italia-film.lifestyle sembra un dominio in vendita o vuoto | motivo: pagina quasi vuota | link: 0 | dimensione: 114 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "https://italia-film.lifestyle"
@@ -843,7 +843,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27628 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27767 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -893,7 +893,7 @@
    "  non applicata al file: la funzione ha piu varianti di regex",
    "ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco",
    "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html",
-   "  regex proposta: 165 titoli su 165 card | gruppi persi: quality, year",
+   "  regex proposta: 163 titoli su 163 card | gruppi persi: quality, year",
    "  non applicata al file: la funzione ha piu varianti di regex"
   ],
   "correzione": false,
@@ -906,6 +906,12 @@
     "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
     "esempi": [
      {
+      "title": "Il gatto col cappello",
+      "url": "/guarda/1117898-il-gatto-col-cappello-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+      "year": "2026"
+     },
+     {
       "title": "Un'altra notte violenta e silenziosa",
       "url": "/guarda/1078446-un-altra-notte-violenta-e-silenziosa-streaming",
       "thumb": "https://img.tanti-film.tech/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
@@ -916,12 +922,6 @@
       "url": "/guarda/9941-su-e-giu-per-beverly-hills-streaming",
       "thumb": "https://img.tanti-film.tech/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
       "year": "1986"
-     },
-     {
-      "title": "Chor Nikal Ke Bhaga 2",
-      "url": "/guarda/1417487-chor-nikal-ke-bhaga-2-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "year": "2026"
      }
     ],
     "perse": [
@@ -944,9 +944,9 @@
       "thumb": "https://img.tanti-film.tech/t/p/w342/u0IhOoV8JwRliyEd7cdVxXYsAyy.jpg"
      },
      {
-      "title": "Firefly Wedding",
-      "url": "/guarda/320909-firefly-wedding-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg"
+      "title": "Alessandro Borghese - 4 Ristoranti",
+      "url": "/guarda/96171-alessandro-borghese-4-ristoranti-streaming",
+      "thumb": "https://img.tanti-film.tech/t/p/w342/ysiBG6R8e1ahrVFAm95OrQ1wkVB.jpg"
      }
     ],
     "perse": [
