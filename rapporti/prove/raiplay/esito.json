@@ -36,11 +36,11 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "url": "https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1797944408~exp=1797944708~acl=",
    "tipo": "film",
-   "finale": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "finale": "https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1797944408~exp=1797944708~acl=",
    "esito": "VIDEO OK",
-   "dettaglio": "206 video/mp4"
+   "dettaglio": "m3u8 206"
   }
  ],
  "menu_dichiarato": [
@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str11 21 str32",
+     "voce": "str12 22 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -81,24 +81,24 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 18
+       "titoli": 19
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 15
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 12
       }
      ]
     },
     {
-     "voce": "str17 20 str32",
+     "voce": "str11 21 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU SENZA TITOLI",
      "sottovoci": 15,
@@ -125,7 +125,7 @@
      "pagine": []
     },
     {
-     "voce": "str16 19 str32",
+     "voce": "str17 20 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU SENZA TITOLI",
      "sottovoci": 15,
@@ -163,13 +163,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 24
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 22
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -241,7 +241,7 @@
      "voce": "Intrattenimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 28
     },
     {
      "voce": "Territori e itinerari",
@@ -267,7 +267,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 25
     },
     {
      "voce": "Docu-serie Original",
@@ -279,7 +279,7 @@
      "voce": "Documentari Original",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     }
    ]
   },
@@ -287,25 +287,25 @@
    "voce": "Bambini",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 14,
+   "sottovoci": 13,
    "figli": [
     {
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 35
+     "titoli": 39
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 46
+     "titoli": 47
     },
     {
      "voce": "I Cult dei Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 23
     }
    ]
   },
@@ -345,7 +345,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 35
+     "titoli": 33
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -357,7 +357,7 @@
      "voce": "Note di Natale",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 14
+     "titoli": 13
     }
    ]
   },
@@ -436,8 +436,8 @@
     "tipo undefined, in Kodi appare come cartella: To be",
     "tipo undefined, in Kodi appare come cartella: Fumbleland",
     "tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!",
-    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream",
-    "tipo undefined, in Kodi appare come cartella: Cicatrici"
+    "tipo undefined, in Kodi appare come cartella: Cicatrici",
+    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream"
    ],
    "esito": "OK",
    "titoli": 8
@@ -448,8 +448,8 @@
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 597,
-   "secondi": 0.7,
+   "byte": 1453,
+   "secondi": 0.6,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }
