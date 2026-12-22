@@ -1,8 +1,8 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 3, CORRETTO IN PARTE 4, ROTTO 4, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, NON VERIFICATO 6, OK 19, SENZA INDIRIZZO 6, TEMPO SCADUTO 1
+Riepilogo: CORRETTO 1, CORRETTO IN PARTE 1, ROTTO 2, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, CLOUDFLARE 11, NON VERIFICATO 6, OK 16, SENZA INDIRIZZO 6
 
-## CORRETTO (3)
+## CORRETTO (1)
 
 ### dinostreaming
 Sito: https://dinostreaming.it
@@ -12,53 +12,7 @@ Sito: https://dinostreaming.it
 -   peliculas: riscritta dai dati incorporati
 - file corretto scritto in rapporti/correzioni/dinostreaming: 1 pagine su 1 ora trovano titoli
 
-### guardaseriecam
-Sito: https://guardaseriex.bid
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)
-- ROTTO: peliculas /serietv-streaming | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/guardaseriecam/pagina_peliculas_serietv_streaming.html
--   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/guardaseriecam: 1 pagine su 1 ora trovano titoli
-- riga per channels.json: "guardaseriecam": "https://guardaseriex.my",
-
-### guardaserieicu
-Sito: https://guardaseriex.cyou
-- indirizzo scritto nel canale: https://guardaseriex.cyou
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.cyou)
-- ROTTO: peliculas /serietv-streaming/page/1/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/guardaserieicu/pagina_peliculas_serietv_streaming_page_1.html
--   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/guardaserieicu: 1 pagine su 1 ora trovano titoli
-- riga per channels.json: "guardaserieicu": "https://guardaseriex.my",
-
-## CORRETTO IN PARTE (4)
-
-### altadefinizione01
-Sito: https://altadefinizione-01.ws
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://altadefinizione-01.tech (in channels.json c'e https://altadefinizione-01.ws)
-- ROTTO: peliculas /lastnews/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_lastnews.html
--   dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati
-- ROTTO: peliculas /cinema/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_cinema.html
--   regex proposta: 60 titoli su 59 card | gruppi persi: duration, episode, genre, plot, quality, rating
--   non applicata al file: la funzione ha piu varianti di regex
-- ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html
--   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (59 card) e peggiore: scelgo i dati incorporati
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli
-- attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
-- riga per channels.json: "altadefinizione01": "https://altadefinizione-01.tech",
+## CORRETTO IN PARTE (1)
 
 ### cinetecadibologna
 Sito: http://cinestore.cinetecadibologna.it
@@ -74,57 +28,7 @@ Sito: http://cinestore.cinetecadibologna.it
 - file corretto scritto in rapporti/correzioni/cinetecadibologna: 3 pagine su 4 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 
-### eurostreaming_actor
-Sito: https://guardaseriex.bid
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)
-- ROTTO: peliculas /animazione/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html
--   dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati
-- ROTTO: peliculas /aggiornamento-episodi/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_aggiornamento_episodi.html
--   nessuna regex sostitutiva trovata automaticamente in /aggiornamento-episodi/
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/eurostreaming_actor: 1 pagine su 2 ora trovano titoli
-- attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
-- riga per channels.json: "eurostreaming_actor": "https://guardaseriex.my",
-
-### ilgeniodellostreaming_cam
-Sito: https://il-geniodellostreaming.one
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.bid (in channels.json c'e https://il-geniodellostreaming.one)
-- ROTTO: peliculas /catalog/all | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_catalog_all.html
--   nessuna regex sostitutiva trovata automaticamente in /catalog/all
-- ROTTO: peliculas /serie-tv/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_serie_tv.html
--   dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)
--   la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati
--   peliculas: riscritta dai dati incorporati
-- file corretto scritto in rapporti/correzioni/ilgeniodellostreaming_cam: 1 pagine su 2 ora trovano titoli
-- attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
-- riga per channels.json: "ilgeniodellostreaming_cam": "https://il-geniodellostreaming.bid",
-
-## ROTTO (4)
-
-### cineblog001
-Sito: https://cine-blog01.one
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://cine-blog01.my (in channels.json c'e https://cine-blog01.one)
-- ROTTO: peliculas /film/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html
--   regex proposta: 48 titoli su 48 card
--   non applicata al file: regex dinamica
-- ROTTO: peliculas /serie-tv/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html
--   regex proposta: 47 titoli su 46 card
--   non applicata al file: regex dinamica
-- ROTTO: peliculas /sub-ita/ | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html
--   regex proposta: 17 titoli su 24 card
--   non applicata al file: regex dinamica
-- riga per channels.json: "cineblog001": "https://cine-blog01.my",
+## ROTTO (2)
 
 ### dreamsub
 Sito: https://www.animeworld.ac
@@ -155,20 +59,6 @@ Sito: https://metalvideo.com
 -   campione della pagina salvato in rapporti/correzioni/metalvideo/pagina_peliculas_videos_top.html
 -   nessuna regex sostitutiva trovata automaticamente in /videos/top
 
-### tantifilm
-Sito: https://tanti-film.blog
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://tanti-film.tech (in channels.json c'e https://tanti-film.blog)
-- ROTTO: peliculas /film | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html
--   regex proposta: 165 titoli su 164 card | gruppi persi: quality
--   non applicata al file: la funzione ha piu varianti di regex
-- ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco
--   campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html
--   regex proposta: 163 titoli su 163 card | gruppi persi: quality, year
--   non applicata al file: la funzione ha piu varianti di regex
-- riga per channels.json: "tantifilm": "https://tanti-film.tech",
-
 ## DOMINIO PARCHEGGIATO (4)
 
 ### animealtadefinizione
@@ -185,15 +75,15 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27767 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27530 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5646 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5654 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5674 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5642 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5650 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5670 byte): non e un cambio di struttura
 - peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 1 link, 5663 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (10)
@@ -238,6 +128,52 @@ Sito: http://ww25.mondoserietv.club
 Sito: https://piratestreaming.design
 - il nome del sito non esiste piu (DNS) (https://piratestreaming.design)
 
+## CLOUDFLARE (11)
+
+### 1337x
+Sito: https://1337x.to
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://1337x.to)
+
+### altadefinizione01
+Sito: https://altadefinizione-01.ws
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizione-01.ws)
+
+### altadefinizioneclick
+Sito: https://altadefinizionex.ink
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizionex.ink)
+
+### cineblog001
+Sito: https://cine-blog01.one
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://cine-blog01.one)
+
+### cineblog01
+Sito: https://cb01official.uno
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://cb01official.uno)
+
+### eurostreaming_actor
+Sito: https://guardaseriex.bid
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.bid)
+
+### guardaseriecam
+Sito: https://guardaseriex.bid
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.bid)
+
+### guardaserieicu
+Sito: https://guardaseriex.cyou
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.cyou)
+
+### ilgeniodellostreaming_cam
+Sito: https://il-geniodellostreaming.one
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://il-geniodellostreaming.one)
+
+### tantifilm
+Sito: https://tanti-film.blog
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://tanti-film.blog)
+
+### toonitalia
+Sito: https://toonitalia.xyz
+- FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://toonitalia.xyz)
+
 ## NON VERIFICATO (6)
 
 ### animeunity
@@ -269,27 +205,12 @@ Sito: https://apibay.org
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (19)
-
-### 1337x
-Sito: https://1337x.to
-- indirizzo scritto nel canale: https://1337x.to
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati
-- OK: peliculas /movie-library/1/ | 25 risultati
+## OK (16)
 
 ### accuradio
 Sito: https://www.accuradio.com
 - indirizzo scritto nel canale: https://www.accuradio.com
 - OK: peliculas / | 48 risultati
-
-### altadefinizioneclick
-Sito: https://altadefinizionex.ink
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- il sito reindirizza a un altro indirizzo: https://altadefinizionex.press (in channels.json c'e https://altadefinizionex.ink)
-- OK: peliculas /film/ | 30 risultati
-- OK: peliculas /serie-tv/ | 30 risultati
-- riga per channels.json: "altadefinizioneclick": "https://altadefinizionex.press",
 
 ### animesaturn
 Sito: https://www.animesaturn.net
@@ -317,7 +238,7 @@ Sito: https://www.discoveryplus.com
 Sito: https://eurostream.buzz
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 90 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
 
@@ -379,7 +300,7 @@ Sito: https://www.raiplay.it
 - OK: https://www.raiplay.it/serieinternazionali | html
 
 ### streamingcommunity
-Sito: https://streamingcommunityz.here
+Sito: https://streamingcommunityz.gratis
 - OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Archivio | 60 titoli in props.titles
@@ -389,15 +310,6 @@ Sito: https://streamingcommunityz.here
 - OK: Ricerca | 60 titoli in props.titles
 - OK: Generi | 20 titoli in props.genres
 - OK: serie di esempio /it/titles/66818-frisco-king | 1 stagioni, 2 episodi nella prima
-
-### toonitalia
-Sito: https://toonitalia.xyz
-- sito protetto da Cloudflare: pagine scaricate con FlareSolverr
-- OK: peliculas /category/anime | 400 risultati
-- OK: peliculas /anime-ita | 2786 risultati
-- attenzione: peliculas /anime-ita, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
-- OK: peliculas /contatti | 824 risultati
-- attenzione: peliculas /contatti, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 
 ### tunein
 Sito: http://api.radiotime.com
@@ -452,10 +364,4 @@ Sito: n.d.
 ### youtube_channel
 Sito: n.d.
 - canale non attivo: non e in channels.json e non ha un indirizzo fisso nel file
-
-## TEMPO SCADUTO (1)
-
-### cineblog01
-Sito: https://cb01official.uno
-- il controllo di questo canale ha superato 600 secondi (sito lento o pagina enorme)
 

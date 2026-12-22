@@ -1,12 +1,9 @@
 [
  {
   "canale": "1337x",
-  "stato": "OK",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "indirizzo scritto nel canale: https://1337x.to",
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "OK: peliculas /movie-lib-sort/all/it/popularity/desc/all/1/ | 14 risultati",
-   "OK: peliculas /movie-library/1/ | 25 risultati"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://1337x.to)"
   ],
   "correzione": false,
   "host": "https://1337x.to"
@@ -32,78 +29,21 @@
  },
  {
   "canale": "altadefinizione01",
-  "stato": "CORRETTO IN PARTE",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://altadefinizione-01.tech (in channels.json c'e https://altadefinizione-01.ws)",
-   "ROTTO: peliculas /lastnews/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_lastnews.html",
-   "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (48 card) e peggiore: scelgo i dati incorporati",
-   "ROTTO: peliculas /cinema/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_cinema.html",
-   "  regex proposta: 60 titoli su 59 card | gruppi persi: duration, episode, genre, plot, quality, rating",
-   "  non applicata al file: la funzione ha piu varianti di regex",
-   "ROTTO: peliculas /sub-ita/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/altadefinizione01/pagina_peliculas_sub_ita.html",
-   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (59 card) e peggiore: scelgo i dati incorporati",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/altadefinizione01: 2 pagine su 3 ora trovano titoli",
-   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizione-01.ws)"
   ],
-  "correzione": true,
-  "host": "https://altadefinizione-01.ws",
-  "nuovo_host": "https://altadefinizione-01.tech",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/cinema/",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
-    "esempi": [
-     {
-      "title": "Avengers: Doomsday",
-      "url": "/1003596-avengers-doomsday-streaming",
-      "thumb": "https://img.altadefinizione-01.tech/t/p/w342/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Dune - Parte tre",
-      "url": "/1170608-dune-parte-tre-streaming",
-      "thumb": "https://img.altadefinizione-01.tech/t/p/w342/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Hunger Games - L'alba sulla mietitura",
-      "url": "/1300968-hunger-games-l-alba-sulla-mietitura-streaming",
-      "thumb": "https://img.altadefinizione-01.tech/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-      "year": "2026"
-     }
-    ],
-    "perse": [
-     "duration",
-     "episode",
-     "genre",
-     "plot",
-     "quality",
-     "rating"
-    ]
-   }
-  ],
-  "rigenerabile": true
+  "correzione": false,
+  "host": "https://altadefinizione-01.ws"
  },
  {
   "canale": "altadefinizioneclick",
-  "stato": "OK",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://altadefinizionex.press (in channels.json c'e https://altadefinizionex.ink)",
-   "OK: peliculas /film/ | 30 risultati",
-   "OK: peliculas /serie-tv/ | 30 risultati"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://altadefinizionex.ink)"
   ],
   "correzione": false,
-  "host": "https://altadefinizionex.ink",
-  "nuovo_host": "https://altadefinizionex.press"
+  "host": "https://altadefinizionex.ink"
  },
  {
   "canale": "altadefinizionecommunity",
@@ -217,117 +157,29 @@
  },
  {
   "canale": "cineblog001",
-  "stato": "ROTTO",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://cine-blog01.my (in channels.json c'e https://cine-blog01.one)",
-   "ROTTO: peliculas /film/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_film.html",
-   "  regex proposta: 48 titoli su 48 card",
-   "  non applicata al file: regex dinamica",
-   "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_serie_tv.html",
-   "  regex proposta: 47 titoli su 46 card",
-   "  non applicata al file: regex dinamica",
-   "ROTTO: peliculas /sub-ita/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/cineblog001/pagina_peliculas_sub_ita.html",
-   "  regex proposta: 17 titoli su 24 card",
-   "  non applicata al file: regex dinamica"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://cine-blog01.one)"
   ],
   "correzione": false,
-  "host": "https://cine-blog01.one",
-  "nuovo_host": "https://cine-blog01.my",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/film/",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
-    "esempi": [
-     {
-      "title": "Il gatto col cappello",
-      "url": "/cb01-streaming/1117898-il-gatto-col-cappello",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Su e giù per Beverly Hills",
-      "url": "/cb01-streaming/9941-su-e-giu-per-beverly-hills",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
-      "year": "1986"
-     },
-     {
-      "title": "Un'altra notte violenta e silenziosa",
-      "url": "/cb01-streaming/1078446-un-altra-notte-violenta-e-silenziosa",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
-      "year": "2026"
-     }
-    ],
-    "perse": []
-   },
-   {
-    "funzione": "peliculas",
-    "pagina": "/serie-tv/",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
-    "esempi": [
-     {
-      "title": "Alessandro Borghese - 4 Ristoranti",
-      "url": "/cb01-streaming/96171-alessandro-borghese-4-ristoranti",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/ysiBG6R8e1ahrVFAm95OrQ1wkVB.jpg"
-     },
-     {
-      "title": "Dragon Ball Super: Beerus",
-      "url": "/cb01-streaming/312359-dragon-ball-super-beerus",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
-     },
-     {
-      "title": "Demons' Crest",
-      "url": "/cb01-streaming/328010-demons-crest",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg"
-     }
-    ],
-    "perse": []
-   },
-   {
-    "funzione": "peliculas",
-    "pagina": "/sub-ita/",
-    "patron": "<a(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
-    "esempi": [
-     {
-      "title": "CineBlog01",
-      "url": "/",
-      "thumb": "/brand/cineblog01/logo.png"
-     },
-     {
-      "title": "Hunger Games - L'alba sulla mietitura",
-      "url": "/cb01-streaming/1300968-hunger-games-l-alba-sulla-mietitura",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg"
-     },
-     {
-      "title": "Spider-Man: Brand New Day",
-      "url": "/cb01-streaming/969681-spider-man-brand-new-day",
-      "thumb": "https://img.cine-blog01.my/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg"
-     }
-    ],
-    "perse": []
-   }
-  ]
+  "host": "https://cine-blog01.one"
  },
  {
   "canale": "cineblog01",
-  "stato": "TEMPO SCADUTO",
-  "host": "https://cb01official.uno",
-  "correzione": false,
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "il controllo di questo canale ha superato 600 secondi (sito lento o pagina enorme)"
-  ]
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://cb01official.uno)"
+  ],
+  "correzione": false,
+  "host": "https://cb01official.uno"
  },
  {
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5654 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5674 byte): non e un cambio di struttura",
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
    "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
   ],
   "correzione": false,
@@ -434,21 +286,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
-      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
-      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
+      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
+      "title": "A Will Eternal Final Season",
       "lang": null
      },
      {
-      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
-      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "lang": null
+      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
+      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
+      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
+      "lang": "ITA"
      },
      {
-      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
-      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
-      "title": "Star Detective Pretty Cure!",
+      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      }
     ],
@@ -463,21 +315,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
-      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
-      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
+      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
+      "title": "A Will Eternal Final Season",
       "lang": null
      },
      {
-      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
-      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "lang": null
+      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
+      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
+      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
+      "lang": "ITA"
      },
      {
-      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
-      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
-      "title": "Star Detective Pretty Cure!",
+      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      }
     ],
@@ -492,21 +344,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
-      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
-      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
+      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
+      "title": "A Will Eternal Final Season",
       "lang": null
      },
      {
-      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
-      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "lang": null
+      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
+      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
+      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
+      "lang": "ITA"
      },
      {
-      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
-      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
-      "title": "Star Detective Pretty Cure!",
+      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      }
     ],
@@ -521,21 +373,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im/DdAPZ2Rzbh",
-      "thumb": "https://img.animeworld.ac/locandine/UC3Im.jpg",
-      "title": "So What&#x27;s Wrong with Getting Reborn as a Goblin?",
+      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
+      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
+      "title": "A Will Eternal Final Season",
       "lang": null
      },
      {
-      "url": "/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB/GVrwPWHDeg",
-      "thumb": "https://img.animeworld.ac/locandine/AGegB.png?0",
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "lang": null
+      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
+      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
+      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
+      "lang": "ITA"
      },
      {
-      "url": "/play/star-detective-precure.quYaR/I1c00V5Gvl",
-      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
-      "title": "Star Detective Pretty Cure!",
+      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
+      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
+      "title": "Psyren",
       "lang": null
      }
     ],
@@ -552,7 +404,7 @@
   "dettagli": [
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 90 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
@@ -561,25 +413,12 @@
  },
  {
   "canale": "eurostreaming_actor",
-  "stato": "CORRETTO IN PARTE",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)",
-   "ROTTO: peliculas /animazione/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_animazione.html",
-   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
-   "ROTTO: peliculas /aggiornamento-episodi/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/eurostreaming_actor/pagina_peliculas_aggiornamento_episodi.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /aggiornamento-episodi/",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/eurostreaming_actor: 1 pagine su 2 ora trovano titoli",
-   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.bid)"
   ],
-  "correzione": true,
-  "host": "https://guardaseriex.bid",
-  "nuovo_host": "https://guardaseriex.my",
-  "rigenerabile": true
+  "correzione": false,
+  "host": "https://guardaseriex.bid"
  },
  {
   "canale": "filmpertutti",
@@ -601,21 +440,12 @@
  },
  {
   "canale": "guardaseriecam",
-  "stato": "CORRETTO",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.bid)",
-   "ROTTO: peliculas /serietv-streaming | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/guardaseriecam/pagina_peliculas_serietv_streaming.html",
-   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/guardaseriecam: 1 pagine su 1 ora trovano titoli"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.bid)"
   ],
-  "correzione": true,
-  "host": "https://guardaseriex.bid",
-  "nuovo_host": "https://guardaseriex.my",
-  "rigenerabile": true
+  "correzione": false,
+  "host": "https://guardaseriex.bid"
  },
  {
   "canale": "guardaserieclick",
@@ -628,22 +458,12 @@
  },
  {
   "canale": "guardaserieicu",
-  "stato": "CORRETTO",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "indirizzo scritto nel canale: https://guardaseriex.cyou",
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://guardaseriex.my (in channels.json c'e https://guardaseriex.cyou)",
-   "ROTTO: peliculas /serietv-streaming/page/1/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/guardaserieicu/pagina_peliculas_serietv_streaming_page_1.html",
-   "  dati incorporati nella pagina: 60 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (60 card) e peggiore: scelgo i dati incorporati",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/guardaserieicu: 1 pagine su 1 ora trovano titoli"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://guardaseriex.cyou)"
   ],
-  "correzione": true,
-  "host": "https://guardaseriex.cyou",
-  "nuovo_host": "https://guardaseriex.my",
-  "rigenerabile": true
+  "correzione": false,
+  "host": "https://guardaseriex.cyou"
  },
  {
   "canale": "hd4me",
@@ -674,25 +494,12 @@
  },
  {
   "canale": "ilgeniodellostreaming_cam",
-  "stato": "CORRETTO IN PARTE",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://il-geniodellostreaming.bid (in channels.json c'e https://il-geniodellostreaming.one)",
-   "ROTTO: peliculas /catalog/all | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_catalog_all.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /catalog/all",
-   "ROTTO: peliculas /serie-tv/ | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/ilgeniodellostreaming_cam/pagina_peliculas_serie_tv.html",
-   "  dati incorporati nella pagina: 48 elementi (campi: titolo, link, immagine)",
-   "  la regex sul codice html (47 card) e peggiore: scelgo i dati incorporati",
-   "  peliculas: riscritta dai dati incorporati",
-   "file corretto scritto in rapporti/correzioni/ilgeniodellostreaming_cam: 1 pagine su 2 ora trovano titoli",
-   "attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://il-geniodellostreaming.one)"
   ],
-  "correzione": true,
-  "host": "https://il-geniodellostreaming.one",
-  "nuovo_host": "https://il-geniodellostreaming.bid",
-  "rigenerabile": true
+  "correzione": false,
+  "host": "https://il-geniodellostreaming.one"
  },
  {
   "canale": "italiafilm",
@@ -843,7 +650,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27767 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27530 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -863,7 +670,7 @@
    "OK: serie di esempio /it/titles/66818-frisco-king | 1 stagioni, 2 episodi nella prima"
   ],
   "correzione": false,
-  "host": "https://streamingcommunityz.here"
+  "host": "https://streamingcommunityz.gratis"
  },
  {
   "canale": "streamingita",
@@ -883,78 +690,12 @@
  },
  {
   "canale": "tantifilm",
-  "stato": "ROTTO",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "il sito reindirizza a un altro indirizzo: https://tanti-film.tech (in channels.json c'e https://tanti-film.blog)",
-   "ROTTO: peliculas /film | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_film.html",
-   "  regex proposta: 165 titoli su 164 card | gruppi persi: quality",
-   "  non applicata al file: la funzione ha piu varianti di regex",
-   "ROTTO: peliculas /serie-tv/ | patronBlock non trova nessun blocco",
-   "  campione della pagina salvato in rapporti/correzioni/tantifilm/pagina_peliculas_serie_tv.html",
-   "  regex proposta: 163 titoli su 163 card | gruppi persi: quality, year",
-   "  non applicata al file: la funzione ha piu varianti di regex"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://tanti-film.blog)"
   ],
   "correzione": false,
-  "host": "https://tanti-film.blog",
-  "nuovo_host": "https://tanti-film.tech",
-  "proposte": [
-   {
-    "funzione": "peliculas",
-    "pagina": "/film",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!</a>).)*?<div(?=[^>]*class=\"(?:[^\"]*\\s)?cv\\-m(?:\\s[^\"]*)?\")[^>]*>\\s*\\(?(?P<year>[0-9]{4})\\)?",
-    "esempi": [
-     {
-      "title": "Il gatto col cappello",
-      "url": "/guarda/1117898-il-gatto-col-cappello-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Un'altra notte violenta e silenziosa",
-      "url": "/guarda/1078446-un-altra-notte-violenta-e-silenziosa-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
-      "year": "2026"
-     },
-     {
-      "title": "Su e giù per Beverly Hills",
-      "url": "/guarda/9941-su-e-giu-per-beverly-hills-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/hzGmf8NSa9kyhxwKT3cQ5QgvYyt.jpg",
-      "year": "1986"
-     }
-    ],
-    "perse": [
-     "quality"
-    ]
-   },
-   {
-    "funzione": "peliculas",
-    "pagina": "/serie-tv/",
-    "patron": "<a(?=[^>]*class=\"(?:[^\"]*\\s)?cv(?:\\s[^\"]*)?\")(?=[^>]*?title=\"(?P<title>[^\"]+)\")[^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!</a>).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"",
-    "esempi": [
-     {
-      "title": "Dragon Ball Super: Beerus",
-      "url": "/guarda/312359-dragon-ball-super-beerus-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg"
-     },
-     {
-      "title": "I sette cavalieri del regno di Marronnier",
-      "url": "/guarda/324326-i-sette-cavalieri-del-regno-di-marronnier-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/u0IhOoV8JwRliyEd7cdVxXYsAyy.jpg"
-     },
-     {
-      "title": "Alessandro Borghese - 4 Ristoranti",
-      "url": "/guarda/96171-alessandro-borghese-4-ristoranti-streaming",
-      "thumb": "https://img.tanti-film.tech/t/p/w342/ysiBG6R8e1ahrVFAm95OrQ1wkVB.jpg"
-     }
-    ],
-    "perse": [
-     "quality",
-     "year"
-    ]
-   }
-  ]
+  "host": "https://tanti-film.blog"
  },
  {
   "canale": "thepiratebay",
@@ -969,14 +710,9 @@
  },
  {
   "canale": "toonitalia",
-  "stato": "OK",
+  "stato": "CLOUDFLARE",
   "dettagli": [
-   "sito protetto da Cloudflare: pagine scaricate con FlareSolverr",
-   "OK: peliculas /category/anime | 400 risultati",
-   "OK: peliculas /anime-ita | 2786 risultati",
-   "attenzione: peliculas /anime-ita, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
-   "OK: peliculas /contatti | 824 risultati",
-   "attenzione: peliculas /contatti, patronNext non trova la pagina successiva (puo essere l'ultima pagina)"
+   "FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://toonitalia.xyz)"
   ],
   "correzione": false,
   "host": "https://toonitalia.xyz"
