@@ -10,10 +10,12 @@
  },
  {
   "canale": "accuradio",
-  "stato": "OK",
+  "stato": "ROTTO",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "OK: peliculas / | 48 risultati"
+   "ROTTO: peliculas / | patron non trova titoli",
+   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
+   "  nessuna regex sostitutiva trovata automaticamente in /"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -110,7 +112,7 @@
   "dettagli": [
    "OK: peliculas /filter?sort= | 40 risultati",
    "OK: peliculas /ongoing | 40 risultati",
-   "OK: peliculas /updated | 78 risultati",
+   "OK: peliculas /updated | 79 risultati",
    "OK: peliculas /newest | 40 risultati"
   ],
   "correzione": false,
@@ -177,10 +179,10 @@
   "canale": "cinemalibero",
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
-   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5642 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5650 byte): non e un cambio di struttura",
-   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5670 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5663 byte): non e un cambio di struttura"
+   "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5638 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5646 byte): non e un cambio di struttura",
+   "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5666 byte): non e un cambio di struttura",
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 1 link, 5655 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -286,21 +288,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
-      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
-      "title": "A Will Eternal Final Season",
+      "url": "/play/im-dating-a-dark-summoner.K9Q3D/QMmAD5ECU7",
+      "thumb": "https://img.animeworld.ac/locandine/K9Q3D.jpg",
+      "title": "I&#x27;m Dating a Dark Summoner",
       "lang": null
      },
      {
-      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
-      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
-      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
-      "lang": "ITA"
+      "url": "/play/magical-girl-raising-project-restart.aT5Oj/ptO8rNUB5f",
+      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
+      "title": "Magical Girl Raising Project: Restart",
+      "lang": null
      },
      {
-      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
-      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
-      "title": "Psyren",
+      "url": "/play/battle-spirits-re-zekkai-no-kuu.G1u8d/iRdeTVG2SB",
+      "thumb": "https://img.animeworld.ac/locandine/G1u8d.png",
+      "title": "Battle Spirits [Re] Zekkai No Ku",
       "lang": null
      }
     ],
@@ -315,21 +317,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
-      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
-      "title": "A Will Eternal Final Season",
+      "url": "/play/im-dating-a-dark-summoner.K9Q3D/QMmAD5ECU7",
+      "thumb": "https://img.animeworld.ac/locandine/K9Q3D.jpg",
+      "title": "I&#x27;m Dating a Dark Summoner",
       "lang": null
      },
      {
-      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
-      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
-      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
-      "lang": "ITA"
+      "url": "/play/magical-girl-raising-project-restart.aT5Oj/ptO8rNUB5f",
+      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
+      "title": "Magical Girl Raising Project: Restart",
+      "lang": null
      },
      {
-      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
-      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
-      "title": "Psyren",
+      "url": "/play/battle-spirits-re-zekkai-no-kuu.G1u8d/iRdeTVG2SB",
+      "thumb": "https://img.animeworld.ac/locandine/G1u8d.png",
+      "title": "Battle Spirits [Re] Zekkai No Ku",
       "lang": null
      }
     ],
@@ -344,21 +346,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
-      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
-      "title": "A Will Eternal Final Season",
+      "url": "/play/im-dating-a-dark-summoner.K9Q3D/QMmAD5ECU7",
+      "thumb": "https://img.animeworld.ac/locandine/K9Q3D.jpg",
+      "title": "I&#x27;m Dating a Dark Summoner",
       "lang": null
      },
      {
-      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
-      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
-      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
-      "lang": "ITA"
+      "url": "/play/magical-girl-raising-project-restart.aT5Oj/ptO8rNUB5f",
+      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
+      "title": "Magical Girl Raising Project: Restart",
+      "lang": null
      },
      {
-      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
-      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
-      "title": "Psyren",
+      "url": "/play/battle-spirits-re-zekkai-no-kuu.G1u8d/iRdeTVG2SB",
+      "thumb": "https://img.animeworld.ac/locandine/G1u8d.png",
+      "title": "Battle Spirits [Re] Zekkai No Ku",
       "lang": null
      }
     ],
@@ -373,21 +375,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/a-will-eternal-final-season.deFIJ/JQht0A8PJI",
-      "thumb": "https://img.animeworld.ac/locandine/deFIJ.jpg",
-      "title": "A Will Eternal Final Season",
+      "url": "/play/im-dating-a-dark-summoner.K9Q3D/QMmAD5ECU7",
+      "thumb": "https://img.animeworld.ac/locandine/K9Q3D.jpg",
+      "title": "I&#x27;m Dating a Dark Summoner",
       "lang": null
      },
      {
-      "url": "/play/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni-ita.LbMtB/0uTx7t",
-      "thumb": "https://img.animeworld.ac/locandine/2lJmq.jpg",
-      "title": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
-      "lang": "ITA"
+      "url": "/play/magical-girl-raising-project-restart.aT5Oj/ptO8rNUB5f",
+      "thumb": "https://img.animeworld.ac/locandine/aT5Oj.png",
+      "title": "Magical Girl Raising Project: Restart",
+      "lang": null
      },
      {
-      "url": "/play/psyren.3pGZY/9ZyIiabTdJ",
-      "thumb": "https://img.animeworld.ac/locandine/3pGZY.jpg",
-      "title": "Psyren",
+      "url": "/play/battle-spirits-re-zekkai-no-kuu.G1u8d/iRdeTVG2SB",
+      "thumb": "https://img.animeworld.ac/locandine/G1u8d.png",
+      "title": "Battle Spirits [Re] Zekkai No Ku",
       "lang": null
      }
     ],
@@ -650,7 +652,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27530 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27680 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
