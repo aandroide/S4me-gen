@@ -26,7 +26,7 @@ Sito:  | verdetto: ARRIVA AL VIDEO
 
 ### raiplay
 Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
-- server directo: VIDEO OK m3u8 206
+- server directo: VIDEO OK 206 video/mp4
 
 ### streamingcommunity
 Sito: https://streamingcommunityz.gratis | verdetto: ARRIVA AL VIDEO
@@ -56,7 +56,10 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
+Sito:  | verdetto: SI FERMA A: lista "Most Popular "
+- passo "lista "Most Popular "": VUOTO 
+- passo "lista "One Song Radio: "This Christmas" —  As m"": VUOTO 
+- passo "lista "Channel of the Day: "Smooth Pumpkin Spic"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -138,16 +141,14 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 1 "
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/5i0r2mmwafa0 
-- passo "findvideos su "1x01 - Boss per un giorno "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/lzm3mr30ste1 
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/j9cx20k3 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Lazzaro, vieni fuori! "
+- passo "findvideos su "1x01 - Lazzaro, vieni fuori! "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og 
+- passo "findvideos su "1x01 - Boss per un giorno "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/jfvdo0yc 
+- passo "findvideos su "1x01 - Lazzaro, vieni fuori! "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og 
 
 ### eurostreaming_actor
-Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Serie TV"
-- passo "lista "• Serie TV"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
-- passo "lista "• Anime"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
-- passo "lista "• Aggiornamenti"": ERRORE nels/eurostreaming_actor.py", line 317, in peliculas     h = httptools.downloadpage(item.url).data         ^^^^^^^^^ NameError: name 'httptools' is not defined 
+Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
+- passo "lista "• Aggiornamenti"": VUOTO 
 
 ### filmpertutti
 Sito: https://filmpertuttiiii.nuovo.live | verdetto: SI FERMA A: lista "• Film"
@@ -210,10 +211,10 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 - passo "lista "•• Top 10"": ERRORE kh/addon/core/support.py", line 614, in wrapper     raise WebErrorException(urlparse.urlparse(item.url)[1], item.channel) platformcode.logger.WebErrorException 
 
 ### justwatch
-Sito: https://www.justwatch.com | verdetto: SI FERMA A: lista "• Film"
-- passo "lista "• Film"": ERRORE 96, in peliculas     res = gql(query, variables)           ^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
-- passo "lista "•• Popolari"": ERRORE 96, in peliculas     res = gql(query, variables)           ^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
-- passo "lista "•• Di tendenza"": ERRORE 96, in peliculas     res = gql(query, variables)           ^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Balle spaziali"
+- passo "findvideos su "Balle spaziali"": VUOTO 
+- passo "findvideos su "Balle spaziali"": VUOTO 
+- passo "findvideos su "Official Secrets - Segreto di stato"": VUOTO 
 
 ### lordchannel
 Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
@@ -224,8 +225,8 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Il cavaliere oscuro - Il ritorno"
 - passo "findvideos su "Il cavaliere oscuro - Il ritorno"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Flight"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Il primo Natale"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Al cuore si comanda"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+- passo "findvideos su "Il treno dei bambini"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "

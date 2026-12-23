@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 126
+   "voci": 128
   },
   {
    "passo": "findvideos su \"Il cavaliere oscuro - Il ritorno\"",
@@ -23,9 +23,9 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Flight\"",
+   "passo": "findvideos su \"Al cuore si comanda\"",
    "esito": "ERRORE",
-   "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
+   "errore": "enti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'mediaSelector'\n"
   },
   {
    "passo": "lista \"•• Film più visti del giorno\"",
@@ -33,7 +33,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Il primo Natale\"",
+   "passo": "findvideos su \"Il treno dei bambini\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   }
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 51
+   "titoli": 46
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -178,7 +178,7 @@
      "titoli": 7
     },
     {
-     "voce": "Tutto per la mia famiglia 2",
+     "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
@@ -207,7 +207,7 @@
      "voce": "Captain Tsubasa",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 50
+     "titoli": 52
     },
     {
      "voce": "One Piece 18",
@@ -227,7 +227,7 @@
      "voce": "I Simpson",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 1
+     "titoli": 4
     },
     {
      "voce": "Il Gattopardo",
@@ -236,10 +236,10 @@
      "titoli": 2
     },
     {
-     "voce": "C.S.I. Scena del crimine 12",
+     "voce": "NCIS: Los Angeles 8",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 10
     }
    ]
   },
@@ -249,12 +249,6 @@
    "esito": "SOTTOMENU",
    "sottovoci": 20,
    "figli": [
-    {
-     "voce": "Tutto per la mia famiglia 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
     {
      "voce": "Love For Rent",
      "azione": "epmenu",
@@ -266,6 +260,12 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
+    },
+    {
+     "voce": "Love is in the air",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 7
     }
    ]
   },
@@ -302,12 +302,6 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "La ruota della fortuna 2025/2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 5
-    },
-    {
      "voce": "OK, il prezzo è giusto!",
      "azione": "epmenu",
      "esito": "OK",
@@ -318,6 +312,12 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 10
+    },
+    {
+     "voce": "Verità nascoste",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     }
    ]
   },
@@ -327,6 +327,12 @@
    "esito": "SOTTOMENU",
    "sottovoci": 100,
    "figli": [
+    {
+     "voce": "Amici 26",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
+    },
     {
      "voce": "Club dell'1% - La risposta è sotto i vostri occhi",
      "azione": "epmenu",
@@ -338,12 +344,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 2
-    },
-    {
-     "voce": "Amici 26",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
     }
    ]
   },
@@ -369,10 +369,10 @@
      "titoli": 10
     },
     {
-     "voce": "Orizzonti Pokémon",
+     "voce": "Looney Tunes Cartoons",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 5
     }
    ]
   },
@@ -380,7 +380,7 @@
    "voce": "•• Kids Cartoonito",
    "azione": "peliculas",
    "esito": "SOTTOMENU",
-   "sottovoci": 17,
+   "sottovoci": 16,
    "figli": [
     {
      "voce": "Simone",
@@ -389,16 +389,16 @@
      "titoli": 30
     },
     {
+     "voce": "Hey Duggee",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
+    },
+    {
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 5
-    },
-    {
-     "voce": "Hey Duggee",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 8
     }
    ]
   },
@@ -421,10 +421,10 @@
      "titoli": 52
     },
     {
-     "voce": "I pinguini di Madagascar",
+     "voce": "Evelyn e la magia di un sogno d'amore",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 2
+     "titoli": 39
     }
    ]
   },
@@ -447,19 +447,19 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Enigmi alieni 5",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
      "voce": "Lo sapevi che? 2024",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 25
     },
     {
-     "voce": "Al confine della realtà - I casi italiani",
+     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 18
+    },
+    {
+     "voce": "Enigmi alieni 5",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 3

@@ -13,14 +13,14 @@
    "voci": 19
   },
   {
-   "passo": "episodios su \"Von Fock\"",
+   "passo": "episodios su \"Nocturne\"",
    "esito": "OK",
-   "voci": 5
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"1x01 - Episodio 1 \"",
+   "passo": "findvideos su \"1x01 - Lazzaro, vieni fuori! \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/5i0r2mmwafa0\n"
+   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/5u3j18og\n"
   },
   {
    "passo": "lista \"• Anime\"",
@@ -35,7 +35,7 @@
   {
    "passo": "findvideos su \"1x01 - Boss per un giorno \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/lzm3mr30ste1\n"
+   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/jfvdo0yc\n"
   },
   {
    "passo": "lista \"• Aggiornamenti\"",
@@ -43,14 +43,14 @@
    "voci": 21
   },
   {
-   "passo": "episodios su \"1x01 - Von Fock - Episodio 1 , 1x04 Epis\"",
+   "passo": "episodios su \"1x10 - Nocturne - Niente buone azioni\"",
    "esito": "OK",
-   "voci": 5
+   "voci": 21
   },
   {
-   "passo": "findvideos su \"1x01 - Episodio 1 \"",
+   "passo": "findvideos su \"1x01 - Lazzaro, vieni fuori! \"",
    "esito": "ERRORE",
-   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/j9cx20k3\n"
+   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/5u3j18og\n"
   }
  ],
  "video": [],
@@ -87,86 +87,73 @@
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "VUOTA",
-   "pagine": [
-    {
-     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?s=avatar",
-     "status": 403,
-     "byte": 5706,
-     "titolo_pagina": "Just a moment..."
-    },
-    {
-     "url": "https://eurostream.buzz/?s=avatar",
-     "status": 403,
-     "byte": 5706,
-     "titolo_pagina": "Just a moment..."
-    }
-   ]
+   "esito": "OK",
+   "titoli": 11
   }
  ],
- "sezioni_riepilogo": "4 ok su 5",
+ "sezioni_riepilogo": "5 ok su 5",
  "rete": [
   {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 44292,
+   "byte": 44160,
    "secondi": 0.8,
    "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://eurostream.buzz/von-fock/",
+   "url": "https://eurostream.buzz/nocturne/",
    "status": 200,
-   "byte": 34410,
-   "secondi": 0.5,
-   "titolo_pagina": "Von Fock streaming Serie TV - euroStreaming",
+   "byte": 37784,
+   "secondi": 0.4,
+   "titolo_pagina": "Nocturne streaming Serie TV - euroStreaming",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/hw0do8mrk1ve",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/snedgwwo5cz8",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.3,
+   "secondi": 0.4,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://uprot.net/msf/hw0do8mrk1ve",
+   "url": "https://uprot.net/msf/snedgwwo5cz8",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.4,
+   "secondi": 0.5,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/5i0r2mmwafa0",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/mix/5u3j18og",
    "status": 403,
-   "byte": 5649,
-   "secondi": 0.3,
+   "byte": 5629,
+   "secondi": 0.4,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://clicka.cc/delta/5i0r2mmwafa0",
+   "url": "https://clicka.cc/mix/5u3j18og",
    "status": 403,
-   "byte": 5649,
-   "secondi": 0.4,
+   "byte": 5629,
+   "secondi": 0.5,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/mix/j9cx20k3",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/delta/vp11pv4r621q",
    "status": 403,
-   "byte": 5624,
-   "secondi": 0.5,
+   "byte": 5654,
+   "secondi": 0.3,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://clicka.cc/mix/j9cx20k3",
+   "url": "https://clicka.cc/delta/vp11pv4r621q",
    "status": 403,
-   "byte": 5624,
-   "secondi": 0.6,
+   "byte": 5654,
+   "secondi": 0.5,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/08.html"
   },
@@ -182,155 +169,155 @@
    "url": "https://eurostream.buzz/living-the-dream/",
    "status": 200,
    "byte": 36008,
-   "secondi": 0.6,
+   "secondi": 0.5,
    "titolo_pagina": "Living the Dream streaming Serie TV - euroStreaming",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/delta/lzm3mr30ste1",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/mix/jfvdo0yc",
    "status": 403,
-   "byte": 5649,
-   "secondi": 0.2,
+   "byte": 5628,
+   "secondi": 0.3,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://clicka.cc/delta/lzm3mr30ste1",
+   "url": "https://clicka.cc/mix/jfvdo0yc",
    "status": 403,
-   "byte": 5649,
+   "byte": 5628,
    "secondi": 0.3,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/12.html"
   },
   {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/delta/lzm3mr30ste1",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/13.html"
+  },
+  {
+   "url": "https://clicka.cc/delta/lzm3mr30ste1",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/14.html"
+  },
+  {
    "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/01e0g6tb7pga",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.3,
+   "secondi": 0.6,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
-   "file": "pagine/13.html"
+   "file": "pagine/15.html"
   },
   {
    "url": "https://uprot.net/msf/01e0g6tb7pga",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.4,
-   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
-   "file": "pagine/14.html"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/mix/jfvdo0yc",
-   "status": 403,
-   "byte": 5625,
-   "secondi": 0.5,
-   "titolo_pagina": "Just a moment...",
-   "file": "pagine/15.html"
-  },
-  {
-   "url": "https://clicka.cc/mix/jfvdo0yc",
-   "status": 403,
-   "byte": 5625,
-   "secondi": 0.6,
-   "titolo_pagina": "Just a moment..."
+   "secondi": 0.7,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
   },
   {
    "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
    "status": 200,
-   "byte": 48078,
-   "secondi": 0.6,
+   "byte": 48263,
+   "secondi": 0.8,
    "titolo_pagina": "Aggiornamento Episodi - euroStreaming"
   },
   {
-   "url": "https://eurostream.buzz/von-fock/",
+   "url": "https://eurostream.buzz/nocturne/",
    "status": 200,
-   "byte": 34410,
+   "byte": 37784,
    "secondi": 0.5,
-   "titolo_pagina": "Von Fock streaming Serie TV - euroStreaming"
+   "titolo_pagina": "Nocturne streaming Serie TV - euroStreaming"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/msf/hw0do8mrk1ve",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/mix/5u3j18og",
+   "status": 403,
+   "byte": 5629,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://clicka.cc/mix/5u3j18og",
+   "status": 403,
+   "byte": 5629,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/snedgwwo5cz8",
    "status": 403,
    "byte": 6521,
    "secondi": 0.3,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
   },
   {
-   "url": "https://uprot.net/msf/hw0do8mrk1ve",
+   "url": "https://uprot.net/msf/snedgwwo5cz8",
    "status": 403,
    "byte": 6521,
    "secondi": 0.3,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/mix/j9cx20k3",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/delta/vp11pv4r621q",
    "status": 403,
-   "byte": 5622,
-   "secondi": 0.3,
-   "titolo_pagina": "Just a moment..."
-  },
-  {
-   "url": "https://clicka.cc/mix/j9cx20k3",
-   "status": 403,
-   "byte": 5622,
-   "secondi": 0.3,
-   "titolo_pagina": "Just a moment..."
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/5i0r2mmwafa0",
-   "status": 403,
-   "byte": 5649,
+   "byte": 5653,
    "secondi": 0.4,
    "titolo_pagina": "Just a moment..."
   },
   {
-   "url": "https://clicka.cc/delta/5i0r2mmwafa0",
+   "url": "https://clicka.cc/delta/vp11pv4r621q",
    "status": 403,
-   "byte": 5649,
+   "byte": 5653,
    "secondi": 0.4,
    "titolo_pagina": "Just a moment..."
   },
   {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 44292,
-   "secondi": 0.6,
+   "byte": 44160,
+   "secondi": 0.8,
    "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming"
   },
   {
    "url": "https://eurostream.buzz/category/anime-cartoni-animati/",
    "status": 200,
    "byte": 45104,
-   "secondi": 0.3,
+   "secondi": 0.6,
    "titolo_pagina": "Anime / Cartoni Archives - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
    "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
    "status": 200,
-   "byte": 48078,
-   "secondi": 0.8,
+   "byte": 48263,
+   "secondi": 0.6,
    "titolo_pagina": "Aggiornamento Episodi - euroStreaming"
   },
   {
    "url": "https://eurostream.buzz/category/serie-tv-archive/",
    "status": 200,
-   "byte": 43481,
+   "byte": 43791,
    "secondi": 0.6,
    "titolo_pagina": "SERIE TV ARCHIVIO Archives - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?s=avatar",
-   "status": 403,
-   "byte": 5706,
-   "secondi": 0.7,
-   "titolo_pagina": "Just a moment..."
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
+   "status": 200,
+   "byte": 44463,
+   "secondi": 1.4,
+   "titolo_pagina": "Hai cercato avatar - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
    "url": "https://eurostream.buzz/?s=avatar",
-   "status": 403,
-   "byte": 5706,
-   "secondi": 0.7,
-   "titolo_pagina": "Just a moment..."
+   "status": 200,
+   "byte": 44463,
+   "secondi": 1.4,
+   "titolo_pagina": "Hai cercato avatar - euroStreaming :: Serie TV e Film in Streaming"
   }
  ],
- "verdetto": "SI FERMA A: findvideos su \"1x01 - Episodio 1 \""
+ "verdetto": "SI FERMA A: findvideos su \"1x01 - Lazzaro, vieni fuori! \""
 }

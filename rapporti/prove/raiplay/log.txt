@@ -31,9 +31,9 @@ Canale raiplay | indirizzo https://www.raiplay.it
       findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
    -> 1 voci
-      play | A caccia del vedovo d'oro | https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-== risoluzione directo https://rai-vod9.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-   -> VIDEO OK m3u8 206 
+      play | A caccia del vedovo d'oro | https://download-rai-it.akamaized.net/video_no_available.mp4
+== risoluzione directo https://download-rai-it.akamaized.net/video_no_available.mp4
+   -> VIDEO OK 206 video/mp4 
 == voci dichiarate in mainlist (13)
     top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])
     top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])
@@ -50,20 +50,20 @@ Canale raiplay | indirizzo https://www.raiplay.it
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> OK 19 
+   SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Rai 2 -> OK 11 
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str13 23 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> OK 30 
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 12 
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str12 22 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str11 21 str32 -> SOTTOMENU SENZA TITOLI  
-   SEZIONE Rai 1 -> ERRORE MissingSchema
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str17 20 str32 -> SOTTOMENU SENZA TITOLI  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 24 
+   SEZIONE Novità -> OK 25 
    SEZIONE Da non perdere -> OK 22 
    SEZIONE Il mito Marilyn  - I grandi successi -> OK 10 
    SEZIONE Film -> SOTTOMENU  
@@ -79,12 +79,12 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 23 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 26 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 39 
-   SEZIONE Popcorn & Slitte -> OK 47 
+   SEZIONE I regali di RaiPlay Bambini -> OK 41 
+   SEZIONE Popcorn & Slitte -> OK 45 
    SEZIONE I Cult dei Bambini -> OK 23 
    SEZIONE Bambini -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 38 
@@ -93,7 +93,7 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Teen -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 33 
    SEZIONE Natale in casa De Filippo -> OK 25 
-   SEZIONE Note di Natale -> OK 13 
+   SEZIONE Note di Natale -> OK 14 
    SEZIONE Musica e Teatro -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 24 
    SEZIONE BiblioTeche -> OK 24 
@@ -103,15 +103,10 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Generi -> SOTTOMENU SENZA TITOLI  
    SEZIONE Teche Rai -> SOTTOMENU  
    SEZIONE Learning -> ERRORE JSONDecodeError
-   SEZIONE L'offerta -> OK 46 
+   SEZIONE L'offerta -> OK 49 
    SEZIONE Rai Italy -> SOTTOMENU  
-   SEZIONE txt70741 … -> OK 8 
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: The Avatars
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: To be
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Fumbleland
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Cicatrici
-      PROBLEMA: tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream
-SEZIONI: 13 ok su 14
+   SEZIONE txt70741 … -> VUOTA  
+SEZIONI: 12 ok su 14
    SEZIONE SENZA TITOLI: Learning | ERRORE JSONDecodeError
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
 VERDETTO: ARRIVA AL VIDEO

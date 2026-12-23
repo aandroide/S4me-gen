@@ -9,18 +9,18 @@
   },
   {
    "passo": "lista \"• Serie TV\"",
-   "esito": "ERRORE",
-   "errore": "lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming_actor.py\", line 317, in peliculas\n    h = httptools.downloadpage(item.url).data\n        ^^^^^^^^^\nNameError: name 'httptools' is not defined\n"
+   "esito": "OK",
+   "voci": 1
   },
   {
    "passo": "lista \"• Anime\"",
-   "esito": "ERRORE",
-   "errore": "lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming_actor.py\", line 317, in peliculas\n    h = httptools.downloadpage(item.url).data\n        ^^^^^^^^^\nNameError: name 'httptools' is not defined\n"
+   "esito": "OK",
+   "voci": 1
   },
   {
    "passo": "lista \"• Aggiornamenti\"",
-   "esito": "ERRORE",
-   "errore": "lista \"%s\"' % re.sub(r'\\[[^\\]]*\\]', '', vm.title or '')[:40], lambda: getattr(ch, vm.action)(vm))\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming_actor.py\", line 317, in peliculas\n    h = httptools.downloadpage(item.url).data\n        ^^^^^^^^^\nNameError: name 'httptools' is not defined\n"
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
  "video": [],
@@ -32,29 +32,194 @@
   {
    "voce": "• Serie TV",
    "azione": "peliculas",
-   "esito": "ERRORE NameError",
-   "pagine": []
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
+     "status": 200,
+     "byte": 158035,
+     "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS"
+    },
+    {
+     "url": "https://guardaseriex.bid",
+     "status": 200,
+     "byte": 158035,
+     "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS"
+    }
+   ]
   },
   {
    "voce": "• Anime",
    "azione": "peliculas",
-   "esito": "ERRORE NameError",
-   "pagine": []
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/animazione/",
+     "status": 200,
+     "byte": 167439,
+     "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie"
+    },
+    {
+     "url": "https://guardaseriex.bid/animazione/",
+     "status": 200,
+     "byte": 167439,
+     "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie"
+    }
+   ]
   },
   {
    "voce": "• Aggiornamenti",
    "azione": "peliculas",
-   "esito": "ERRORE NameError",
-   "pagine": []
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/aggiornamento-episodi/",
+     "status": 404,
+     "byte": 17643,
+     "titolo_pagina": "Pagina non trovata"
+    },
+    {
+     "url": "https://guardaseriex.bid/aggiornamento-episodi/",
+     "status": 404,
+     "byte": 17643,
+     "titolo_pagina": "Pagina non trovata"
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
    "azione": "search",
    "esito": "VUOTA",
-   "pagine": []
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/index.php?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 38488,
+     "titolo_pagina": "Ricerca: avatar - Guardaserie"
+    },
+    {
+     "url": "https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search",
+     "status": 200,
+     "byte": 38488,
+     "titolo_pagina": "Ricerca: avatar - Guardaserie"
+    }
+   ]
   }
  ],
  "sezioni_riepilogo": "0 ok su 4",
- "rete": [],
- "verdetto": "SI FERMA A: lista \"• Serie TV\""
+ "rete": [
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
+   "status": 200,
+   "byte": 158035,
+   "secondi": 0.1,
+   "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS",
+   "file": "pagine/01.html"
+  },
+  {
+   "url": "https://guardaseriex.bid",
+   "status": 200,
+   "byte": 158035,
+   "secondi": 0.5,
+   "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS",
+   "file": "pagine/02.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/animazione/",
+   "status": 200,
+   "byte": 167439,
+   "secondi": 1.8,
+   "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie",
+   "file": "pagine/03.html"
+  },
+  {
+   "url": "https://guardaseriex.bid/animazione/",
+   "status": 200,
+   "byte": 167439,
+   "secondi": 1.9,
+   "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie",
+   "file": "pagine/04.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/aggiornamento-episodi/",
+   "status": 404,
+   "byte": 17643,
+   "secondi": 0.7,
+   "titolo_pagina": "Pagina non trovata",
+   "file": "pagine/05.html"
+  },
+  {
+   "url": "https://guardaseriex.bid/aggiornamento-episodi/",
+   "status": 404,
+   "byte": 17643,
+   "secondi": 0.8,
+   "titolo_pagina": "Pagina non trovata",
+   "file": "pagine/06.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
+   "status": 200,
+   "byte": 158035,
+   "secondi": 0.1,
+   "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://guardaseriex.bid",
+   "status": 200,
+   "byte": 158035,
+   "secondi": 0.2,
+   "titolo_pagina": "Guardaserie - Serie TV Streaming Complete GRATIS",
+   "file": "pagine/08.html"
+  },
+  {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/animazione/",
+   "status": 200,
+   "byte": 167439,
+   "secondi": 0.1,
+   "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie",
+   "file": "pagine/09.html"
+  },
+  {
+   "url": "https://guardaseriex.bid/animazione/",
+   "status": 200,
+   "byte": 167439,
+   "secondi": 0.2,
+   "titolo_pagina": "Serie TV d&#x27;animazione in streaming gratis | Guardaserie",
+   "file": "pagine/10.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/aggiornamento-episodi/",
+   "status": 404,
+   "byte": 17643,
+   "secondi": 0.2,
+   "titolo_pagina": "Pagina non trovata",
+   "file": "pagine/11.html"
+  },
+  {
+   "url": "https://guardaseriex.bid/aggiornamento-episodi/",
+   "status": 404,
+   "byte": 17643,
+   "secondi": 0.3,
+   "titolo_pagina": "Pagina non trovata",
+   "file": "pagine/12.html"
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/index.php?story=avatar&do=search&subaction=search",
+   "status": 200,
+   "byte": 38488,
+   "secondi": 0.7,
+   "titolo_pagina": "Ricerca: avatar - Guardaserie",
+   "file": "pagine/13.html"
+  },
+  {
+   "url": "https://guardaseriex.bid/index.php?story=avatar&do=search&subaction=search",
+   "status": 200,
+   "byte": 38488,
+   "secondi": 0.8,
+   "titolo_pagina": "Ricerca: avatar - Guardaserie",
+   "file": "pagine/14.html"
+  }
+ ],
+ "verdetto": "SI FERMA A: lista \"• Aggiornamenti\""
 }
