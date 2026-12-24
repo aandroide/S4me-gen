@@ -36,11 +36,11 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798116509~exp=1798116809~acl=",
    "tipo": "film",
-   "finale": "https://download-rai-it.akamaized.net/video_no_available.mp4",
+   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798116509~exp=1798116809~acl=",
    "esito": "VIDEO OK",
-   "dettaglio": "206 video/mp4"
+   "dettaglio": "m3u8 206"
   }
  ],
  "menu_dichiarato": [
@@ -72,6 +72,32 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str14 24 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 18
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 15
+      }
+     ]
+    },
+    {
      "voce": "str13 23 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -87,7 +113,7 @@
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 11
+       "titoli": 26
       },
       {
        "voce": "Rai 3",
@@ -118,37 +144,10 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 30
       }
      ]
-    },
-    {
-     "voce": "str11 21 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
     }
    ]
   },
@@ -162,13 +161,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 20
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 22
+     "titoli": 25
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -266,7 +265,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 21
     },
     {
      "voce": "Docu-serie Original",
@@ -298,7 +297,7 @@
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 45
+     "titoli": 46
     },
     {
      "voce": "I Cult dei Bambini",
@@ -430,17 +429,25 @@
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "VUOTA",
-   "pagine": []
+   "problemi": [
+    "tipo undefined, in Kodi appare come cartella: The Avatars",
+    "tipo undefined, in Kodi appare come cartella: To be",
+    "tipo undefined, in Kodi appare come cartella: Fumbleland",
+    "tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!",
+    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream",
+    "tipo undefined, in Kodi appare come cartella: Cicatrici"
+   ],
+   "esito": "OK",
+   "titoli": 8
   }
  ],
- "sezioni_riepilogo": "12 ok su 14",
+ "sezioni_riepilogo": "13 ok su 14",
  "rete": [
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 597,
-   "secondi": 0.4,
+   "byte": 1453,
+   "secondi": 0.7,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }

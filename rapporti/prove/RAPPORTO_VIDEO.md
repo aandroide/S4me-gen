@@ -1,6 +1,6 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 3, SI FERMA PRIMA DEL VIDEO 46, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 2, SI FERMA PRIMA DEL VIDEO 47, SENZA ESITO 2
 
 ## ARRIVA AL VIDEO (7)
 
@@ -26,13 +26,13 @@ Sito:  | verdetto: ARRIVA AL VIDEO
 
 ### raiplay
 Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
-- server directo: VIDEO OK 206 video/mp4
+- server directo: VIDEO OK m3u8 206
 
 ### streamingcommunity
 Sito: https://streamingcommunityz.gratis | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
-## SI FERMA AL SERVER O AL VIDEO (3)
+## SI FERMA AL SERVER O AL VIDEO (2)
 
 ### altadefinizioneclick
 Sito: https://altadefinizionex.ink | verdetto: SI FERMA AL SERVER O AL VIDEO: NON VERIFICABILE DA GITHUB (il server del video blocca l'IP: HTTP 403)
@@ -43,12 +43,7 @@ Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO 
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 
-### toonitalia
-Sito: https://toonitalia.xyz | verdetto: SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE
-- server uqload: SERVER NON RISOLVE 
-- server voe: SERVER NON RISOLVE 
-
-## SI FERMA PRIMA DEL VIDEO (46)
+## SI FERMA PRIMA DEL VIDEO (47)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -58,8 +53,8 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 ### accuradio
 Sito:  | verdetto: SI FERMA A: lista "Most Popular "
 - passo "lista "Most Popular "": VUOTO 
-- passo "lista "One Song Radio: "This Christmas" —  As m"": VUOTO 
-- passo "lista "Channel of the Day: "Smooth Pumpkin Spic"": VUOTO 
+- passo "lista ""Curator's Choice: Deck the Halls with D"": VUOTO 
+- passo "lista "Channel of the Day: 889 Desert Island "M"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -141,10 +136,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Lazzaro, vieni fuori! "
-- passo "findvideos su "1x01 - Lazzaro, vieni fuori! "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og 
-- passo "findvideos su "1x01 - Boss per un giorno "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/jfvdo0yc 
-- passo "findvideos su "1x01 - Lazzaro, vieni fuori! "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "2x01 - Episodio 01 "
+- passo "findvideos su "2x01 - Episodio 01 "": ERRORE     itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/tv/7za2pvey 
+- passo "episodios su "Spider-Man - L’uomo ragno (Saga"": VUOTO 
+- passo "findvideos su "1x01 - Svaligio case la vigilia di Natal"": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/3l1u6k9h448w 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
@@ -225,7 +220,7 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Il cavaliere oscuro - Il ritorno"
 - passo "findvideos su "Il cavaliere oscuro - Il ritorno"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Al cuore si comanda"": ERRORE        ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'mediaSelector' 
+- passo "findvideos su "Cose da pazzi"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Il treno dei bambini"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
@@ -274,6 +269,12 @@ Sito: https://tanti-film.blog | verdetto: SI FERMA A: lista "Generi"
 
 ### thepiratebay
 Sito:  | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
+
+### toonitalia
+Sito: https://toonitalia.xyz | verdetto: SI FERMA A: lista "Anime "
+- passo "lista "Anime "": VUOTO 
+- passo "lista "•• Anime ITA"": VUOTO 
+- passo "lista "•• Anime Sub-ITA"": VUOTO 
 
 ### tunein
 Sito:  | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre

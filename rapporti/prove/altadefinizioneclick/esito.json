@@ -13,7 +13,7 @@
    "voci": 13
   },
   {
-   "passo": "findvideos su \"Le nuove disavventure di Cliff Booth\"",
+   "passo": "findvideos su \"Zemsta\"",
    "esito": "OK",
    "voci": 2
   }
@@ -21,7 +21,7 @@
  "video": [
   {
    "server": "vidxgo",
-   "url": "https://v.vidxgo.co/36408401",
+   "url": "https://v.vidxgo.co/39384188",
    "tipo": "film",
    "nota": "il server non risponde entro 90 secondi",
    "modulo_server": true,
@@ -32,7 +32,7 @@
    },
    "api_t": [
     {
-     "referer": "https://v.vidxgo.co/36408401",
+     "referer": "https://v.vidxgo.co/39384188",
      "status": 502,
      "inizio": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502/\",\"title\":\"Error 502: Bad gateway\",\"status\":502,\"detail\":\"The origin web server returned an invalid or incomplete response to Cloudflare. This typically indicates the origin is overlo"
     },
@@ -133,92 +133,76 @@
  "sezioni_riepilogo": "5 ok su 5",
  "rete": [
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film/",
-   "status": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 468, in _make_request\n    six.raise_from(e, None)\n  File \"<string>\", line 3, in raise_from\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 463, in _make_request\n    httplib_response = conn.getresponse()\n                       ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1478, in getresponse\n    response.begin()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 343, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 304, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py\", line 720, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1264, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 802, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py\", line 552, in increment\n    raise six.reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/packages/six.py\", line 770, in reraise\n    raise value\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 716, in urlopen\n    httplib_response = self._make_request(\n                       ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 358, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='jfhofuhueshfuh.fmegvvon.workers.dev', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/tmp/kh/addon/core/httptools.py\", line 387, in downloadpage\n    req = session.get(url, allow_redirects=opt.get('follow_redirects', True),\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 362, in request\n    raise e\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 342, in request\n    self.perform_request(method, url, *args, **kwargs)\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 251, in perform_request\n    return super(CloudScraper, self).request(method, url, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='jfhofuhueshfuh.fmegvvon.workers.dev', port=443): Read timed out. (read timeout=5)\n",
-   "byte": 0,
-   "secondi": 5.1,
-   "titolo_pagina": "",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
+   "status": 200,
+   "byte": 135234,
+   "secondi": 1.2,
+   "titolo_pagina": "Film Streaming - Altadefinizione",
    "file": "pagine/01.html"
   },
   {
    "url": "https://altadefinizionex.ink/film/",
-   "status": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 468, in _make_request\n    six.raise_from(e, None)\n  File \"<string>\", line 3, in raise_from\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 463, in _make_request\n    httplib_response = conn.getresponse()\n                       ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1478, in getresponse\n    response.begin()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 343, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 304, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py\", line 720, in readinto\n    return self._sock.recv_into(b)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1264, in recv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 802, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py\", line 552, in increment\n    raise six.reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/packages/six.py\", line 770, in reraise\n    raise value\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 716, in urlopen\n    httplib_response = self._make_request(\n                       ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 358, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='jfhofuhueshfuh.fmegvvon.workers.dev', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/tmp/kh/addon/core/httptools.py\", line 387, in downloadpage\n    req = session.get(url, allow_redirects=opt.get('follow_redirects', True),\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 362, in request\n    raise e\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 342, in request\n    self.perform_request(method, url, *args, **kwargs)\n  File \"/tmp/kh/addon/lib/cloudscraper/__init__.py\", line 251, in perform_request\n    return super(CloudScraper, self).request(method, url, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='jfhofuhueshfuh.fmegvvon.workers.dev', port=443): Read timed out. (read timeout=5)\n",
-   "byte": 0,
-   "secondi": 5.7,
-   "titolo_pagina": "",
+   "status": 200,
+   "byte": 135234,
+   "secondi": 1.3,
+   "titolo_pagina": "Film Streaming - Altadefinizione",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film/",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/commedia/45798-zemsta-streaming.html",
    "status": 200,
-   "byte": 131265,
-   "secondi": 4.1,
-   "titolo_pagina": "Film Streaming - Altadefinizione",
+   "byte": 278832,
+   "secondi": 1.0,
+   "titolo_pagina": "",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://altadefinizionex.ink/film/",
+   "url": "https://altadefinizionex.ink/commedia/45798-zemsta-streaming.html",
    "status": 200,
-   "byte": 131265,
-   "secondi": 4.1,
-   "titolo_pagina": "Film Streaming - Altadefinizione",
+   "byte": 278832,
+   "secondi": 1.1,
+   "titolo_pagina": "",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/thriller/45797-le-nuove-disavventure-di-cliff-booth-streaming.html",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film/",
    "status": 200,
-   "byte": 378157,
-   "secondi": 1.3,
-   "titolo_pagina": "",
-   "file": "pagine/05.html"
-  },
-  {
-   "url": "https://altadefinizionex.ink/thriller/45797-le-nuove-disavventure-di-cliff-booth-streaming.html",
-   "status": 200,
-   "byte": 378157,
-   "secondi": 1.3,
-   "titolo_pagina": "",
-   "file": "pagine/06.html"
-  },
-  {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/film/",
-   "status": 200,
-   "byte": 131265,
+   "byte": 135234,
    "secondi": 0.5,
    "titolo_pagina": "Film Streaming - Altadefinizione",
-   "file": "pagine/07.html"
+   "file": "pagine/05.html"
   },
   {
    "url": "https://altadefinizionex.ink/film/",
    "status": 200,
-   "byte": 131265,
-   "secondi": 0.5,
+   "byte": 135234,
+   "secondi": 0.6,
    "titolo_pagina": "Film Streaming - Altadefinizione",
-   "file": "pagine/08.html"
+   "file": "pagine/06.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
    "status": 200,
-   "byte": 479258,
+   "byte": 608395,
    "secondi": 0.2,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
-   "file": "pagine/09.html"
+   "file": "pagine/07.html"
   },
   {
    "url": "https://altadefinizionex.ink",
    "status": 200,
-   "byte": 479258,
+   "byte": 608395,
    "secondi": 0.2,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
-   "file": "pagine/10.html"
+   "file": "pagine/08.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/cinema/film",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/cinema/film",
    "status": 404,
    "byte": 33552,
    "secondi": 0.5,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
-   "file": "pagine/11.html"
+   "file": "pagine/09.html"
   },
   {
    "url": "https://altadefinizionex.ink/cinema/film",
@@ -226,86 +210,88 @@
    "byte": 33552,
    "secondi": 0.6,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
-   "file": "pagine/12.html"
+   "file": "pagine/10.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/cinema/",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/cinema/",
    "status": 200,
    "byte": 73028,
-   "secondi": 1.3,
+   "secondi": 1.1,
    "titolo_pagina": "Al cinema — Film attualmente in sala - Altadefinizione",
-   "file": "pagine/13.html"
+   "file": "pagine/11.html"
   },
   {
    "url": "https://altadefinizionex.ink/cinema/",
    "status": 200,
    "byte": 73028,
-   "secondi": 1.3,
+   "secondi": 1.1,
    "titolo_pagina": "Al cinema — Film attualmente in sala - Altadefinizione",
-   "file": "pagine/14.html"
+   "file": "pagine/12.html"
   },
   {
    "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/azione/film",
    "status": 200,
-   "byte": 134335,
+   "byte": 135410,
    "secondi": 1.0,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
-   "file": "pagine/15.html"
+   "file": "pagine/13.html"
   },
   {
    "url": "https://altadefinizionex.ink/azione/film",
    "status": 200,
-   "byte": 134335,
-   "secondi": 1.0,
-   "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
+   "byte": 135410,
+   "secondi": 1.1,
+   "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
+   "file": "pagine/14.html"
   },
   {
    "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/animazione/film",
    "status": 200,
-   "byte": 137179,
+   "byte": 137729,
    "secondi": 0.9,
-   "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
+   "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione",
+   "file": "pagine/15.html"
   },
   {
    "url": "https://altadefinizionex.ink/animazione/film",
    "status": 200,
-   "byte": 137179,
-   "secondi": 0.9,
+   "byte": 137729,
+   "secondi": 1.0,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/serie-tv/",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv/",
    "status": 200,
-   "byte": 133067,
-   "secondi": 0.5,
+   "byte": 132896,
+   "secondi": 1.3,
    "titolo_pagina": "Serie TV Streaming - Archivio - Altadefinizione"
   },
   {
    "url": "https://altadefinizionex.ink/serie-tv/",
    "status": 200,
-   "byte": 133067,
-   "secondi": 0.5,
+   "byte": 132896,
+   "secondi": 1.4,
    "titolo_pagina": "Serie TV Streaming - Archivio - Altadefinizione"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev",
    "status": 200,
-   "byte": 479258,
+   "byte": 608395,
    "secondi": 0.1,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
    "url": "https://altadefinizionex.ink",
    "status": 200,
-   "byte": 479258,
+   "byte": 608395,
    "secondi": 0.2,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/cinema/serie-tv",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/cinema/serie-tv",
    "status": 404,
    "byte": 33560,
-   "secondi": 0.6,
+   "secondi": 0.5,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
@@ -316,10 +302,10 @@
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/cinema/",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/cinema/",
    "status": 200,
    "byte": 73028,
-   "secondi": 0.2,
+   "secondi": 0.3,
    "titolo_pagina": "Al cinema — Film attualmente in sala - Altadefinizione"
   },
   {
@@ -333,7 +319,7 @@
    "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/azione/serie-tv",
    "status": 200,
    "byte": 136638,
-   "secondi": 0.9,
+   "secondi": 1.0,
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
@@ -358,7 +344,7 @@
    "titolo_pagina": "Altadefinizione (2026) - Guarda film streaming in Altadefinizione"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/archivio?search=avatar&f=all&page=1",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/archivio?search=avatar&f=all&page=1",
    "status": 200,
    "byte": 97341,
    "secondi": 0.9,
@@ -368,7 +354,7 @@
    "url": "https://altadefinizionex.ink/archivio?search=avatar&f=all&page=1",
    "status": 200,
    "byte": 97341,
-   "secondi": 0.9,
+   "secondi": 1.0,
    "titolo_pagina": "Archivio Film e Serie TV - Altadefinizione"
   }
  ],

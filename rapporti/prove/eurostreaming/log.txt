@@ -7,17 +7,17 @@ Canale eurostreaming | indirizzo https://eurostream.buzz
       peliculas | • Archivio | https://eurostream.buzz/category/serie-tv-archive/
 == lista "• Serie TV"
    -> 19 voci
-      episodios | Nocturne | https://eurostream.buzz/nocturne/
-      episodios | The Melody of Love | https://eurostream.buzz/the-melody-of-love/
-      episodios | Stick | https://eurostream.buzz/stick-2025/
-      episodios | Maxton Hall - Il mondo tra di noi | https://eurostream.buzz/maxton-hall-il-mondo-tra-di-noi-2/
-== episodios su "Nocturne"
-   -> 21 voci
-      findvideos | 1x01 - Lazzaro, vieni fuori!  | https://eurostream.buzz/nocturne/
-      findvideos | 1x02 - Per un momento come questo  | https://eurostream.buzz/nocturne/
-      findvideos | 1x03 - Occhi all’interno  | https://eurostream.buzz/nocturne/
-      findvideos | 1x04 - Il Corriere  | https://eurostream.buzz/nocturne/
-== findvideos su "1x01 - Lazzaro, vieni fuori! "
+      episodios | Bake Off Italia | https://eurostream.buzz/bake-off-italia/
+      episodios | 12 12 12 | https://eurostream.buzz/12-12-12/
+      episodios | Spider-Man - L’uomo ragno (Saga | https://eurostream.buzz/spider-man-luomo-ragno-saga/
+      episodios | Il Collegio | https://eurostream.buzz/il-collegio/
+== episodios su "Bake Off Italia"
+   -> 178 voci
+      findvideos | 2x01 - Episodio 01  | https://eurostream.buzz/bake-off-italia/
+      findvideos | 2x02 - Episodio 02  | https://eurostream.buzz/bake-off-italia/
+      findvideos | 2x03 - Episodio 03  | https://eurostream.buzz/bake-off-italia/
+      findvideos | 2x04 - Episodio 04  | https://eurostream.buzz/bake-off-italia/
+== findvideos su "2x01 - Episodio 01 "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -34,52 +34,29 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og
+Exception: Not un-shortened link: https://clicka.cc/tv/7za2pvey
 
 == lista "• Anime"
    -> 19 voci
+      episodios | Spider-Man - L’uomo ragno (Saga | https://eurostream.buzz/spider-man-luomo-ragno-saga/
+      episodios | Blue Box | https://eurostream.buzz/blue-box/
       episodios | Living the Dream | https://eurostream.buzz/living-the-dream/
       episodios | Bass X Machina | https://eurostream.buzz/bass-x-machina/
-      episodios | Daemons of the Shadow Realm | https://eurostream.buzz/daemons-of-the-shadow-realm/
-      episodios | Adventure Time: Missioni leggendarie | https://eurostream.buzz/adventure-time-side-quests/
-== episodios su "Living the Dream"
-   -> 9 voci
-      findvideos | 1x01 - Boss per un giorno  | https://eurostream.buzz/living-the-dream/
-      findvideos | 1x02 - Amore impossibile  | https://eurostream.buzz/living-the-dream/
-      findvideos | 1x03 - Un manager saggio  | https://eurostream.buzz/living-the-dream/
-      findvideos | 1x04 - Problemi con le Risorse Umane  | https://eurostream.buzz/living-the-dream/
-== findvideos su "1x01 - Boss per un giorno "
-Traceback (most recent call last):
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
-    r = f()
-        ^^^
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 148, in <lambda>
-    r = passo('%s su "%s"' % (it.action, re.sub(r'\[[^\]]*\]', '', it.title or '')[:40]), lambda: f(it))
-                                                                                                  ^^^^^
-  File "/tmp/kh/addon/channels/eurostreaming.py", line 103, in findvideos
-    itemlist = support.server(item, item.other)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/kh/addon/core/support.py", line 1287, in server
-    itemList = servertools.find_video_items(data=str(data))
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
-    data = unshortenit.findlinks(data)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/jfvdo0yc
-
+== episodios su "Spider-Man - L’uomo ragno (Saga"
+   -> 0 voci
 == lista "• Aggiornamenti"
    -> 21 voci
-      episodios | 1x10 - Nocturne - Niente buone azioni | https://eurostream.buzz/nocturne/
-      episodios | 2x09 - Stick (2025) - Fa' vedere chi sei | https://eurostream.buzz/stick-2025/
-      episodios | 3x05 - Maxton Hall - Il mondo tra di noi - Un villaggio per  | https://eurostream.buzz/maxton-hall-il-mondo-tra-di-noi-2/
-      episodios | 14x04 - Chicago P.D. - Sotto il mio controllo | https://eurostream.buzz/chicago-pd-73/
-== episodios su "1x10 - Nocturne - Niente buone azioni"
-   -> 21 voci
-      findvideos | 1x01 - Lazzaro, vieni fuori!  | https://eurostream.buzz/nocturne/
-      findvideos | 1x02 - Per un momento come questo  | https://eurostream.buzz/nocturne/
-      findvideos | 1x03 - Occhi all’interno  | https://eurostream.buzz/nocturne/
-      findvideos | 1x04 - Il Corriere  | https://eurostream.buzz/nocturne/
-== findvideos su "1x01 - Lazzaro, vieni fuori! "
+      episodios | 1x08 - 12 12 12 - Le banche devono pagare | https://eurostream.buzz/12-12-12/
+      episodios | 10x01 - Il Collegio - Episodio 1 , 10x02 Episodio 2 , 10x03  | https://eurostream.buzz/il-collegio/
+      episodios | 2x01 - Blue Box - Déjà Vu , 2x11 Con il passare del tempo | https://eurostream.buzz/blue-box/
+      episodios | 3x12 - Ranma ½ (2024) - Abbracciami TONIGHT! | https://eurostream.buzz/ranma-%c2%bd-2024/
+== episodios su "1x08 - 12 12 12 - Le banche devono pagar"
+   -> 17 voci
+      findvideos | 1x01 - Svaligio case la vigilia di Natale, mentre tutti sono | https://eurostream.buzz/12-12-12/
+      findvideos | 1x02 - Rivoglio la mia aureola  | https://eurostream.buzz/12-12-12/
+      findvideos | 1x03 - Einfach Obergeil  | https://eurostream.buzz/12-12-12/
+      findvideos | 1x04 - Così si fa un maschietto  | https://eurostream.buzz/12-12-12/
+== findvideos su "1x01 - Svaligio case la vigilia di Natal"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -96,7 +73,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/5u3j18og
+Exception: Not un-shortened link: https://clicka.cc/delta/3l1u6k9h448w
 
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
@@ -108,6 +85,7 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Anime -> OK 18 
    SEZIONE • Aggiornamenti -> OK 20 
    SEZIONE • Archivio -> OK 18 
-   SEZIONE txt70741 … -> OK 11 
-SEZIONI: 5 ok su 5
-VERDETTO: SI FERMA A: findvideos su "1x01 - Lazzaro, vieni fuori! "
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://eurostream.buzz/?s=avatar', 'status': 403, 'byte': 5707, 'titolo_pagina': 'Just a moment...'}
+SEZIONI: 4 ok su 5
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA A: findvideos su "2x01 - Episodio 01 "

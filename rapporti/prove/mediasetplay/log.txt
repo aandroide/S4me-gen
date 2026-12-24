@@ -9,7 +9,7 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
    -> 128 voci
       findvideos | Il cavaliere oscuro - Il ritorno | https://mediasetinfinity.mediaset.it/movie/ilcavaliereoscuroilritorno/il-cavaliere-oscuro-il-ritorno
       findvideos | Divergent | https://mediasetinfinity.mediaset.it/movie/divergent/divergent_F305721401000102
-      findvideos | Rampage: furia animale | https://mediasetinfinity.mediaset.it/movie/rampagefuriaanimale/rampage-furia-animale_F30879160100010
+      findvideos | Il signore degli anelli  - Le due torri | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellileduetorri/il-signore-degli-anelli-le
       findvideos | Il signore degli anelli - La compagnia dell'anello | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellilacompagniadellanello/il-signore-degl
 == findvideos su "Il cavaliere oscuro - Il ritorno"
 Traceback (most recent call last):
@@ -26,11 +26,11 @@ KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
    -> 21 voci
-      findvideos | Al cuore si comanda | https://mediasetinfinity.mediaset.it/movie/alcuoresicomanda/al-cuore-si-comanda_F011465901000101
-      findvideos | I tre moschettieri | https://mediasetinfinity.mediaset.it/movie/itremoschettieri/i-tre-moschettieri_F003803601000102
-      findvideos | Un amico molto speciale | https://mediasetinfinity.mediaset.it/movie/unamicomoltospeciale/un-amico-molto-speciale_F30637170100
-      findvideos | La fidanzata di papà | https://mediasetinfinity.mediaset.it/movie/lafidanzatadipapa/la-fidanzata-di-papa_F013145701000101
-== findvideos su "Al cuore si comanda"
+      findvideos | Cose da pazzi | https://mediasetinfinity.mediaset.it/movie/cosedapazzi/cose-da-pazzi_F012066901000101
+      findvideos | Love actually - L'amore davvero | https://mediasetinfinity.mediaset.it/movie/loveactuallylamoredavvero/love-actually-lamore-davvero_F0
+      findvideos | Gran Torino | https://mediasetinfinity.mediaset.it/movie/grantorino/gran-torino_F301247001000102
+      findvideos | Il signore degli anelli  - Le due torri | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellileduetorri/il-signore-degli-anelli-le
+== findvideos su "Cose da pazzi"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -41,14 +41,14 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos
     res = session.post(
           ^^^^^^^^^^^^^
-KeyError: 'mediaSelector'
+KeyError: 'response'
 
 == lista "•• Film più visti del giorno"
    -> 21 voci
       findvideos | Il treno dei bambini | https://mediasetinfinity.mediaset.it/movie/iltrenodeibambini/il-treno-dei-bambini_F313598501000101
+      findvideos | Natale da chef | https://mediasetinfinity.mediaset.it/movie/nataledachef/natale-da-chef_F308484201000101
       findvideos | Il primo Natale | https://mediasetinfinity.mediaset.it/movie/ilprimonatale/il-primo-natale_F307705301000101
       findvideos | Harry Potter e i doni della morte - Parte I | https://mediasetinfinity.mediaset.it/movie/harrypottereidonidellamortepartei/harry-potter-e-i-doni-d
-      findvideos | Il cavaliere oscuro - Il ritorno | https://mediasetinfinity.mediaset.it/movie/ilcavaliereoscuroilritorno/il-cavaliere-oscuro-il-ritorno
 == findvideos su "Il treno dei bambini"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -90,7 +90,7 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 40 
    SEZIONE Replay -> OK 20 
-   SEZIONE •• Tutti i Film -> OK 46 
+   SEZIONE •• Tutti i Film -> OK 47 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
@@ -105,16 +105,16 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE La promessa -> OK 7 
-   SEZIONE Forbidden Fruit 5 -> OK 4 
+   SEZIONE Tutto per la mia famiglia 3 -> OK 4 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE Captain Tsubasa -> OK 52 
    SEZIONE One Piece 18 -> OK 2 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
-   SEZIONE I Simpson -> OK 4 
-   SEZIONE Il Gattopardo -> OK 2 
    SEZIONE NCIS: Los Angeles 8 -> OK 10 
+   SEZIONE I Simpson -> OK 3 
+   SEZIONE Il Gattopardo -> OK 2 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE Forbidden Fruit 5 -> OK 4 
@@ -124,9 +124,9 @@ Nessuna voce da riprodurre trovata
    SEZIONE Zelig On - Autunno 2026 -> OK 4 
    SEZIONE Il Volo - Uno per tutti -> OK 4 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
+   SEZIONE La ruota della fortuna 2025/2026 -> OK 5 
    SEZIONE OK, il prezzo è giusto! -> OK 4 
    SEZIONE Amici 26 -> OK 10 
-   SEZIONE Verità nascoste -> OK 3 
    SEZIONE •• Programmi TV Daytime -> SOTTOMENU  
    SEZIONE Amici 26 -> OK 10 
    SEZIONE Club dell'1% - La risposta è sotto i vostri occhi -> OK 4 
@@ -134,22 +134,22 @@ Nessuna voce da riprodurre trovata
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Lo straordinario mondo di Gumball -> OK 10 
    SEZIONE Teen Titans Go! -> OK 10 
-   SEZIONE Looney Tunes Cartoons -> OK 5 
+   SEZIONE Orizzonti Pokémon -> OK 3 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE Simone -> OK 30 
-   SEZIONE Hey Duggee -> OK 10 
+   SEZIONE Simone -> OK 25 
    SEZIONE Paw Patrol -> OK 5 
+   SEZIONE Hey Duggee -> OK 11 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
    SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Holly e Benji Forever -> OK 52 
-   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 39 
+   SEZIONE Evelyn e la magia di un sogno d'amore -> OK 41 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 14 
+   SEZIONE •• Tutti i Documentari -> OK 15 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE Lo sapevi che? 2024 -> OK 25 
-   SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 18 
+   SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 17 
    SEZIONE Enigmi alieni 5 -> OK 3 
+   SEZIONE Lo sapevi che? 2024 -> OK 25 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 

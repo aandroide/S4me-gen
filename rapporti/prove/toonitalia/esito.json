@@ -9,39 +9,21 @@
   },
   {
    "passo": "lista \"Anime \"",
-   "esito": "OK",
-   "voci": 21
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "passo": "check su \"One Piece: “3D2Y” Oltre la morte di Ace!\"",
-   "esito": "OK",
-   "voci": 2
-  }
- ],
- "video": [
-  {
-   "server": "uqload",
-   "url": "https://uqload.vc/e/o1vxmz4ev99d.html",
-   "tipo": "film",
-   "modulo_server": true,
-   "esito": "SERVER NON RISOLVE",
-   "pagina_server": {
-    "status": 200,
-    "inizio": "<!DOCTYPE html>\n<html>\n<head>\n<meta name=\"robots\" content=\"noindex, nofollow, nosnippet, noarchive, noimageindex\" />\n<style>\nbody{ \n  background-repeat: no-repeat;\n  background-position: center center;\n  background-color: #000;\n  overflow: hidden;\n  margin:0;\n  padding:0;\n  width:100%;\n  height:100%"
-   }
+   "passo": "lista \"•• Anime ITA\"",
+   "esito": "VUOTO",
+   "voci": 0
   },
   {
-   "server": "voe",
-   "url": "https://voe.sx/e/zptpv4opqufs",
-   "tipo": "film",
-   "modulo_server": true,
-   "esito": "SERVER NON RISOLVE",
-   "pagina_server": {
-    "status": 200,
-    "inizio": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Redirecting...</title>\n</head>\n<body>\n<script>\n        if (typeof localStorage !== 'undefined') {\n            const permanentToken = localStorage.getItem('permanentToken');\n            if (permanentToken) {\n               "
-   }
+   "passo": "lista \"•• Anime Sub-ITA\"",
+   "esito": "VUOTO",
+   "voci": 0
   }
  ],
+ "video": [],
  "menu_dichiarato": [
   "menu | ('Anime', ['/category/anime', 'peliculas', '', 'undefined'])",
   "menu | ('Anime ITA {submenu}', ['/anime-ita', 'peliculas', 'list', 'undefined'])",
@@ -53,44 +35,59 @@
   {
    "voce": "Anime",
    "azione": "peliculas",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: One Piece: “3D2Y” Oltre la morte di Ace! Il giuram",
-    "tipo undefined, in Kodi appare come cartella: Ace of the Diamond: Act II Second Season",
-    "tipo undefined, in Kodi appare come cartella: Detective Conan",
-    "tipo undefined, in Kodi appare come cartella: Black Clover 2",
-    "tipo undefined, in Kodi appare come cartella: Young Justice",
-    "tipo undefined, in Kodi appare come cartella: Lazarus"
-   ],
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/category/anime",
+     "status": 403,
+     "byte": 5627,
+     "titolo_pagina": "Just a moment..."
+    },
+    {
+     "url": "https://toonitalia.xyz/category/anime",
+     "status": 403,
+     "byte": 5627,
+     "titolo_pagina": "Just a moment..."
+    }
+   ]
   },
   {
    "voce": "•• Anime ITA",
    "azione": "peliculas",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: .hack//Sign",
-    "tipo undefined, in Kodi appare come cartella: 3x3 occhi",
-    "tipo undefined, in Kodi appare come cartella: 44 Gatti",
-    "tipo undefined, in Kodi appare come cartella: 5 Centimetri al Secondo",
-    "tipo undefined, in Kodi appare come cartella: 7 Seeds",
-    "tipo undefined, in Kodi appare come cartella: 80 sogni per viaggiare"
-   ],
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/anime-ita",
+     "status": 403,
+     "byte": 5608,
+     "titolo_pagina": "Just a moment..."
+    },
+    {
+     "url": "https://toonitalia.xyz/anime-ita",
+     "status": 403,
+     "byte": 5608,
+     "titolo_pagina": "Just a moment..."
+    }
+   ]
   },
   {
    "voce": "•• Anime Sub-ITA",
    "azione": "peliculas",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: .hack//Legend of the Twilight",
-    "tipo undefined, in Kodi appare come cartella: .hack//Quantum",
-    "tipo undefined, in Kodi appare come cartella: .hack//Roots",
-    "tipo undefined, in Kodi appare come cartella: 009-1 - Zero Zero Nain Wan",
-    "tipo undefined, in Kodi appare come cartella: 07-Ghost",
-    "tipo undefined, in Kodi appare come cartella: 100-man no Inochi no Ue ni Ore wa Tatte Iru"
-   ],
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/contatti",
+     "status": 403,
+     "byte": 5607,
+     "titolo_pagina": "Just a moment..."
+    },
+    {
+     "url": "https://toonitalia.xyz/contatti",
+     "status": 403,
+     "byte": 5607,
+     "titolo_pagina": "Just a moment..."
+    }
+   ]
   },
   {
    "voce": "Film Animazione",
@@ -98,15 +95,15 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film-animazione",
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film-animazione",
      "status": 403,
-     "byte": 5633,
+     "byte": 5640,
      "titolo_pagina": "Just a moment..."
     },
     {
      "url": "https://toonitalia.xyz/film-animazione",
      "status": 403,
-     "byte": 5633,
+     "byte": 5640,
      "titolo_pagina": "Just a moment..."
     }
    ]
@@ -114,202 +111,185 @@
   {
    "voce": "Serie TV",
    "azione": "peliculas",
-   "esito": "OK",
-   "titoli": 20
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv/",
+     "status": 403,
+     "byte": 5610,
+     "titolo_pagina": "Just a moment..."
+    },
+    {
+     "url": "https://toonitalia.xyz/serie-tv/",
+     "status": 403,
+     "byte": 5610,
+     "titolo_pagina": "Just a moment..."
+    }
+   ]
   },
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "problemi": [
-    "tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang",
-    "tipo undefined, in Kodi appare come cartella: Avatar - La leggenda di Aang - Serie Tv",
-    "tipo undefined, in Kodi appare come cartella: That Time I Got Reincarnated as a Slime",
-    "tipo undefined, in Kodi appare come cartella: Star Blazers",
-    "tipo undefined, in Kodi appare come cartella: Belle",
-    "tipo undefined, in Kodi appare come cartella: Eroi a meta’"
-   ],
-   "esito": "OK",
-   "titoli": 11
+   "esito": "VUOTA",
+   "pagine": [
+    {
+     "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/?s=avatar",
+     "status": 403,
+     "byte": 5625,
+     "titolo_pagina": "Just a moment..."
+    },
+    {
+     "url": "https://toonitalia.xyz/?s=avatar",
+     "status": 403,
+     "byte": 5625,
+     "titolo_pagina": "Just a moment..."
+    }
+   ]
   }
  ],
- "sezioni_riepilogo": "5 ok su 6",
+ "sezioni_riepilogo": "0 ok su 6",
  "rete": [
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/category/anime",
-   "status": 200,
-   "byte": 338571,
-   "secondi": 3.9,
-   "titolo_pagina": "Anime Archivi - TOONITALIA",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/category/anime",
+   "status": 403,
+   "byte": 5628,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/01.html"
   },
   {
    "url": "https://toonitalia.xyz/category/anime",
-   "status": 200,
-   "byte": 338571,
-   "secondi": 3.9,
-   "titolo_pagina": "Anime Archivi - TOONITALIA",
+   "status": 403,
+   "byte": 5628,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni/",
-   "status": 200,
-   "byte": 101992,
-   "secondi": 2.6,
-   "titolo_pagina": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime-ita",
+   "status": 403,
+   "byte": 5610,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://toonitalia.xyz/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni/",
-   "status": 200,
-   "byte": 101992,
-   "secondi": 2.7,
-   "titolo_pagina": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai",
+   "url": "https://toonitalia.xyz/anime-ita",
+   "status": 403,
+   "byte": 5610,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/04.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni/",
-   "status": 200,
-   "byte": 103119,
-   "secondi": 2.3,
-   "titolo_pagina": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/contatti",
+   "status": 403,
+   "byte": 5607,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/05.html"
   },
   {
-   "url": "https://toonitalia.xyz/one-piece-3d2y-oltre-la-morte-di-ace-il-giuramento-di-luffy-ai-compagni/",
-   "status": 200,
-   "byte": 103119,
-   "secondi": 2.4,
-   "titolo_pagina": "One Piece: &quot;3D2Y&quot; Oltre la morte di Ace! Il giuramento di Luffy ai",
+   "url": "https://toonitalia.xyz/contatti",
+   "status": 403,
+   "byte": 5607,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/06.html"
   },
   {
-   "url": "https://uqload.vc/e/o1vxmz4ev99d.html",
-   "status": 200,
-   "byte": 2695,
-   "secondi": 0.2,
-   "titolo_pagina": "",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/category/anime",
+   "status": 403,
+   "byte": 5627,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/07.html"
   },
   {
-   "url": "https://uqload.vc/e/o1vxmz4ev99d.html",
-   "status": 200,
-   "byte": 2695,
-   "secondi": 0.1,
-   "titolo_pagina": "",
+   "url": "https://toonitalia.xyz/category/anime",
+   "status": 403,
+   "byte": 5627,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/08.html"
   },
   {
-   "url": "https://uqload.vc/embed-o1vxmz4ev99d.html",
-   "status": 200,
-   "byte": 782,
-   "secondi": 0.2,
-   "titolo_pagina": "",
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/anime-ita",
+   "status": 403,
+   "byte": 5608,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/09.html"
   },
   {
-   "url": "https://voe.sx/e/zptpv4opqufs",
-   "status": 200,
-   "byte": 755,
-   "secondi": 0.5,
-   "titolo_pagina": "Redirecting...",
+   "url": "https://toonitalia.xyz/anime-ita",
+   "status": 403,
+   "byte": 5608,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/10.html"
   },
   {
-   "url": "https://brittanytotalunder.com/e/zptpv4opqufs",
-   "status": 200,
-   "byte": 129532,
-   "secondi": 0.5,
-   "titolo_pagina": "Guardi One Piece 3D2Y Oltre la morte di Ace! Il giuramento di Luffy ai compagni.",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/contatti",
+   "status": 403,
+   "byte": 5607,
+   "secondi": 0.7,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/category/anime",
-   "status": 200,
-   "byte": 338687,
-   "secondi": 3.5,
-   "titolo_pagina": "Anime Archivi - TOONITALIA",
+   "url": "https://toonitalia.xyz/contatti",
+   "status": 403,
+   "byte": 5607,
+   "secondi": 0.8,
+   "titolo_pagina": "Just a moment...",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://toonitalia.xyz/category/anime",
-   "status": 200,
-   "byte": 338687,
-   "secondi": 3.5,
-   "titolo_pagina": "Anime Archivi - TOONITALIA",
-   "file": "pagine/13.html"
-  },
-  {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/anime-ita",
-   "status": 200,
-   "byte": 223107,
-   "secondi": 3.9,
-   "titolo_pagina": "Anime Ita",
-   "file": "pagine/14.html"
-  },
-  {
-   "url": "https://toonitalia.xyz/anime-ita",
-   "status": 200,
-   "byte": 223107,
-   "secondi": 4.0,
-   "titolo_pagina": "Anime Ita",
-   "file": "pagine/15.html"
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/contatti",
-   "status": 200,
-   "byte": 130793,
-   "secondi": 3.4,
-   "titolo_pagina": "Anime Sub-Ita"
-  },
-  {
-   "url": "https://toonitalia.xyz/contatti",
-   "status": 200,
-   "byte": 130793,
-   "secondi": 3.4,
-   "titolo_pagina": "Anime Sub-Ita"
-  },
-  {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/film-animazione",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/film-animazione",
    "status": 403,
-   "byte": 5633,
+   "byte": 5640,
    "secondi": 0.4,
-   "titolo_pagina": "Just a moment..."
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/13.html"
   },
   {
    "url": "https://toonitalia.xyz/film-animazione",
    "status": 403,
-   "byte": 5633,
+   "byte": 5640,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/14.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/serie-tv/",
+   "status": 403,
+   "byte": 5610,
+   "secondi": 0.7,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/15.html"
+  },
+  {
+   "url": "https://toonitalia.xyz/serie-tv/",
+   "status": 403,
+   "byte": 5610,
+   "secondi": 0.7,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/?s=avatar",
+   "status": 403,
+   "byte": 5625,
    "secondi": 0.5,
    "titolo_pagina": "Just a moment..."
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/serie-tv/",
-   "status": 200,
-   "byte": 126571,
-   "secondi": 2.6,
-   "titolo_pagina": "Serie Tv"
-  },
-  {
-   "url": "https://toonitalia.xyz/serie-tv/",
-   "status": 200,
-   "byte": 126571,
-   "secondi": 2.6,
-   "titolo_pagina": "Serie Tv"
-  },
-  {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
-   "status": 200,
-   "byte": 114564,
-   "secondi": 2.6,
-   "titolo_pagina": "Hai cercato avatar - TOONITALIA"
-  },
-  {
    "url": "https://toonitalia.xyz/?s=avatar",
-   "status": 200,
-   "byte": 114564,
-   "secondi": 2.6,
-   "titolo_pagina": "Hai cercato avatar - TOONITALIA"
+   "status": 403,
+   "byte": 5625,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment..."
   }
  ],
- "verdetto": "SI FERMA AL SERVER O AL VIDEO: SERVER NON RISOLVE"
+ "verdetto": "SI FERMA A: lista \"Anime \""
 }
