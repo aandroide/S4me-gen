@@ -31,9 +31,9 @@ Canale raiplay | indirizzo https://www.raiplay.it
       findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
    -> 1 voci
-      play | A caccia del vedovo d'oro | https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-== risoluzione directo https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
-   -> VIDEO OK m3u8 206 
+      play | A caccia del vedovo d'oro | https://download-rai-it.akamaized.net/video_no_available.mp4
+== risoluzione directo https://download-rai-it.akamaized.net/video_no_available.mp4
+   -> VIDEO OK 206 video/mp4 
 == voci dichiarate in mainlist (13)
     top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])
     top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])
@@ -52,19 +52,19 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Dirette -> OK 15 
    SEZIONE Rai 1 -> OK 18 
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 15 
-   SEZIONE str14 24 str32 -> SOTTOMENU  
+   SEZIONE Rai 3 -> OK 12 
+   SEZIONE str15 25 str32 -> SOTTOMENU  
    SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str14 24 str32 -> SOTTOMENU SENZA TITOLI  
+   SEZIONE Rai 1 -> OK 30 
    SEZIONE Rai 2 -> OK 26 
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str13 23 str32 -> SOTTOMENU  
-   SEZIONE Rai 1 -> OK 30 
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> OK 30 
-   SEZIONE str12 22 str32 -> SOTTOMENU  
    SEZIONE Replay -> SOTTOMENU  
-   SEZIONE Novità -> OK 20 
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Novità -> OK 21 
+   SEZIONE Da non perdere -> OK 28 
    SEZIONE Il mito Marilyn  - I grandi successi -> OK 10 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 28 
@@ -79,21 +79,21 @@ Canale raiplay | indirizzo https://www.raiplay.it
    SEZIONE Territori e itinerari -> OK 34 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 21 
+   SEZIONE Da non perdere -> OK 24 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 26 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 41 
-   SEZIONE Popcorn & Slitte -> OK 46 
+   SEZIONE I regali di RaiPlay Bambini -> OK 42 
+   SEZIONE Popcorn & Slitte -> OK 48 
    SEZIONE I Cult dei Bambini -> OK 23 
    SEZIONE Bambini -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 38 
    SEZIONE Un mondo di fumetti -> OK 12 
    SEZIONE Next Star -> OK 22 
    SEZIONE Teen -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 33 
+   SEZIONE Da non perdere -> OK 34 
    SEZIONE Natale in casa De Filippo -> OK 25 
-   SEZIONE Note di Natale -> OK 14 
+   SEZIONE Note di Natale -> OK 15 
    SEZIONE Musica e Teatro -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 24 
    SEZIONE BiblioTeche -> OK 24 

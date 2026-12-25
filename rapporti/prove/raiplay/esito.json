@@ -36,11 +36,11 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798116509~exp=1798116809~acl=",
+   "url": "https://download-rai-it.akamaized.net/video_no_available.mp4",
    "tipo": "film",
-   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798116509~exp=1798116809~acl=",
+   "finale": "https://download-rai-it.akamaized.net/video_no_available.mp4",
    "esito": "VIDEO OK",
-   "dettaglio": "m3u8 206"
+   "dettaglio": "206 video/mp4"
   }
  ],
  "menu_dichiarato": [
@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str14 24 str32",
+     "voce": "str15 25 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -93,9 +93,36 @@
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 15
+       "titoli": 12
       }
      ]
+    },
+    {
+     "voce": "str14 24 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ],
+     "pagine": []
     },
     {
      "voce": "str13 23 str32",
@@ -106,8 +133,8 @@
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 30
       },
       {
        "voce": "Rai 2",
@@ -120,32 +147,6 @@
        "azione": "replay",
        "esito": "ERRORE JSONDecodeError",
        "pagine": []
-      }
-     ]
-    },
-    {
-     "voce": "str12 22 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 30
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 30
       }
      ]
     }
@@ -161,13 +162,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 20
+     "titoli": 21
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 28
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -265,7 +266,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 21
+     "titoli": 24
     },
     {
      "voce": "Docu-serie Original",
@@ -291,13 +292,13 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 41
+     "titoli": 42
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 46
+     "titoli": 48
     },
     {
      "voce": "I Cult dei Bambini",
@@ -343,7 +344,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 33
+     "titoli": 34
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -355,7 +356,7 @@
      "voce": "Note di Natale",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 14
+     "titoli": 15
     }
    ]
   },
@@ -446,8 +447,8 @@
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 1453,
-   "secondi": 0.7,
+   "byte": 597,
+   "secondi": 0.5,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }
