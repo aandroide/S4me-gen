@@ -10,12 +10,10 @@
  },
  {
   "canale": "accuradio",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
    "indirizzo scritto nel canale: https://www.accuradio.com",
-   "ROTTO: peliculas / | patron non trova titoli",
-   "  campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html",
-   "  nessuna regex sostitutiva trovata automaticamente in /"
+   "OK: peliculas / | 48 risultati"
   ],
   "correzione": false,
   "host": "https://www.accuradio.com"
@@ -182,7 +180,7 @@
    "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5182 byte): non e un cambio di struttura",
    "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5190 byte): non e un cambio di struttura",
    "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5210 byte): non e un cambio di struttura",
-   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5199 byte): non e un cambio di struttura"
+   "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5203 byte): non e un cambio di struttura"
   ],
   "correzione": false,
   "host": "https://cinemalibero.cafe"
@@ -288,21 +286,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-all-devouring-whale-homecoming-ita.ZPe5V/nomXbE",
-      "thumb": "https://img.animeworld.ac/locandine/kBWUd.jpg",
-      "title": "The All-devouring Whale: Homecoming",
+      "url": "/play/yoroi-shinden-samurai-troopers-ita.GsEcb/Ga11RW",
+      "thumb": "https://img.animeworld.ac/locandine/w6BCP.png",
+      "title": "Yoroi-Shinden Samurai Troopers",
       "lang": "ITA"
      },
      {
-      "url": "/play/super-cube-ita.keAcA/TL88b8",
-      "thumb": "https://img.animeworld.ac/locandine/39S0Y.jpg",
-      "title": "Super Cube",
+      "url": "/play/grotesqqque-ita.JbDB2/MleWTV",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      },
      {
-      "url": "/play/farming-life-in-another-world-2-ita.xeeJy/adCaRk",
-      "thumb": "https://img.animeworld.ac/locandine/SV5W0.jpg",
-      "title": "Farming Life in Another World 2",
+      "url": "/play/grotesqqque-ita.JbDB2/1BKylf",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      }
     ],
@@ -317,21 +315,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-all-devouring-whale-homecoming-ita.ZPe5V/nomXbE",
-      "thumb": "https://img.animeworld.ac/locandine/kBWUd.jpg",
-      "title": "The All-devouring Whale: Homecoming",
+      "url": "/play/yoroi-shinden-samurai-troopers-ita.GsEcb/Ga11RW",
+      "thumb": "https://img.animeworld.ac/locandine/w6BCP.png",
+      "title": "Yoroi-Shinden Samurai Troopers",
       "lang": "ITA"
      },
      {
-      "url": "/play/super-cube-ita.keAcA/TL88b8",
-      "thumb": "https://img.animeworld.ac/locandine/39S0Y.jpg",
-      "title": "Super Cube",
+      "url": "/play/grotesqqque-ita.JbDB2/MleWTV",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      },
      {
-      "url": "/play/farming-life-in-another-world-2-ita.xeeJy/adCaRk",
-      "thumb": "https://img.animeworld.ac/locandine/SV5W0.jpg",
-      "title": "Farming Life in Another World 2",
+      "url": "/play/grotesqqque-ita.JbDB2/1BKylf",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      }
     ],
@@ -346,21 +344,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-all-devouring-whale-homecoming-ita.ZPe5V/nomXbE",
-      "thumb": "https://img.animeworld.ac/locandine/kBWUd.jpg",
-      "title": "The All-devouring Whale: Homecoming",
+      "url": "/play/yoroi-shinden-samurai-troopers-ita.GsEcb/Ga11RW",
+      "thumb": "https://img.animeworld.ac/locandine/w6BCP.png",
+      "title": "Yoroi-Shinden Samurai Troopers",
       "lang": "ITA"
      },
      {
-      "url": "/play/super-cube-ita.keAcA/TL88b8",
-      "thumb": "https://img.animeworld.ac/locandine/39S0Y.jpg",
-      "title": "Super Cube",
+      "url": "/play/grotesqqque-ita.JbDB2/MleWTV",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      },
      {
-      "url": "/play/farming-life-in-another-world-2-ita.xeeJy/adCaRk",
-      "thumb": "https://img.animeworld.ac/locandine/SV5W0.jpg",
-      "title": "Farming Life in Another World 2",
+      "url": "/play/grotesqqque-ita.JbDB2/1BKylf",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      }
     ],
@@ -375,21 +373,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/the-all-devouring-whale-homecoming-ita.ZPe5V/nomXbE",
-      "thumb": "https://img.animeworld.ac/locandine/kBWUd.jpg",
-      "title": "The All-devouring Whale: Homecoming",
+      "url": "/play/yoroi-shinden-samurai-troopers-ita.GsEcb/Ga11RW",
+      "thumb": "https://img.animeworld.ac/locandine/w6BCP.png",
+      "title": "Yoroi-Shinden Samurai Troopers",
       "lang": "ITA"
      },
      {
-      "url": "/play/super-cube-ita.keAcA/TL88b8",
-      "thumb": "https://img.animeworld.ac/locandine/39S0Y.jpg",
-      "title": "Super Cube",
+      "url": "/play/grotesqqque-ita.JbDB2/MleWTV",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      },
      {
-      "url": "/play/farming-life-in-another-world-2-ita.xeeJy/adCaRk",
-      "thumb": "https://img.animeworld.ac/locandine/SV5W0.jpg",
-      "title": "Farming Life in Another World 2",
+      "url": "/play/grotesqqque-ita.JbDB2/1BKylf",
+      "thumb": "https://img.animeworld.ac/locandine/Tdli3.jpg",
+      "title": "Grotesqqque",
       "lang": "ITA"
      }
     ],
@@ -406,7 +404,7 @@
   "dettagli": [
    "OK: peliculas /category/anime-cartoni-animati/ | 18 risultati",
    "peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella",
-   "OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati",
+   "OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati",
    "attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)",
    "OK: peliculas /category/serie-tv-archive/ | 18 risultati"
   ],
@@ -632,13 +630,13 @@
  },
  {
   "canale": "raiplay",
-  "stato": "OK",
+  "stato": "ROTTO",
   "dettagli": [
    "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
    "OK: https://www.raiplay.it/dirette | html",
    "OK: https://www.raiplay.it/guidatv.json | json, struttura invariata",
    "OK: https://www.raiplay.it/guidatv | html",
-   "OK: https://www.raiplay.it/tipologia/film/index.json | json, struttura invariata",
+   "PROBLEMA: https://www.raiplay.it/tipologia/film/index.json | chiavi sparite che il canale legge: contents[].contents[].details[].key, contents[].contents[].details[].type, contents[].contents[].details[].value",
    "OK: https://www.raiplay.it/film | html",
    "OK: https://www.raiplay.it/tipologia/serieitaliane/index.json | json, struttura invariata",
    "OK: https://www.raiplay.it/serieitaliane | html",
@@ -652,7 +650,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27530 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27483 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -669,7 +667,7 @@
    "OK: Archivio per nome | 60 titoli in props.titles",
    "OK: Ricerca | 60 titoli in props.titles",
    "OK: Generi | 20 titoli in props.genres",
-   "OK: serie di esempio /it/titles/66818-frisco-king | 1 stagioni, 2 episodi nella prima"
+   "OK: serie di esempio /it/titles/10537-harry-potter | 1 stagioni, 2 episodi nella prima"
   ],
   "correzione": false,
   "host": "https://streamingcommunityz.gratis"
