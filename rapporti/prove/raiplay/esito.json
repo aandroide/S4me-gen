@@ -72,6 +72,32 @@
    "sottovoci": 7,
    "figli": [
     {
+     "voce": "str16 26 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 20
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ]
+    },
+    {
      "voce": "str15 25 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
@@ -81,7 +107,7 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 18
+       "titoli": 27
       },
       {
        "voce": "Rai 2",
@@ -93,39 +119,12 @@
        "voce": "Rai 3",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 12
+       "titoli": 28
       }
      ]
     },
     {
      "voce": "str14 24 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
-    },
-    {
-     "voce": "str13 23 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -134,19 +133,19 @@
        "voce": "Rai 1",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 30
+       "titoli": 29
       },
       {
        "voce": "Rai 2",
        "azione": "replay",
        "esito": "OK",
-       "titoli": 26
+       "titoli": 28
       },
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 31
       }
      ]
     }
@@ -162,13 +161,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 21
+     "titoli": 25
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 29
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -266,7 +265,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 26
     },
     {
      "voce": "Docu-serie Original",
@@ -292,13 +291,13 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 42
+     "titoli": 45
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 48
+     "titoli": 49
     },
     {
      "voce": "I Cult dei Bambini",
@@ -344,7 +343,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 34
+     "titoli": 35
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -356,7 +355,7 @@
      "voce": "Note di Natale",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 15
+     "titoli": 16
     }
    ]
   },

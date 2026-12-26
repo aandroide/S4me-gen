@@ -7,17 +7,17 @@ Canale eurostreaming | indirizzo https://eurostream.buzz
       peliculas | • Archivio | https://eurostream.buzz/category/serie-tv-archive/
 == lista "• Serie TV"
    -> 19 voci
+      episodios | Emily in Paris | https://eurostream.buzz/emily-in-paris/
       episodios | The Hunting Party | https://eurostream.buzz/the-hunting-party/
       episodios | Yellowjackets | https://eurostream.buzz/yellowjackets/
       episodios | War: Il divorzio del secolo | https://eurostream.buzz/war-il-divorzio-del-secolo-2026/
-      episodios | MasterChef Italia | https://eurostream.buzz/masterchef-italia-73/
-== episodios su "The Hunting Party"
-   -> 34 voci
-      findvideos | 1x01 - Richard Harris  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x02 - Clayton Jessup  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x03 - Brenda Lowe  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x04 - Doctor Ezekiel Malak  | https://eurostream.buzz/the-hunting-party/
-== findvideos su "1x01 - Richard Harris "
+== episodios su "Emily in Paris"
+   -> 121 voci
+      findvideos | 1x01 - Emily in Paris  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x02 - Masculin Féminin  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x03 - Sexy o Sessista?  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x04 - È Soltanto un Bacio  | https://eurostream.buzz/emily-in-paris/
+== findvideos su "1x01 - Emily in Paris "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -34,7 +34,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/z32vk85q
+Exception: Not un-shortened link: https://clicka.cc/tv/hiza7xib
 
 == lista "• Anime"
    -> 19 voci
@@ -46,17 +46,17 @@ Exception: Not un-shortened link: https://clicka.cc/mix/z32vk85q
    -> 0 voci
 == lista "• Aggiornamenti"
    -> 21 voci
+      episodios | 6x01 - Emily in Paris - Dalla Grecia con amore , 6x10 FINE | https://eurostream.buzz/emily-in-paris/
       episodios | 1x08 - The Hunting Party - Denise Glenn , 1x09 Tom Beecher , | https://eurostream.buzz/the-hunting-party/
       episodios | 4x06 - Yellowjackets - L'altra Ty | https://eurostream.buzz/yellowjackets/
       episodios | 1x05 - War: Il divorzio del secolo (2026) - Ogni piccola cos | https://eurostream.buzz/war-il-divorzio-del-secolo-2026/
-      episodios | 16x05 - MasterChef Italia - Episodio 5 , 16x06 Episodio 6 | https://eurostream.buzz/masterchef-italia-73/
-== episodios su "1x08 - The Hunting Party - Denise Glenn "
-   -> 34 voci
-      findvideos | 1x01 - Richard Harris  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x02 - Clayton Jessup  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x03 - Brenda Lowe  | https://eurostream.buzz/the-hunting-party/
-      findvideos | 1x04 - Doctor Ezekiel Malak  | https://eurostream.buzz/the-hunting-party/
-== findvideos su "1x01 - Richard Harris "
+== episodios su "6x01 - Emily in Paris - Dalla Grecia con"
+   -> 121 voci
+      findvideos | 1x01 - Emily in Paris  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x02 - Masculin Féminin  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x03 - Sexy o Sessista?  | https://eurostream.buzz/emily-in-paris/
+      findvideos | 1x04 - È Soltanto un Bacio  | https://eurostream.buzz/emily-in-paris/
+== findvideos su "1x01 - Emily in Paris "
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -73,7 +73,7 @@ Traceback (most recent call last):
   File "/tmp/kh/addon/core/servertools.py", line 50, in find_video_items
     data = unshortenit.findlinks(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Exception: Not un-shortened link: https://clicka.cc/mix/z32vk85q
+Exception: Not un-shortened link: https://clicka.cc/tv/hiza7xib
 
 Nessuna voce da riprodurre trovata
 == voci dichiarate in mainlist (3)
@@ -85,6 +85,7 @@ Nessuna voce da riprodurre trovata
    SEZIONE • Anime -> OK 18 
    SEZIONE • Aggiornamenti -> OK 20 
    SEZIONE • Archivio -> OK 18 
-   SEZIONE txt70741 … -> OK 11 
-SEZIONI: 5 ok su 5
-VERDETTO: SI FERMA A: findvideos su "1x01 - Richard Harris "
+   SEZIONE txt70741 … -> VUOTA   | ultima pagina: {'url': 'https://eurostream.buzz/?s=avatar', 'status': 403, 'byte': 5713, 'titolo_pagina': 'Just a moment...'}
+SEZIONI: 4 ok su 5
+   SEZIONE SENZA TITOLI: txt70741 … | VUOTA
+VERDETTO: SI FERMA A: findvideos su "1x01 - Emily in Paris "

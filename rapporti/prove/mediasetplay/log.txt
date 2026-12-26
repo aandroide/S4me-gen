@@ -6,11 +6,11 @@ Canale mediasetplay | indirizzo https://mediasetinfinity.mediaset.it
       peliculas | •• Tutti i Film | https://mediasetinfinity.mediaset.it/cinema
       peliculas | •• Film ultimi arrivi | https://mediasetinfinity.mediaset.it/cinema
 == lista "•• Tutti i Film"
-   -> 134 voci
+   -> 141 voci
       findvideos | Il cavaliere oscuro - Il ritorno | https://mediasetinfinity.mediaset.it/movie/ilcavaliereoscuroilritorno/il-cavaliere-oscuro-il-ritorno
       findvideos | Divergent | https://mediasetinfinity.mediaset.it/movie/divergent/divergent_F305721401000102
+      findvideos | Lo schiaccianoci | https://mediasetinfinity.mediaset.it/movie/loschiaccianoci/lo-schiaccianoci_F304366301000102
       findvideos | Dc League of Super-Pets | https://mediasetinfinity.mediaset.it/movie/dcleagueofsuperpets/dc-league-of-super-pets_F311802801000
-      findvideos | Il signore degli anelli  - Le due torri | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellileduetorri/il-signore-degli-anelli-le
 == findvideos su "Il cavaliere oscuro - Il ritorno"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -25,12 +25,12 @@ Traceback (most recent call last):
 KeyError: 'response'
 
 == lista "•• Film ultimi arrivi"
-   -> 20 voci
-      findvideos | Pets 2 - Vita da animali | https://mediasetinfinity.mediaset.it/movie/pets2vitadaanimali/pets-2-vita-da-animali_F30972160100010
-      findvideos | Dc League of Super-Pets | https://mediasetinfinity.mediaset.it/movie/dcleagueofsuperpets/dc-league-of-super-pets_F311802801000
-      findvideos | Natale a 8 bit | https://mediasetinfinity.mediaset.it/movie/natalea8bit/natale-a-8-bit_F311673101000103
-      findvideos | Kamikazen - Ultima notte a Milano | https://mediasetinfinity.mediaset.it/movie/kamikazenultimanotteamilano/kamikazen-ultima-notte-a-mila
-== findvideos su "Pets 2 - Vita da animali"
+   -> 21 voci
+      findvideos | Rex - Un cucciolo a palazzo | https://mediasetinfinity.mediaset.it/movie/rexuncuccioloapalazzo/rex-un-cucciolo-a-palazzo_F30950980
+      findvideos | Il paese di Paperino | https://mediasetinfinity.mediaset.it/movie/ilpaesedipaperino/il-paese-di-paperino_F003950501000101
+      findvideos | E allora mambo | https://mediasetinfinity.mediaset.it/movie/ealloramambo/e-allora-mambo_F008960901000101
+      findvideos | La gabbianella e il gatto | https://mediasetinfinity.mediaset.it/movie/lagabbianellaeilgatto/la-gabbianella-e-il-gatto_F00871040
+== findvideos su "Rex - Un cucciolo a palazzo"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
     r = f()
@@ -46,9 +46,9 @@ KeyError: 'response'
 == lista "•• Film più visti del giorno"
    -> 21 voci
       findvideos | Natale da chef | https://mediasetinfinity.mediaset.it/movie/nataledachef/natale-da-chef_F308484201000101
+      findvideos | Gran Torino | https://mediasetinfinity.mediaset.it/movie/grantorino/gran-torino_F301247001000102
       findvideos | Il treno dei bambini | https://mediasetinfinity.mediaset.it/movie/iltrenodeibambini/il-treno-dei-bambini_F313598501000101
-      findvideos | Miracolo nella 34a strada | https://mediasetinfinity.mediaset.it/movie/miracolonella34astrada/miracolo-nella-34a-strada_F0062620
-      findvideos | Il signore degli anelli - La compagnia dell'anello | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellilacompagniadellanello/il-signore-degl
+      findvideos | Il signore degli anelli  - Le due torri | https://mediasetinfinity.mediaset.it/movie/ilsignoredeglianellileduetorri/il-signore-degli-anelli-le
 == findvideos su "Natale da chef"
 Traceback (most recent call last):
   File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
@@ -90,39 +90,39 @@ Nessuna voce da riprodurre trovata
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 40 
    SEZIONE Replay -> OK 20 
-   SEZIONE •• Tutti i Film -> OK 43 
+   SEZIONE •• Tutti i Film -> OK 50 
    SEZIONE •• Film ultimi arrivi -> OK 10 
    SEZIONE •• Film più visti del giorno -> OK 10 
    SEZIONE •• Film da non perdere -> OK 20 
    SEZIONE •• Tutte le Serie TV -> OK 6 
    SEZIONE The O.C. -> OK 2 
-   SEZIONE Il Gattopardo -> OK 2 
    SEZIONE Viola come il mare - Terza stagione -> OK 4 
+   SEZIONE I Simpson -> OK 3 
    SEZIONE •• Fiction e Serie Tv del momento -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE The O.C. -> OK 2 
    SEZIONE My Sweet Lie -> OK 6 
    SEZIONE •• Le serie di Mediaset Infinity -> SOTTOMENU  
-   SEZIONE Love For Rent -> OK 3 
    SEZIONE La promessa -> OK 7 
-   SEZIONE Beautiful -> OK 6 
+   SEZIONE Love For Rent -> OK 3 
+   SEZIONE Forbidden Fruit 5 -> OK 4 
    SEZIONE •• Soap del momento -> SOTTOMENU  
    SEZIONE •• TV Movie italiani -> OK 20 
    SEZIONE One Piece 18 -> OK 2 
    SEZIONE Orizzonti Pokémon -> OK 3 
-   SEZIONE Captain Tsubasa -> OK 52 
+   SEZIONE Captain Tsubasa 2 -> OK 8 
    SEZIONE •• Animazione Made in Japan -> SOTTOMENU  
-   SEZIONE I Simpson -> OK 1 
-   SEZIONE NCIS: Los Angeles 8 -> OK 8 
-   SEZIONE Law & Order: Unità speciale 18 -> OK 8 
+   SEZIONE I Simpson -> OK 3 
+   SEZIONE NCIS: Los Angeles 8 -> OK 6 
+   SEZIONE Law & Order: Unità speciale 18 -> OK 6 
    SEZIONE •• Serie TV Piu Viste -> SOTTOMENU  
    SEZIONE Love For Rent -> OK 3 
    SEZIONE Forbidden Fruit 5 -> OK 4 
-   SEZIONE Tutto per la mia famiglia 3 -> OK 4 
+   SEZIONE Love is in the air -> OK 7 
    SEZIONE •• Serie Turche -> SOTTOMENU  
+   SEZIONE Concerto di Natale 2026 -> OK 3 
    SEZIONE Il Volo - Christmas Night -> OK 2 
    SEZIONE Panariello sotto l'albero 2026 -> OK 4 
-   SEZIONE Club dell'1% - La risposta è sotto i vostri occhi -> OK 4 
    SEZIONE •• Programmi TV Prima serata -> SOTTOMENU  
    SEZIONE La ruota della fortuna 2025/2026 -> OK 5 
    SEZIONE OK, il prezzo è giusto! -> OK 4 
@@ -133,23 +133,23 @@ Nessuna voce da riprodurre trovata
    SEZIONE The Perfect Pitch -> OK 2 
    SEZIONE •• Talent e reality -> SOTTOMENU  
    SEZIONE Lo straordinario mondo di Gumball -> OK 10 
-   SEZIONE Teen Titans Go! -> OK 7 
-   SEZIONE Orizzonti Pokémon -> OK 3 
+   SEZIONE Teen Titans Go! -> OK 9 
+   SEZIONE Looney Tunes Cartoons -> OK 5 
    SEZIONE •• Kids Boing -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
-   SEZIONE Simone -> OK 25 
+   SEZIONE Simone -> OK 15 
    SEZIONE Hey Duggee -> OK 11 
    SEZIONE Paw Patrol -> OK 5 
    SEZIONE •• Kids Cartoonito -> SOTTOMENU  
-   SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Holly e Benji Forever -> OK 52 
+   SEZIONE C'era una volta... Pollon -> OK 51 
    SEZIONE Evelyn e la magia di un sogno d'amore -> OK 41 
    SEZIONE •• Kids Evergreen -> SOTTOMENU  
-   SEZIONE •• Tutti i Documentari -> OK 16 
+   SEZIONE •• Tutti i Documentari -> OK 17 
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE Fuori le prove! - Indagini ai confini della realtà 2 -> OK 16 
-   SEZIONE Lo sapevi che? 2024 -> OK 25 
    SEZIONE Vietato entrare! - I luoghi più segreti del mondo -> OK 5 
+   SEZIONE Lo sapevi che? 2024 -> OK 25 
    SEZIONE •• Documentari più visti -> SOTTOMENU  
       PROBLEMA: il tasto Successivo ha tipo undefined e appare come cartella
    SEZIONE •• Film Documentari di Focus -> OK 20 
