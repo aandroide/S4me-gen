@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 1, CORRETTO IN PARTE 1, ROTTO 3, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, CLOUDFLARE 11, NON VERIFICATO 6, OK 15, SENZA INDIRIZZO 6
+Riepilogo: CORRETTO 1, CORRETTO IN PARTE 1, ROTTO 3, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, CLOUDFLARE 11, NON VERIFICATO 5, OK 16, SENZA INDIRIZZO 6
 
 ## CORRETTO (1)
 
@@ -29,13 +29,6 @@ Sito: http://cinestore.cinetecadibologna.it
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 
 ## ROTTO (3)
-
-### accuradio
-Sito: https://www.accuradio.com
-- indirizzo scritto nel canale: https://www.accuradio.com
-- ROTTO: peliculas / | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html
--   nessuna regex sostitutiva trovata automaticamente in /
 
 ### dreamsub
 Sito: https://www.animeworld.ac
@@ -66,6 +59,19 @@ Sito: https://metalvideo.com
 -   campione della pagina salvato in rapporti/correzioni/metalvideo/pagina_peliculas_videos_top.html
 -   nessuna regex sostitutiva trovata automaticamente in /videos/top
 
+### raiplay
+Sito: https://www.raiplay.it
+- OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata
+- OK: https://www.raiplay.it/dirette | html
+- OK: https://www.raiplay.it/guidatv.json | json, struttura invariata
+- OK: https://www.raiplay.it/guidatv | html
+- OK: https://www.raiplay.it/tipologia/film/index.json | json, struttura invariata
+- OK: https://www.raiplay.it/film | html
+- PROBLEMA: https://www.raiplay.it/tipologia/serieitaliane/index.json | chiavi sparite che il canale legge: contents[].info.description, contents[].layout
+- OK: https://www.raiplay.it/serieitaliane | html
+- OK: https://www.raiplay.it/tipologia/serieinternazionali/index.json | json, struttura invariata
+- OK: https://www.raiplay.it/serieinternazionali | html
+
 ## DOMINIO PARCHEGGIATO (4)
 
 ### animealtadefinizione
@@ -82,15 +88,15 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27486 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27681 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5186 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5194 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5214 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5182 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5190 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5210 byte): non e un cambio di struttura
 - peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5203 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (10)
@@ -181,13 +187,7 @@ Sito: https://tanti-film.blog
 Sito: https://toonitalia.xyz
 - FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Timeout after 60.0 seconds. (https://toonitalia.xyz)
 
-## NON VERIFICATO (6)
-
-### animeunity
-Sito: https://animeunity.cv
-- home https://animeunity.cv: FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl
-- non controllabile senza parametri: https://animeunity.cv/archive (FlareSolverr non ha superato la challenge: Error: Error solving the challenge. Cloudflare has blocked this request. Probabl)
-- nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
+## NON VERIFICATO (5)
 
 ### aniplay
 Sito: https://aniplay.co
@@ -212,7 +212,12 @@ Sito: https://apibay.org
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (15)
+## OK (16)
+
+### accuradio
+Sito: https://www.accuradio.com
+- indirizzo scritto nel canale: https://www.accuradio.com
+- OK: peliculas / | 48 risultati
 
 ### animesaturn
 Sito: https://www.animesaturn.net
@@ -221,11 +226,15 @@ Sito: https://www.animesaturn.net
 - OK: peliculas /filter?languages=jp | 30 risultati
 - OK: peliculas /filter?sort=best_rated | 30 risultati
 
+### animeunity
+Sito: https://animeunity.cv
+- OK: https://animeunity.cv/archive | inertia
+
 ### animeworld
 Sito: https://www.animeworld.ac
 - OK: peliculas /filter?sort= | 40 risultati
 - OK: peliculas /ongoing | 40 risultati
-- OK: peliculas /updated | 79 risultati
+- OK: peliculas /updated | 80 risultati
 - OK: peliculas /newest | 40 risultati
 
 ### bt4g
@@ -288,21 +297,8 @@ Sito: https://pluto.tv
 - OK: https://pluto.tv | html
 - OK: https://pluto.tv/ | html
 
-### raiplay
-Sito: https://www.raiplay.it
-- OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata
-- OK: https://www.raiplay.it/dirette | html
-- OK: https://www.raiplay.it/guidatv.json | json, struttura invariata
-- OK: https://www.raiplay.it/guidatv | html
-- attenzione: https://www.raiplay.it/tipologia/film/index.json | chiavi sparite (non lette dal canale): contents[].contents[].rights_management.rights.drm, contents[].contents[].rights_management.rights.drm.Diretta, contents[].contents[].rights_management.rights.drm.VOD
-- OK: https://www.raiplay.it/film | html
-- OK: https://www.raiplay.it/tipologia/serieitaliane/index.json | json, struttura invariata
-- OK: https://www.raiplay.it/serieitaliane | html
-- OK: https://www.raiplay.it/tipologia/serieinternazionali/index.json | json, struttura invariata
-- OK: https://www.raiplay.it/serieinternazionali | html
-
 ### streamingcommunity
-Sito: https://streamingcommunityz.prof
+Sito: https://streamingcommunityz.phd
 - OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Archivio | 60 titoli in props.titles
