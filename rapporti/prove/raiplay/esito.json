@@ -72,7 +72,7 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str16 26 str32",
+     "voce": "str17 27 str32",
      "azione": "replayChannels",
      "esito": "SOTTOMENU",
      "sottovoci": 15,
@@ -92,10 +92,37 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
+       "esito": "ERRORE MissingSchema",
        "pagine": []
       }
      ]
+    },
+    {
+     "voce": "str16 26 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ],
+     "pagine": []
     },
     {
      "voce": "str15 25 str32",
@@ -118,34 +145,8 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 28
-      }
-     ]
-    },
-    {
-     "voce": "str14 24 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 29
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 28
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "OK",
-       "titoli": 31
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       }
      ]
     }
@@ -161,7 +162,7 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Da non perdere",
@@ -181,8 +182,14 @@
    "voce": "Serie italiane",
    "azione": "menu",
    "esito": "SOTTOMENU",
-   "sottovoci": 11,
+   "sottovoci": 12,
    "figli": [
+    {
+     "voce": "rec rp scelte per il tuo weekend",
+     "azione": "peliculas",
+     "esito": "VUOTA",
+     "pagine": []
+    },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
@@ -191,12 +198,6 @@
     },
     {
      "voce": "Serie Original RaiPlay",
-     "azione": "peliculas",
-     "esito": "OK",
-     "titoli": 25
-    },
-    {
-     "voce": "Serie tratte da libri",
      "azione": "peliculas",
      "esito": "OK",
      "titoli": 25
@@ -239,13 +240,13 @@
      "voce": "Intrattenimento",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 29
     },
     {
      "voce": "Territori e itinerari",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 34
+     "titoli": 35
     },
     {
      "voce": "Approfondimento",
@@ -265,7 +266,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 26
+     "titoli": 27
     },
     {
      "voce": "Docu-serie Original",
@@ -291,13 +292,13 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 45
+     "titoli": 44
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 49
+     "titoli": 47
     },
     {
      "voce": "I Cult dei Bambini",
@@ -343,7 +344,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 35
+     "titoli": 36
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -447,7 +448,7 @@
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
    "byte": 597,
-   "secondi": 0.5,
+   "secondi": 0.4,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }
