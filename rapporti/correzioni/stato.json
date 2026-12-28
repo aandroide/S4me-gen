@@ -88,7 +88,7 @@
   "canale": "animeunity",
   "stato": "OK",
   "dettagli": [
-   "OK: https://animeunity.cv/archive | inertia"
+   "OK: https://animeunity.cv/archive | inertia, struttura invariata"
   ],
   "correzione": false,
   "host": "https://animeunity.cv"
@@ -176,7 +176,7 @@
   "stato": "BLOCCO ANTI BOT",
   "dettagli": [
    "peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5182 byte): non e un cambio di struttura",
-   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5190 byte): non e un cambio di struttura",
+   "peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5194 byte): non e un cambio di struttura",
    "peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5210 byte): non e un cambio di struttura",
    "peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo \"redirecting...\", 0 link, 5203 byte): non e un cambio di struttura"
   ],
@@ -284,21 +284,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spirit-circle.oGUu5/u7QhbCGohx",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/star-detective-precure.quYaR/6RB0ksHTTj",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/AgxlPE6l6D",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/touhai-ura-rate-mahjong-touhairoku.2Ib1T/navUsC8g9y",
+      "thumb": "https://img.animeworld.ac/locandine/2Ib1T.jpg",
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/FYBWiwNc60",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/dragon-ball-super-beerus.Lmyxo/DFx63mMGMM",
+      "thumb": "https://img.animeworld.ac/locandine/Lmyxo.jpg?0",
+      "title": "Dragon Ball Super: Beerus",
       "lang": null
      }
     ],
@@ -313,21 +313,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spirit-circle.oGUu5/u7QhbCGohx",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/star-detective-precure.quYaR/6RB0ksHTTj",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/AgxlPE6l6D",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/touhai-ura-rate-mahjong-touhairoku.2Ib1T/navUsC8g9y",
+      "thumb": "https://img.animeworld.ac/locandine/2Ib1T.jpg",
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/FYBWiwNc60",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/dragon-ball-super-beerus.Lmyxo/DFx63mMGMM",
+      "thumb": "https://img.animeworld.ac/locandine/Lmyxo.jpg?0",
+      "title": "Dragon Ball Super: Beerus",
       "lang": null
      }
     ],
@@ -342,21 +342,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spirit-circle.oGUu5/u7QhbCGohx",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/star-detective-precure.quYaR/6RB0ksHTTj",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/AgxlPE6l6D",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/touhai-ura-rate-mahjong-touhairoku.2Ib1T/navUsC8g9y",
+      "thumb": "https://img.animeworld.ac/locandine/2Ib1T.jpg",
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/FYBWiwNc60",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/dragon-ball-super-beerus.Lmyxo/DFx63mMGMM",
+      "thumb": "https://img.animeworld.ac/locandine/Lmyxo.jpg?0",
+      "title": "Dragon Ball Super: Beerus",
       "lang": null
      }
     ],
@@ -371,21 +371,21 @@
     "patron": "<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a [^>]*?href=\"(?P<url>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<img [^>]*?src=\"(?P<thumb>[^\"]+)\"(?:(?!<div(?=[^>]*class=\"(?:[^\"]*\\s)?item(?:\\s[^\"]*)?\")).)*?<a(?=[^>]*class=\"(?:[^\"]*\\s)?name(?:\\s[^\"]*)?\")[^>]*>\\s*(?:<[^>]+>\\s*)*(?P<title>[^<]+?)(?:\\s*\\((?P<lang>ITA|SUB[\\ \\-]?ITA|Sub[\\ \\-]?Ita)\\))?\\s*<",
     "esempi": [
      {
-      "url": "/play/spirit-circle.oGUu5/u7QhbCGohx",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/star-detective-precure.quYaR/6RB0ksHTTj",
+      "thumb": "https://img.animeworld.ac/locandine/quYaR.jpg",
+      "title": "Star Detective Pretty Cure!",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/AgxlPE6l6D",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/touhai-ura-rate-mahjong-touhairoku.2Ib1T/navUsC8g9y",
+      "thumb": "https://img.animeworld.ac/locandine/2Ib1T.jpg",
+      "title": "Touhai: Ura Rate Mahjong Touhairoku",
       "lang": null
      },
      {
-      "url": "/play/spirit-circle.oGUu5/FYBWiwNc60",
-      "thumb": "https://img.animeworld.ac/locandine/oGUu5.png",
-      "title": "Spirit Circle",
+      "url": "/play/dragon-ball-super-beerus.Lmyxo/DFx63mMGMM",
+      "thumb": "https://img.animeworld.ac/locandine/Lmyxo.jpg?0",
+      "title": "Dragon Ball Super: Beerus",
       "lang": null
      }
     ],
@@ -628,7 +628,7 @@
  },
  {
   "canale": "raiplay",
-  "stato": "ROTTO",
+  "stato": "OK",
   "dettagli": [
    "OK: https://www.raiplay.it/palinsesto/onAir.json | json, struttura invariata",
    "OK: https://www.raiplay.it/dirette | html",
@@ -636,7 +636,7 @@
    "OK: https://www.raiplay.it/guidatv | html",
    "OK: https://www.raiplay.it/tipologia/film/index.json | json, struttura invariata",
    "OK: https://www.raiplay.it/film | html",
-   "PROBLEMA: https://www.raiplay.it/tipologia/serieitaliane/index.json | chiavi sparite che il canale legge: contents[].info.description, contents[].layout",
+   "OK: https://www.raiplay.it/tipologia/serieitaliane/index.json | json, struttura invariata",
    "OK: https://www.raiplay.it/serieitaliane | html",
    "OK: https://www.raiplay.it/tipologia/serieinternazionali/index.json | json, struttura invariata",
    "OK: https://www.raiplay.it/serieinternazionali | html"
@@ -648,7 +648,7 @@
   "canale": "serietvu",
   "stato": "DOMINIO PARCHEGGIATO",
   "dettagli": [
-   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27681 | titolo: nessuno"
+   "la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase \"abovedomains\" | link: 1 | dimensione: 27402 | titolo: nessuno"
   ],
   "correzione": false,
   "host": "http://ww1.serietvu.live"
@@ -668,7 +668,7 @@
    "OK: serie di esempio /it/titles/10537-harry-potter | 1 stagioni, 2 episodi nella prima"
   ],
   "correzione": false,
-  "host": "https://streamingcommunityz.phd"
+  "host": "https://streamingcommunityz.lighting"
  },
  {
   "canale": "streamingita",
