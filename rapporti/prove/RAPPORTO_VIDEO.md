@@ -1,8 +1,8 @@
 # Controllo fino al video
 
-Riepilogo: ARRIVA AL VIDEO 6, SI FERMA AL SERVER O AL VIDEO 2, SI FERMA PRIMA DEL VIDEO 48, SENZA ESITO 2
+Riepilogo: ARRIVA AL VIDEO 7, SI FERMA AL SERVER O AL VIDEO 2, SI FERMA PRIMA DEL VIDEO 47, SENZA ESITO 2
 
-## ARRIVA AL VIDEO (6)
+## ARRIVA AL VIDEO (7)
 
 ### animesaturn
 Sito: https://www.animesaturn.net | verdetto: ARRIVA AL VIDEO
@@ -24,8 +24,12 @@ Sito: http://cinestore.cinetecadibologna.it | verdetto: ARRIVA AL VIDEO
 Sito:  | verdetto: ARRIVA AL VIDEO
 - server directo: VIDEO OK m3u8 206
 
+### raiplay
+Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
+- server directo: VIDEO OK m3u8 206
+
 ### streamingcommunity
-Sito: https://streamingcommunityz.lighting | verdetto: ARRIVA AL VIDEO
+Sito: https://streamingcommunityz.charity | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
 ## SI FERMA AL SERVER O AL VIDEO (2)
@@ -39,7 +43,7 @@ Sito: https://cb01official.uno | verdetto: SI FERMA AL SERVER O AL VIDEO: VIDEO 
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 - server mixdrop: VIDEO NON RAGGIUNGIBILE HTTP 403
 
-## SI FERMA PRIMA DEL VIDEO (48)
+## SI FERMA PRIMA DEL VIDEO (47)
 
 ### 1337x
 Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
@@ -49,7 +53,8 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 ### accuradio
 Sito:  | verdetto: SI FERMA A: lista "Most Popular "
 - passo "lista "Most Popular "": VUOTO 
-- passo "lista "Channel of the Day: "Classical Light & L"": VUOTO 
+- passo "lista ""Curator's Choice: Barb's Holiday Greeti"": VUOTO 
+- passo "lista "Channel of the Day: "Motown Sound featur"": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -131,10 +136,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Fuga dal domani "
-- passo "findvideos su "1x01 - Fuga dal domani "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/spbeib0rku41 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Nascosti nella neve (Parte 1) "
+- passo "findvideos su "1x01 - Nascosti nella neve (Parte 1) "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/eu6mzyxa 
 - passo "episodios su "Spider-Man - L’uomo ragno (Saga"": VUOTO 
-- passo "findvideos su "1x01 - Episodio 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/r91wnwgd5skg 
+- passo "findvideos su "1x01 - È fatta "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/bsa2u39w 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
@@ -215,7 +220,7 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Divergent"
 - passo "findvideos su "Divergent"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Taddeo l'esploratore e la tavola di smer"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Babe: maialino coraggioso"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 - passo "findvideos su "Natale da chef"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
@@ -238,12 +243,6 @@ Sito: https://piratestreaming.design | verdetto: SI FERMA A: lista "• Film"
 
 ### plutotv
 Sito: https://pluto.tv/us/watch/live-tv | verdetto: SI FERMA A: ultimo passo, nessuna voce da riprodurre
-
-### raiplay
-Sito: https://www.raiplay.it | verdetto: SI FERMA A: findvideos su "A caccia del vedovo d'oro"
-- passo "findvideos su "A caccia del vedovo d'oro"": ERRORE equests.get(item.video_url).json()           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
-- passo "genres su "Serie sottotitolate"": ERRORE url)).json()['contents']             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
-- passo "genres su "Serie sottotitolate"": ERRORE url)).json()['contents']             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
 
 ### serietvu
 Sito: http://ww1.serietvu.live/?sub1=47fb879a-5325-11ee-94a7-cc35006f53d1 | verdetto: SI FERMA A: lista "• Serie TV"

@@ -25,45 +25,24 @@
   {
    "passo": "peliculas su \"A\"",
    "esito": "OK",
-   "voci": 12
+   "voci": 14
   },
   {
    "passo": "findvideos su \"A caccia del vedovo d'oro\"",
-   "esito": "ERRORE",
-   "errore": "r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/raiplay.py\", line 258, in findvideos\n    res = requests.get(item.video_url).json()\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"
-  },
-  {
-   "passo": "lista \"Serie italiane\"",
    "esito": "OK",
-   "voci": 11
-  },
-  {
-   "passo": "menu su \"Generi serie italiane\"",
-   "esito": "OK",
-   "voci": 11
-  },
-  {
-   "passo": "genres su \"Serie sottotitolate\"",
-   "esito": "ERRORE",
-   "errore": " or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/raiplay.py\", line 72, in genres\n    items = requests.get(getUrl(item.genre_url)).json()['contents']\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"
-  },
-  {
-   "passo": "lista \"Serie Internazionali\"",
-   "esito": "OK",
-   "voci": 7
-  },
-  {
-   "passo": "menu su \"Generi\"",
-   "esito": "OK",
-   "voci": 7
-  },
-  {
-   "passo": "genres su \"Serie sottotitolate\"",
-   "esito": "ERRORE",
-   "errore": " or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/raiplay.py\", line 72, in genres\n    items = requests.get(getUrl(item.genre_url)).json()['contents']\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"
+   "voci": 1
   }
  ],
- "video": [],
+ "video": [
+  {
+   "server": "directo",
+   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798552343~exp=1798552643~acl=",
+   "tipo": "film",
+   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798552343~exp=1798552643~acl=",
+   "esito": "VIDEO OK",
+   "dettaglio": "m3u8 206"
+  }
+ ],
  "menu_dichiarato": [
   "top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])",
   "top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])",
@@ -89,9 +68,35 @@
   {
    "voce": "Replay",
    "azione": "replayMenu",
-   "esito": "SOTTOMENU SENZA TITOLI",
+   "esito": "SOTTOMENU",
    "sottovoci": 7,
    "figli": [
+    {
+     "voce": "str12 29 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 17
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      }
+     ]
+    },
     {
      "voce": "str11 28 str32",
      "azione": "replayChannels",
@@ -101,7 +106,7 @@
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
+       "esito": "ERRORE MissingSchema",
        "pagine": []
       },
       {
@@ -145,36 +150,8 @@
       }
      ],
      "pagine": []
-    },
-    {
-     "voce": "str16 26 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
     }
-   ],
-   "pagine": []
+   ]
   },
   {
    "voce": "Film",
@@ -186,13 +163,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 32
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 29
+     "titoli": 31
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -238,7 +215,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 25
+     "titoli": 26
     },
     {
      "voce": "Drama",
@@ -290,7 +267,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 28
+     "titoli": 23
     },
     {
      "voce": "Docu-serie Original",
@@ -316,13 +293,13 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 46
+     "titoli": 47
     },
     {
      "voce": "Popcorn & Slitte",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 50
+     "titoli": 48
     },
     {
      "voce": "I Cult dei Bambini",
@@ -411,13 +388,13 @@
       {
        "voce": "Sceneggiati",
        "azione": "genres",
-       "esito": "ERRORE JSONDecodeError",
+       "esito": "VUOTA",
        "pagine": []
       },
       {
        "voce": "Programmi",
        "azione": "genres",
-       "esito": "ERRORE JSONDecodeError",
+       "esito": "VUOTA",
        "pagine": []
       },
       {
@@ -458,7 +435,16 @@
    "pagine": []
   }
  ],
- "sezioni_riepilogo": "11 ok su 14",
- "rete": [],
- "verdetto": "SI FERMA A: findvideos su \"A caccia del vedovo d'oro\""
+ "sezioni_riepilogo": "12 ok su 14",
+ "rete": [
+  {
+   "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
+   "status": 200,
+   "byte": 1453,
+   "secondi": 0.4,
+   "titolo_pagina": "",
+   "file": "pagine/01.html"
+  }
+ ],
+ "verdetto": "ARRIVA AL VIDEO"
 }

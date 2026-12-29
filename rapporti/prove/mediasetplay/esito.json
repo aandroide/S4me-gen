@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 140
+   "voci": 141
   },
   {
    "passo": "findvideos su \"Divergent\"",
@@ -23,7 +23,7 @@
    "voci": 21
   },
   {
-   "passo": "findvideos su \"Taddeo l'esploratore e la tavola di smer\"",
+   "passo": "findvideos su \"Babe: maialino coraggioso\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 51
+   "titoli": 54
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -166,12 +166,6 @@
    "sottovoci": 20,
    "figli": [
     {
-     "voce": "Far away 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 4
-    },
-    {
      "voce": "Love For Rent",
      "azione": "epmenu",
      "esito": "OK",
@@ -182,6 +176,12 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 7
+    },
+    {
+     "voce": "Tutto per la mia famiglia 3",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
     }
    ]
   },
@@ -207,19 +207,19 @@
      "voce": "I Simpson",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 3
+     "titoli": 4
     },
     {
      "voce": "Law & Order: Unità speciale 18",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     },
     {
-     "voce": "NCIS: Los Angeles 8",
+     "voce": "Cold Case - Delitti irrisolti 4",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 6
+     "titoli": 4
     }
    ]
   },
@@ -236,16 +236,16 @@
      "titoli": 4
     },
     {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
-    },
-    {
      "voce": "Tutto per la mia famiglia 3",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
+    },
+    {
+     "voce": "Love For Rent",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
     }
    ]
   },
@@ -255,6 +255,12 @@
    "esito": "SOTTOMENU",
    "sottovoci": 20,
    "figli": [
+    {
+     "voce": "Club dell'1% - La risposta è sotto i vostri occhi",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
     {
      "voce": "Zelig On - Autunno 2026",
      "azione": "epmenu",
@@ -266,12 +272,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Concerto di Natale 2026",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
     }
    ]
   },
@@ -308,16 +308,16 @@
    "sottovoci": 100,
    "figli": [
     {
-     "voce": "Amici 26",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 10
-    },
-    {
      "voce": "Club dell'1% - La risposta è sotto i vostri occhi",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
+    },
+    {
+     "voce": "Amici 26",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 10
     },
     {
      "voce": "The Perfect Pitch",
@@ -346,7 +346,7 @@
      "voce": "Teen Titans Go!",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 13
+     "titoli": 9
     },
     {
      "voce": "Orizzonti Pokémon",
@@ -372,7 +372,7 @@
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 7
+     "titoli": 8
     },
     {
      "voce": "Paw Patrol",
@@ -389,16 +389,16 @@
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "Holly e Benji Forever",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 52
-    },
-    {
      "voce": "C'era una volta... Pollon",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 51
+    },
+    {
+     "voce": "Holly e Benji Forever",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 52
     },
     {
      "voce": "Evelyn e la magia di un sogno d'amore",
@@ -415,7 +415,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 19
+   "titoli": 18
   },
   {
    "voce": "•• Documentari più visti",
@@ -427,22 +427,22 @@
    "sottovoci": 20,
    "figli": [
     {
+     "voce": "Piramidi di Giza: che cosa c'è sotto?",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 2
+    },
+    {
      "voce": "Vietato entrare! - I luoghi più segreti del mondo",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     },
     {
      "voce": "Lo sapevi che? 2024",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 25
-    },
-    {
-     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 16
     }
    ]
   },

@@ -24,129 +24,16 @@ Canale raiplay | indirizzo https://www.raiplay.it
       peliculas | C | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
       peliculas | D | https://www.raiplay.it/genere/Film-Sottotitolati-7bae8112-bc92-4892-816f-67078c1354eb.html
 == peliculas su "A"
-   -> 12 voci
+   -> 14 voci
       findvideos | A caccia del vedovo d'oro | https://www.raiplay.it/programmi/acacciadelvedovodoro
       findvideos | A ciascuno il suo | https://www.raiplay.it/programmi/aciascunoilsuo
       findvideos | A mano disarmata | https://www.raiplay.it/programmi/amanodisarmata
       findvideos | A un passo dalla verità | https://www.raiplay.it/programmi/aunpassodallaverita
 == findvideos su "A caccia del vedovo d'oro"
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1116, in json
-    return complexjson.loads(self.text, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
-    return _default_decoder.decode(s)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
-    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 356, in raw_decode
-    raise JSONDecodeError("Expecting value", s, err.value) from None
-json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
-    r = f()
-        ^^^
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 148, in <lambda>
-    r = passo('%s su "%s"' % (it.action, re.sub(r'\[[^\]]*\]', '', it.title or '')[:40]), lambda: f(it))
-                                                                                                  ^^^^^
-  File "/tmp/kh/addon/channels/raiplay.py", line 258, in findvideos
-    res = requests.get(item.video_url).json()
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1120, in json
-    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
-requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-== lista "Serie italiane"
-   -> 11 voci
-      peliculas | Da non perdere | https://www.raiplay.it/serieitaliane
-      peliculas | Serie Original RaiPlay | https://www.raiplay.it/serieitaliane
-      peliculas | Serie tratte da libri | https://www.raiplay.it/serieitaliane
-      peliculas | Crimini e misfatti | https://www.raiplay.it/serieitaliane
-== menu su "Generi serie italiane"
-   -> 11 voci
-      genres | Serie sottotitolate | https://www.raiplay.it/genere/Serie-Sottotitolate-70526feb-348f-4a57-94c7-e570aa24b926.html
-      genres | Drammatico | https://www.raiplay.it/genere/Fiction---Drammatico-a25e89bc-d7e3-4ce4-a6c5-d8e081fc49d7.html
-      genres | Commedia | https://www.raiplay.it/genere/Fiction---Commedia-0a2e1a90-b257-4ae6-9695-8e4338cc320c.html
-      genres | Sentimentale | https://www.raiplay.it/genere/Fiction---Sentimentale-719f377c-b684-49e6-8360-0ec2008929f5.html
-== genres su "Serie sottotitolate"
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1116, in json
-    return complexjson.loads(self.text, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
-    return _default_decoder.decode(s)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
-    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 356, in raw_decode
-    raise JSONDecodeError("Expecting value", s, err.value) from None
-json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
-    r = f()
-        ^^^
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 148, in <lambda>
-    r = passo('%s su "%s"' % (it.action, re.sub(r'\[[^\]]*\]', '', it.title or '')[:40]), lambda: f(it))
-                                                                                                  ^^^^^
-  File "/tmp/kh/addon/channels/raiplay.py", line 72, in genres
-    items = requests.get(getUrl(item.genre_url)).json()['contents']
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1120, in json
-    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
-requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-== lista "Serie Internazionali"
-   -> 7 voci
-      peliculas | Da non perdere | https://www.raiplay.it/serieinternazionali
-      peliculas | Drama | https://www.raiplay.it/serieinternazionali
-      peliculas | Serie Original RaiPlay | https://www.raiplay.it/serieinternazionali
-      peliculas | Crime | https://www.raiplay.it/serieinternazionali
-== menu su "Generi"
-   -> 7 voci
-      genres | Serie sottotitolate | https://www.raiplay.it/genere/Serie-Sottotitolate-70526feb-348f-4a57-94c7-e570aa24b926.html
-      genres | Giallo e Crime | https://www.raiplay.it/genere/SerieTv---Crime-f0b4ad99-41ae-48a1-86df-98657c0595da.html
-      genres | Commedia | https://www.raiplay.it/genere/SerieTv---Commedia-57032be3-798f-4d8e-99ad-02af03fde527.html
-      genres | Drammatico | https://www.raiplay.it/genere/Serie-TV---Drammatico-5e16c634-2077-45e3-8087-db64dbecdc73.html
-== genres su "Serie sottotitolate"
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1116, in json
-    return complexjson.loads(self.text, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
-    return _default_decoder.decode(s)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
-    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 356, in raw_decode
-    raise JSONDecodeError("Expecting value", s, err.value) from None
-json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 86, in passo
-    r = f()
-        ^^^
-  File "/home/runner/work/S4me-gen/S4me-gen/strumenti/prova_video.py", line 148, in <lambda>
-    r = passo('%s su "%s"' % (it.action, re.sub(r'\[[^\]]*\]', '', it.title or '')[:40]), lambda: f(it))
-                                                                                                  ^^^^^
-  File "/tmp/kh/addon/channels/raiplay.py", line 72, in genres
-    items = requests.get(getUrl(item.genre_url)).json()['contents']
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1120, in json
-    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
-requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-
-Nessuna voce da riprodurre trovata
+   -> 1 voci
+      play | A caccia del vedovo d'oro | https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
+== risoluzione directo https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5
+   -> VIDEO OK m3u8 206 
 == voci dichiarate in mainlist (13)
     top | ('Dirette {bold}', ['/dirette', 'live', '/palinsesto/onAir.json'])
     top | ('Replay {bold}', ['/guidatv', 'replayMenu', '/guidatv.json'])
@@ -163,7 +50,11 @@ Nessuna voce da riprodurre trovata
     menu | ('Rai Italy{bold tv}', ['/raiitaly', 'menu', '/tipologia/raiitaly/index.json'])
 == controllo di tutte le sezioni
    SEZIONE Dirette -> OK 15 
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
+   SEZIONE Rai 1 -> OK 17 
+   SEZIONE Rai 2 -> ERRORE JSONDecodeError
+   SEZIONE Rai 3 -> ERRORE JSONDecodeError
+   SEZIONE str12 29 str32 -> SOTTOMENU  
+   SEZIONE Rai 1 -> ERRORE MissingSchema
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> ERRORE JSONDecodeError
    SEZIONE str11 28 str32 -> SOTTOMENU SENZA TITOLI  
@@ -171,20 +62,16 @@ Nessuna voce da riprodurre trovata
    SEZIONE Rai 2 -> ERRORE JSONDecodeError
    SEZIONE Rai 3 -> ERRORE MissingSchema
    SEZIONE str17 27 str32 -> SOTTOMENU SENZA TITOLI  
-   SEZIONE Rai 1 -> ERRORE JSONDecodeError
-   SEZIONE Rai 2 -> ERRORE JSONDecodeError
-   SEZIONE Rai 3 -> ERRORE JSONDecodeError
-   SEZIONE str16 26 str32 -> SOTTOMENU SENZA TITOLI  
-   SEZIONE Replay -> SOTTOMENU SENZA TITOLI  
-   SEZIONE Novità -> OK 28 
-   SEZIONE Da non perdere -> OK 29 
+   SEZIONE Replay -> SOTTOMENU  
+   SEZIONE Novità -> OK 32 
+   SEZIONE Da non perdere -> OK 31 
    SEZIONE Il mito Marilyn  - I grandi successi -> OK 10 
    SEZIONE Film -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 28 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie tratte da libri -> OK 25 
    SEZIONE Serie italiane -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 25 
+   SEZIONE Da non perdere -> OK 26 
    SEZIONE Drama -> OK 13 
    SEZIONE Serie Original RaiPlay -> OK 25 
    SEZIONE Serie Internazionali -> SOTTOMENU  
@@ -192,12 +79,12 @@ Nessuna voce da riprodurre trovata
    SEZIONE Territori e itinerari -> OK 35 
    SEZIONE Approfondimento -> OK 32 
    SEZIONE Programmi TV -> SOTTOMENU  
-   SEZIONE Da non perdere -> OK 28 
+   SEZIONE Da non perdere -> OK 23 
    SEZIONE Docu-serie Original -> OK 29 
    SEZIONE Documentari Original -> OK 26 
    SEZIONE Documentari -> SOTTOMENU  
-   SEZIONE I regali di RaiPlay Bambini -> OK 46 
-   SEZIONE Popcorn & Slitte -> OK 50 
+   SEZIONE I regali di RaiPlay Bambini -> OK 47 
+   SEZIONE Popcorn & Slitte -> OK 48 
    SEZIONE I Cult dei Bambini -> OK 23 
    SEZIONE Bambini -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 38 
@@ -210,8 +97,8 @@ Nessuna voce da riprodurre trovata
    SEZIONE Musica e Teatro -> SOTTOMENU  
    SEZIONE Da non perdere -> OK 24 
    SEZIONE BiblioTeche -> OK 24 
-   SEZIONE Sceneggiati -> ERRORE JSONDecodeError
-   SEZIONE Programmi -> ERRORE JSONDecodeError
+   SEZIONE Sceneggiati -> VUOTA  
+   SEZIONE Programmi -> VUOTA  
    SEZIONE Varietà -> VUOTA  
    SEZIONE Generi -> SOTTOMENU SENZA TITOLI  
    SEZIONE Teche Rai -> SOTTOMENU  
@@ -219,8 +106,7 @@ Nessuna voce da riprodurre trovata
    SEZIONE L'offerta -> OK 49 
    SEZIONE Rai Italy -> SOTTOMENU  
    SEZIONE txt70741 … -> VUOTA  
-SEZIONI: 11 ok su 14
-   SEZIONE SENZA TITOLI: Replay | SOTTOMENU SENZA TITOLI
+SEZIONI: 12 ok su 14
    SEZIONE SENZA TITOLI: Learning | ERRORE JSONDecodeError
    SEZIONE SENZA TITOLI: txt70741 … | VUOTA
-VERDETTO: SI FERMA A: findvideos su "A caccia del vedovo d'oro"
+VERDETTO: ARRIVA AL VIDEO

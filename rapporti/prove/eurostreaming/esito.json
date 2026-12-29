@@ -13,14 +13,14 @@
    "voci": 19
   },
   {
-   "passo": "episodios su \"Il Pianeta delle Scimmie\"",
+   "passo": "episodios su \"Åremorden - Gli omicidi di Åre\"",
    "esito": "OK",
-   "voci": 15
+   "voci": 12
   },
   {
-   "passo": "findvideos su \"1x01 - Fuga dal domani \"",
+   "passo": "findvideos su \"1x01 - Nascosti nella neve (Parte 1) \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/spbeib0rku41\n"
+   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/eu6mzyxa\n"
   },
   {
    "passo": "lista \"• Anime\"",
@@ -38,14 +38,14 @@
    "voci": 21
   },
   {
-   "passo": "episodios su \"1x07 - La sacra reliquia - Episodio 7 , \"",
+   "passo": "episodios su \"1x05 - War: Il divorzio del secolo (2026\"",
    "esito": "OK",
    "voci": 9
   },
   {
-   "passo": "findvideos su \"1x01 - Episodio 1 \"",
+   "passo": "findvideos su \"1x01 - È fatta \"",
    "esito": "ERRORE",
-   "errore": "\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/delta/r91wnwgd5skg\n"
+   "errore": "sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/eurostreaming.py\", line 103, in findvideos\n    itemlist = support.server(item, item.other)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: Not un-shortened link: https://clicka.cc/mix/bsa2u39w\n"
   }
  ],
  "video": [],
@@ -85,15 +85,15 @@
    "esito": "VUOTA",
    "pagine": [
     {
-     "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
+     "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?s=avatar",
      "status": 403,
-     "byte": 5707,
+     "byte": 5705,
      "titolo_pagina": "Just a moment..."
     },
     {
      "url": "https://eurostream.buzz/?s=avatar",
      "status": 403,
-     "byte": 5707,
+     "byte": 5705,
      "titolo_pagina": "Just a moment..."
     }
    ]
@@ -104,157 +104,186 @@
   {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 43700,
-   "secondi": 0.7,
+   "byte": 44206,
+   "secondi": 0.9,
    "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming",
    "file": "pagine/01.html"
   },
   {
-   "url": "https://eurostream.buzz/il-pianeta-delle-scimmie/",
+   "url": "https://eurostream.buzz/aremorden-gli-omicidi-di/",
    "status": 200,
-   "byte": 35544,
-   "secondi": 0.5,
-   "titolo_pagina": "Il Pianeta delle Scimmie streaming Serie TV - euroStreaming",
+   "byte": 37233,
+   "secondi": 0.4,
+   "titolo_pagina": "Åremorden - Gli omicidi di Åre streaming Serie TV - euroStreaming",
    "file": "pagine/02.html"
   },
   {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/spbeib0rku41",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/mix/eu6mzyxa",
    "status": 403,
-   "byte": 5651,
+   "byte": 5627,
    "secondi": 0.3,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/03.html"
   },
   {
-   "url": "https://clicka.cc/delta/spbeib0rku41",
+   "url": "https://clicka.cc/mix/eu6mzyxa",
    "status": 403,
-   "byte": 5651,
+   "byte": 5627,
    "secondi": 0.4,
    "titolo_pagina": "Just a moment...",
    "file": "pagine/04.html"
   },
   {
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/llmlt2qpr7sq",
+   "status": 403,
+   "byte": 6521,
+   "secondi": 0.3,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
+   "file": "pagine/05.html"
+  },
+  {
+   "url": "https://uprot.net/msf/llmlt2qpr7sq",
+   "status": 403,
+   "byte": 6521,
+   "secondi": 0.4,
+   "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
+   "file": "pagine/06.html"
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/2atqke4ozisp",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/07.html"
+  },
+  {
+   "url": "https://clicka.cc/delta/2atqke4ozisp",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.4,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/08.html"
+  },
+  {
    "url": "https://eurostream.buzz/category/anime-cartoni-animati/",
    "status": 200,
    "byte": 45031,
-   "secondi": 0.6,
+   "secondi": 0.7,
    "titolo_pagina": "Anime / Cartoni Archives - euroStreaming :: Serie TV e Film in Streaming",
-   "file": "pagine/05.html"
+   "file": "pagine/09.html"
   },
   {
    "url": "https://eurostream.buzz/spider-man-luomo-ragno-saga/",
    "status": 200,
    "byte": 119543,
-   "secondi": 1.5,
+   "secondi": 0.8,
    "titolo_pagina": "Spider-Man - L’uomo ragno streaming Serie TV - euroStreaming",
-   "file": "pagine/06.html"
+   "file": "pagine/10.html"
   },
   {
    "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
    "status": 200,
-   "byte": 48050,
+   "byte": 48088,
    "secondi": 0.7,
    "titolo_pagina": "Aggiornamento Episodi - euroStreaming",
-   "file": "pagine/07.html"
-  },
-  {
-   "url": "https://eurostream.buzz/la-sacra-reliquia/",
-   "status": 200,
-   "byte": 35989,
-   "secondi": 0.5,
-   "titolo_pagina": "La sacra reliquia streaming Serie TV - euroStreaming",
-   "file": "pagine/08.html"
-  },
-  {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/delta/r91wnwgd5skg",
-   "status": 403,
-   "byte": 5651,
-   "secondi": 0.3,
-   "titolo_pagina": "Just a moment...",
-   "file": "pagine/09.html"
-  },
-  {
-   "url": "https://clicka.cc/delta/r91wnwgd5skg",
-   "status": 403,
-   "byte": 5651,
-   "secondi": 0.4,
-   "titolo_pagina": "Just a moment..."
-  },
-  {
-   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/mix/otf1m9n3",
-   "status": 403,
-   "byte": 5625,
-   "secondi": 0.4,
-   "titolo_pagina": "Just a moment...",
    "file": "pagine/11.html"
   },
   {
-   "url": "https://clicka.cc/mix/otf1m9n3",
-   "status": 403,
-   "byte": 5625,
-   "secondi": 0.4,
-   "titolo_pagina": "Just a moment...",
+   "url": "https://eurostream.buzz/war-il-divorzio-del-secolo-2026/",
+   "status": 200,
+   "byte": 36146,
+   "secondi": 0.5,
+   "titolo_pagina": "War: Il divorzio del secolo (2026) streaming Serie TV - euroStreaming",
    "file": "pagine/12.html"
   },
   {
-   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/msf/0oplkz6e552o",
+   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/msf/cwm3pvu0z6mq",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.6,
+   "secondi": 0.2,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/13.html"
   },
   {
-   "url": "https://uprot.net/msf/0oplkz6e552o",
+   "url": "https://uprot.net/msf/cwm3pvu0z6mq",
    "status": 403,
    "byte": 6521,
-   "secondi": 0.6,
+   "secondi": 0.3,
    "titolo_pagina": "Access denied | uprot.net used Cloudflare to restrict access | uprot.net | Cloud",
    "file": "pagine/14.html"
   },
   {
+   "url": "https://jfhofuhueshfuh.fmegvvon.workers.dev/mix/bsa2u39w",
+   "status": 403,
+   "byte": 5631,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment...",
+   "file": "pagine/15.html"
+  },
+  {
+   "url": "https://clicka.cc/mix/bsa2u39w",
+   "status": 403,
+   "byte": 5631,
+   "secondi": 0.3,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/delta/1bkmgazpmt0s",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
+   "url": "https://clicka.cc/delta/1bkmgazpmt0s",
+   "status": 403,
+   "byte": 5653,
+   "secondi": 0.5,
+   "titolo_pagina": "Just a moment..."
+  },
+  {
    "url": "https://eurostream.buzz",
    "status": 200,
-   "byte": 43700,
-   "secondi": 0.7,
-   "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming",
-   "file": "pagine/15.html"
+   "byte": 44206,
+   "secondi": 0.6,
+   "titolo_pagina": "euroStreaming - Serie Tv e Film in streaming"
   },
   {
    "url": "https://eurostream.buzz/category/anime-cartoni-animati/",
    "status": 200,
    "byte": 45031,
-   "secondi": 0.6,
+   "secondi": 0.5,
    "titolo_pagina": "Anime / Cartoni Archives - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
    "url": "https://eurostream.buzz/nuovi-ep-aggiornamento/",
    "status": 200,
-   "byte": 48050,
+   "byte": 48088,
    "secondi": 0.6,
    "titolo_pagina": "Aggiornamento Episodi - euroStreaming"
   },
   {
    "url": "https://eurostream.buzz/category/serie-tv-archive/",
    "status": 200,
-   "byte": 44103,
-   "secondi": 0.7,
+   "byte": 44258,
+   "secondi": 0.6,
    "titolo_pagina": "SERIE TV ARCHIVIO Archives - euroStreaming :: Serie TV e Film in Streaming"
   },
   {
-   "url": "https://u88929j98eijdjskfkls.lcbtcnob.workers.dev/?s=avatar",
+   "url": "https://quiet-base-584a.ifewfijdqwji.workers.dev/?s=avatar",
    "status": 403,
-   "byte": 5707,
-   "secondi": 0.6,
+   "byte": 5705,
+   "secondi": 0.4,
    "titolo_pagina": "Just a moment..."
   },
   {
    "url": "https://eurostream.buzz/?s=avatar",
    "status": 403,
-   "byte": 5707,
-   "secondi": 0.7,
+   "byte": 5705,
+   "secondi": 0.4,
    "titolo_pagina": "Just a moment..."
   }
  ],
- "verdetto": "SI FERMA A: findvideos su \"1x01 - Fuga dal domani \""
+ "verdetto": "SI FERMA A: findvideos su \"1x01 - Nascosti nella neve (Parte 1) \""
 }
