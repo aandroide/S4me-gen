@@ -1,6 +1,6 @@
 # Controllo dei canali
 
-Riepilogo: CORRETTO 1, CORRETTO IN PARTE 1, ROTTO 3, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, CLOUDFLARE 11, NON VERIFICATO 5, OK 16, SENZA INDIRIZZO 6
+Riepilogo: CORRETTO 1, CORRETTO IN PARTE 1, ROTTO 2, DOMINIO PARCHEGGIATO 4, BLOCCO ANTI BOT 1, IRRAGGIUNGIBILE 10, CLOUDFLARE 11, NON VERIFICATO 5, OK 17, SENZA INDIRIZZO 6
 
 ## CORRETTO (1)
 
@@ -28,14 +28,7 @@ Sito: http://cinestore.cinetecadibologna.it
 - file corretto scritto in rapporti/correzioni/cinetecadibologna: 3 pagine su 4 ora trovano titoli
 - attenzione: non tutte le pagine sono state riparate, il canale resta da rivedere a mano
 
-## ROTTO (3)
-
-### accuradio
-Sito: https://www.accuradio.com
-- indirizzo scritto nel canale: https://www.accuradio.com
-- ROTTO: peliculas / | patron non trova titoli
--   campione della pagina salvato in rapporti/correzioni/accuradio/pagina_peliculas_home.html
--   nessuna regex sostitutiva trovata automaticamente in /
+## ROTTO (2)
 
 ### dreamsub
 Sito: https://www.animeworld.ac
@@ -82,16 +75,16 @@ Sito: https://lordchannel.net
 
 ### serietvu
 Sito: http://ww1.serietvu.live
-- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27688 | titolo: nessuno
+- la home di http://ww1.serietvu.live sembra un dominio in vendita o vuoto | motivo: frase "abovedomains" | link: 1 | dimensione: 27556 | titolo: nessuno
 
 ## BLOCCO ANTI BOT (1)
 
 ### cinemalibero
 Sito: https://cinemalibero.cafe
-- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5186 byte): non e un cambio di struttura
-- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5194 byte): non e un cambio di struttura
-- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5214 byte): non e un cambio di struttura
-- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5207 byte): non e un cambio di struttura
+- peliculas /category/film/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5182 byte): non e un cambio di struttura
+- peliculas /category/serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5190 byte): non e un cambio di struttura
+- peliculas /category/anime-giapponesi/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5210 byte): non e un cambio di struttura
+- peliculas /aggiornamenti-serie-tv/: il sito risponde con una pagina di sfida o di redirect via script (titolo "redirecting...", 0 link, 5203 byte): non e un cambio di struttura
 
 ## IRRAGGIUNGIBILE (10)
 
@@ -206,7 +199,12 @@ Sito: https://apibay.org
 Sito: https://vixsrc.to
 - nessun indirizzo controllabile senza parametri o accessi: canale a API con login o dati dinamici
 
-## OK (16)
+## OK (17)
+
+### accuradio
+Sito: https://www.accuradio.com
+- indirizzo scritto nel canale: https://www.accuradio.com
+- OK: peliculas / | 48 risultati
 
 ### animesaturn
 Sito: https://www.animesaturn.net
@@ -238,7 +236,7 @@ Sito: https://www.discoveryplus.com
 Sito: https://eurostream.buzz
 - OK: peliculas /category/anime-cartoni-animati/ | 18 risultati
 - peliculas /aggiornamento-episodi-nuovi/: la pagina rimanda via script a https://eurostream.buzz/?p=23012, controllo quella
-- OK: peliculas /aggiornamento-episodi-nuovi/ | 92 risultati
+- OK: peliculas /aggiornamento-episodi-nuovi/ | 91 risultati
 - attenzione: peliculas /aggiornamento-episodi-nuovi/, patronNext non trova la pagina successiva (puo essere l'ultima pagina)
 - OK: peliculas /category/serie-tv-archive/ | 18 risultati
 
@@ -300,7 +298,7 @@ Sito: https://www.raiplay.it
 - OK: https://www.raiplay.it/serieinternazionali | html
 
 ### streamingcommunity
-Sito: https://streamingcommunityz.charity
+Sito: https://streamingcommunityz.services
 - OK: Pagina film (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Pagina serie TV (sliders) | 30 titoli in props.sliders.0.titles
 - OK: Archivio | 60 titoli in props.titles
@@ -309,7 +307,7 @@ Sito: https://streamingcommunityz.charity
 - OK: Archivio per nome | 60 titoli in props.titles
 - OK: Ricerca | 60 titoli in props.titles
 - OK: Generi | 20 titoli in props.genres
-- OK: serie di esempio /it/titles/10537-harry-potter | 1 stagioni, 2 episodi nella prima
+- OK: serie di esempio /it/titles/66885-making-magic | 1 stagioni, 2 episodi nella prima
 
 ### tunein
 Sito: http://api.radiotime.com
