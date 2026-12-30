@@ -10,7 +10,7 @@
   {
    "passo": "lista \"•• Tutti i Film\"",
    "esito": "OK",
-   "voci": 141
+   "voci": 139
   },
   {
    "passo": "findvideos su \"Divergent\"",
@@ -20,10 +20,10 @@
   {
    "passo": "lista \"•• Film ultimi arrivi\"",
    "esito": "OK",
-   "voci": 21
+   "voci": 20
   },
   {
-   "passo": "findvideos su \"Babe: maialino coraggioso\"",
+   "passo": "findvideos su \"Ruby Gillman la ragazza con i tentacoli\"",
    "esito": "ERRORE",
    "errore": "strumenti/prova_video.py\", line 148, in <lambda>\n    r = passo('%s su \"%s\"' % (it.action, re.sub(r'\\[[^\\]]*\\]', '', it.title or '')[:40]), lambda: f(it))\n                                                                                                  ^^^^^\n  File \"/tmp/kh/addon/channels/mediasetplay.py\", line 432, in findvideos\n    res = session.post(\n          ^^^^^^^^^^^^^\nKeyError: 'response'\n"
   },
@@ -81,7 +81,7 @@
    "voce": "•• Tutti i Film",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 54
+   "titoli": 57
   },
   {
    "voce": "•• Film ultimi arrivi",
@@ -195,7 +195,7 @@
    "voce": "•• Animazione Made in Japan",
    "azione": "peliculas",
    "esito": "OK",
-   "titoli": 1
+   "titoli": 2
   },
   {
    "voce": "•• Serie TV Piu Viste",
@@ -207,19 +207,19 @@
      "voce": "I Simpson",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 5
     },
     {
      "voce": "Law & Order: Unità speciale 18",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 2
     },
     {
-     "voce": "Cold Case - Delitti irrisolti 4",
+     "voce": "NCIS: Los Angeles 8",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 4
+     "titoli": 2
     }
    ]
   },
@@ -229,6 +229,12 @@
    "esito": "SOTTOMENU",
    "sottovoci": 20,
    "figli": [
+    {
+     "voce": "Far away 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 4
+    },
     {
      "voce": "Forbidden Fruit 5",
      "azione": "epmenu",
@@ -240,12 +246,6 @@
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Love For Rent",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 3
     }
    ]
   },
@@ -288,16 +288,16 @@
      "titoli": 5
     },
     {
+     "voce": "Verità nascoste",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 3
+    },
+    {
      "voce": "OK, il prezzo è giusto!",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 4
-    },
-    {
-     "voce": "Verissimo 2026/2027",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 7
     }
    ]
   },
@@ -372,13 +372,13 @@
      "voce": "Hey Duggee",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 8
+     "titoli": 10
     },
     {
      "voce": "Paw Patrol",
      "azione": "epmenu",
      "esito": "OK",
-     "titoli": 5
+     "titoli": 6
     }
    ]
   },
@@ -415,7 +415,7 @@
     "il tasto Successivo ha tipo undefined e appare come cartella"
    ],
    "esito": "OK",
-   "titoli": 18
+   "titoli": 17
   },
   {
    "voce": "•• Documentari più visti",
@@ -433,16 +433,16 @@
      "titoli": 2
     },
     {
+     "voce": "Fuori le prove! - Indagini ai confini della realtà 2",
+     "azione": "epmenu",
+     "esito": "OK",
+     "titoli": 16
+    },
+    {
      "voce": "Vietato entrare! - I luoghi più segreti del mondo",
      "azione": "epmenu",
      "esito": "OK",
      "titoli": 6
-    },
-    {
-     "voce": "Lo sapevi che? 2024",
-     "azione": "epmenu",
-     "esito": "OK",
-     "titoli": 25
     }
    ]
   },

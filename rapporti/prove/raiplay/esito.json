@@ -36,9 +36,9 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798552343~exp=1798552643~acl=",
+   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798636186~exp=1798636486~acl=",
    "tipo": "film",
-   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798552343~exp=1798552643~acl=",
+   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798636186~exp=1798636486~acl=",
    "esito": "VIDEO OK",
    "dettaglio": "m3u8 206"
   }
@@ -68,20 +68,47 @@
   {
    "voce": "Replay",
    "azione": "replayMenu",
-   "esito": "SOTTOMENU",
+   "esito": "SOTTOMENU SENZA TITOLI",
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str12 29 str32",
+     "voce": "str13 30 str32",
      "azione": "replayChannels",
-     "esito": "SOTTOMENU",
+     "esito": "SOTTOMENU SENZA TITOLI",
      "sottovoci": 15,
      "figli": [
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "OK",
-       "titoli": 17
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "ERRORE MissingSchema",
+       "pagine": []
+      }
+     ],
+     "pagine": []
+    },
+    {
+     "voce": "str12 29 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU SENZA TITOLI",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "ERRORE JSONDecodeError",
+       "pagine": []
       },
       {
        "voce": "Rai 2",
@@ -95,7 +122,8 @@
        "esito": "ERRORE JSONDecodeError",
        "pagine": []
       }
-     ]
+     ],
+     "pagine": []
     },
     {
      "voce": "str11 28 str32",
@@ -123,35 +151,9 @@
       }
      ],
      "pagine": []
-    },
-    {
-     "voce": "str17 27 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      }
-     ],
-     "pagine": []
     }
-   ]
+   ],
+   "pagine": []
   },
   {
    "voce": "Film",
@@ -163,13 +165,13 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 32
+     "titoli": 24
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 31
+     "titoli": 27
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
@@ -293,7 +295,7 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 47
+     "titoli": 48
     },
     {
      "voce": "Popcorn & Slitte",
@@ -345,7 +347,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 37
+     "titoli": 36
     },
     {
      "voce": "Natale in casa De Filippo",
@@ -431,8 +433,16 @@
   {
    "voce": "txt70741 …",
    "azione": "search",
-   "esito": "VUOTA",
-   "pagine": []
+   "problemi": [
+    "tipo undefined, in Kodi appare come cartella: The Avatars",
+    "tipo undefined, in Kodi appare come cartella: To be",
+    "tipo undefined, in Kodi appare come cartella: Fumbleland",
+    "tipo undefined, in Kodi appare come cartella: Pupi Avati. Che cinema la vita!",
+    "tipo undefined, in Kodi appare come cartella: Feisbum - Episodio 5 - Indian Dream",
+    "tipo undefined, in Kodi appare come cartella: Cicatrici"
+   ],
+   "esito": "OK",
+   "titoli": 8
   }
  ],
  "sezioni_riepilogo": "12 ok su 14",
@@ -440,8 +450,8 @@
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 1453,
-   "secondi": 0.4,
+   "byte": 1433,
+   "secondi": 0.9,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }
