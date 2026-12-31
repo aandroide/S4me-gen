@@ -157,6 +157,11 @@ class Canale(object):
             else:
                 self.segna('errori', dove, testo)
             return None
+        if not isinstance(lista, list):
+            # support.thumb su un elenco vuoto torna un testo: succede quando il sito non risponde
+            if any(p[1] == 200 for p in pagine):
+                self.segna('errori', dove, 'il canale non torna un elenco ma: %s' % str(lista)[:80])
+            lista = []
         self.tempo = time.time() - t
         if pagine:
             self.muto = 0 if any(str(p[1]).isdigit() and 0 < int(p[1]) < 500 for p in pagine) else self.muto + 1
@@ -479,6 +484,10 @@ try:
         except Exception:
             r = c.r
             r['errori'].append({'dove': 'controllo', 'cosa': 'errore dello script di controllo: ' + traceback.format_exc()[-500:]})
+        if r.get('protetto'):
+            # sito bloccato da qui: quello che segue non dice niente del canale
+            r['avvisi'] = r['errori'] + r['avvisi']
+            r['errori'] = []
         with open(os.path.join(USCITA, nome + '.tmp'), 'w', encoding='utf8') as f:
             json.dump(r, f, ensure_ascii=False, indent=1, default=str)
         os.replace(os.path.join(USCITA, nome + '.tmp'), os.path.join(USCITA, nome + '.json'))

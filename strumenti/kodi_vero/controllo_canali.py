@@ -232,6 +232,9 @@ def main():
 
     r = ['# Controllo canali S4Me, %s' % time.strftime('%d/%m/%Y %H:%M'), '']
     r.append('%d canali in %d secondi, %d con errori, %d protetti.' % (len(ris), time.time() - inizio, len([1 for x in ris.values() if x['errori']]), len([1 for x in ris.values() if x.get('protetto')])))
+    bloccati = [c for c in canali if ris[c].get('protetto')]
+    if bloccati:
+        r += ['', 'Bloccati da Cloudflare sulla macchina di prova, da controllare in casa: %s.' % ', '.join(bloccati)]
     if prima is not None:
         r += ['', '## Errori nuovi'] + (['- ' + x for x in nuovi] or ['Nessuno.']) + ['', '## Passeggeri, spariti alla seconda prova'] + (['- ' + x for x in passeggeri] or ['Nessuno.']) + ['', '## Risolti'] + (['- ' + x for x in risolti] or ['Nessuno.'])
     r += ['', '| Canale | Elenchi | Voci | Con TMDB | Link | Ricerca | Errori | Avvisi | Secondi |', '|---|---|---|---|---|---|---|---|---|']
