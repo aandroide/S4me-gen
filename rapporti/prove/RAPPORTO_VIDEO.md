@@ -26,10 +26,10 @@ Sito:  | verdetto: ARRIVA AL VIDEO
 
 ### raiplay
 Sito: https://www.raiplay.it | verdetto: ARRIVA AL VIDEO
-- server directo: VIDEO OK m3u8 206
+- server directo: VIDEO OK 206 video/mp4
 
 ### streamingcommunity
-Sito: https://streamingcommunityz.services | verdetto: ARRIVA AL VIDEO
+Sito: https://streamingcommunityz.tours | verdetto: ARRIVA AL VIDEO
 - server streamingcommunityws: VIDEO OK m3u8 200
 
 ## SI FERMA AL SERVER O AL VIDEO (3)
@@ -55,9 +55,10 @@ Sito:  | verdetto: SI FERMA A: lista "• Film ITA"
 - passo "lista "•• Film"": VUOTO 
 
 ### accuradio
-Sito:  | verdetto: SI FERMA A: lista ""Curator's Choice: Jon's Family Holiday""
-- passo "lista ""Curator's Choice: Jon's Family Holiday""": VUOTO 
-- passo "lista "Channel of the Day: "Party Like It's 202"": VUOTO 
+Sito:  | verdetto: SI FERMA A: lista "Most Popular "
+- passo "lista "Most Popular "": VUOTO 
+- passo "lista ""Party Like It's 2027" —  Party jams to "": VUOTO 
+- passo "lista "New Year's Party channels "": VUOTO 
 
 ### altadefinizione
 Sito: https://altadefinizione.nuovo.live | verdetto: SI FERMA A: lista "Film "
@@ -139,10 +140,10 @@ Sito: https://www.animeworld.ac | verdetto: SI FERMA A: lista "• Anime"
 - passo "lista "•• OAV"": VUOTO 
 
 ### eurostreaming
-Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Pilota "
-- passo "findvideos su "1x01 - Pilota "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/ot5hqtria4o4 
+Sito: https://eurostream.buzz | verdetto: SI FERMA A: findvideos su "1x01 - Episodio 1 "
+- passo "findvideos su "1x01 - Episodio 1 "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/hknr364v 
 - passo "episodios su "Spider-Man - L’uomo ragno (Saga"": VUOTO 
-- passo "findvideos su "1x01 - Pilota "": ERRORE    itemlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/mix/wopn7uvc 
+- passo "findvideos su "1x01 - Episodio 1 "": ERRORE mlist = support.server(item, item.other)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Exception: Not un-shortened link: https://clicka.cc/delta/fzdpi252qrs6 
 
 ### eurostreaming_actor
 Sito: https://guardaseriex.bid | verdetto: SI FERMA A: lista "• Aggiornamenti"
@@ -208,7 +209,7 @@ Sito:  | verdetto: SI FERMA A: lista "• Serie TV"
 Sito: https://www.justwatch.com | verdetto: SI FERMA A: findvideos su "Balle spaziali"
 - passo "findvideos su "Balle spaziali"": VUOTO 
 - passo "findvideos su "Balle spaziali"": VUOTO 
-- passo "findvideos su "Thelma & Louise"": VUOTO 
+- passo "findvideos su "Balle spaziali"": VUOTO 
 
 ### lordchannel
 Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
@@ -219,8 +220,8 @@ Sito: https://lordchannel.net | verdetto: SI FERMA A: lista "• Film"
 ### mediasetplay
 Sito: https://mediasetinfinity.mediaset.it | verdetto: SI FERMA A: findvideos su "Divergent"
 - passo "findvideos su "Divergent"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Ruby Gillman la ragazza con i tentacoli"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
-- passo "findvideos su "Natale da chef"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Buffalo kids"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
+- passo "findvideos su "Dune - parte due - Dune - Parte due"": ERRORE             ^^^^^   File "/tmp/kh/addon/channels/mediasetplay.py", line 432, in findvideos     res = session.post(           ^^^^^^^^^^^^^ KeyError: 'response' 
 
 ### metalvideo
 Sito:  | verdetto: SI FERMA A: lista "Generi "

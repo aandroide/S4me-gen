@@ -36,11 +36,11 @@
  "video": [
   {
    "server": "directo",
-   "url": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798636186~exp=1798636486~acl=",
+   "url": "https://download-rai-it.akamaized.net/video_no_available.mp4",
    "tipo": "film",
-   "finale": "https://rai-vod8.cdn.netrw.it/podcastcdn/teche_root/Catalogo_Italia_HD_multiaudio/HFZssSlash6hEv2Fl5uEXnDOCKNQeeqqEEqualeeqqEEqual_,1200,1800,2400/playlist.m3u8?hdnea=st=1798636186~exp=1798636486~acl=",
+   "finale": "https://download-rai-it.akamaized.net/video_no_available.mp4",
    "esito": "VIDEO OK",
-   "dettaglio": "m3u8 206"
+   "dettaglio": "206 video/mp4"
   }
  ],
  "menu_dichiarato": [
@@ -68,20 +68,46 @@
   {
    "voce": "Replay",
    "azione": "replayMenu",
-   "esito": "SOTTOMENU SENZA TITOLI",
+   "esito": "SOTTOMENU",
    "sottovoci": 7,
    "figli": [
     {
-     "voce": "str13 30 str32",
+     "voce": "str14 31 str32",
      "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
+     "esito": "SOTTOMENU",
      "sottovoci": 15,
      "figli": [
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
+       "esito": "ERRORE MissingSchema",
        "pagine": []
+      },
+      {
+       "voce": "Rai 2",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 18
+      },
+      {
+       "voce": "Rai 3",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 13
+      }
+     ]
+    },
+    {
+     "voce": "str13 30 str32",
+     "azione": "replayChannels",
+     "esito": "SOTTOMENU",
+     "sottovoci": 15,
+     "figli": [
+      {
+       "voce": "Rai 1",
+       "azione": "replay",
+       "esito": "OK",
+       "titoli": 31
       },
       {
        "voce": "Rai 2",
@@ -95,20 +121,19 @@
        "esito": "ERRORE MissingSchema",
        "pagine": []
       }
-     ],
-     "pagine": []
+     ]
     },
     {
      "voce": "str12 29 str32",
      "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
+     "esito": "SOTTOMENU",
      "sottovoci": 15,
      "figli": [
       {
        "voce": "Rai 1",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 26
       },
       {
        "voce": "Rai 2",
@@ -119,41 +144,12 @@
       {
        "voce": "Rai 3",
        "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
+       "esito": "OK",
+       "titoli": 26
       }
-     ],
-     "pagine": []
-    },
-    {
-     "voce": "str11 28 str32",
-     "azione": "replayChannels",
-     "esito": "SOTTOMENU SENZA TITOLI",
-     "sottovoci": 15,
-     "figli": [
-      {
-       "voce": "Rai 1",
-       "azione": "replay",
-       "esito": "ERRORE MissingSchema",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 2",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      },
-      {
-       "voce": "Rai 3",
-       "azione": "replay",
-       "esito": "ERRORE JSONDecodeError",
-       "pagine": []
-      }
-     ],
-     "pagine": []
+     ]
     }
-   ],
-   "pagine": []
+   ]
   },
   {
    "voce": "Film",
@@ -165,19 +161,19 @@
      "voce": "Novità",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 24
+     "titoli": 26
     },
     {
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 27
+     "titoli": 28
     },
     {
      "voce": "Il mito Marilyn  - I grandi successi",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 10
+     "titoli": 9
     }
    ]
   },
@@ -269,7 +265,7 @@
      "voce": "Da non perdere",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 23
+     "titoli": 25
     },
     {
      "voce": "Docu-serie Original",
@@ -295,7 +291,7 @@
      "voce": "I regali di RaiPlay Bambini",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 48
+     "titoli": 49
     },
     {
      "voce": "Popcorn & Slitte",
@@ -426,7 +422,7 @@
      "voce": "L'offerta",
      "azione": "peliculas",
      "esito": "OK",
-     "titoli": 49
+     "titoli": 48
     }
    ]
   },
@@ -445,13 +441,13 @@
    "titoli": 8
   }
  ],
- "sezioni_riepilogo": "12 ok su 14",
+ "sezioni_riepilogo": "13 ok su 14",
  "rete": [
   {
    "url": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vAJHECdpPpPlussjcE9Gx4WDBkssSlash4weeqqEEqualeeqqEEqual&output=56",
    "status": 200,
-   "byte": 1433,
-   "secondi": 0.9,
+   "byte": 597,
+   "secondi": 1.0,
    "titolo_pagina": "",
    "file": "pagine/01.html"
   }
