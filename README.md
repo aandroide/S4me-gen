@@ -15,6 +15,7 @@ Strumenti per tenere in ordine i canali di S4Me (Stream4me). Non scrive mai nell
 ## Le Action (Actions su GitHub)
 
 - **Controlla canali** (ogni giorno alle 5:23, anche a mano): aggiorna indirizzi e canali da S4Me, prova le regex sui siti veri, scrive `rapporti/correzioni/` e poi prova ogni canale fino al video in `rapporti/prove/`.
+- **Controlla canali con Kodi** (ogni giorno, anche a mano): scarica Kodi dal sito ufficiale, lo avvia portable su Windows con S4Me del ramo test e prova menu, pagina successiva, ricerca, TMDB e link di ogni canale. Rapporto in `rapporti/kodi/ultimo.md`, con gli errori nuovi rispetto alla volta prima. Gli script sono in `strumenti/kodi_vero/`. I siti protetti da Cloudflare vengono solo segnalati.
 - **Controlla framework** (a ogni modifica di `riparazioni/`, anche a mano): verifica che canali e server seguano le regole di `strumenti/REGOLE_FRAMEWORK.md`. Il generatore aggiunge la stessa verifica nel rapporto di ogni canale che scrive.
 - **Prova canale fino al video**: prova uno o piu canali (e una voce di menu) fino al flusso video.
 - **Scarica pagine di un sito**: salva html, frame e richieste di rete in `rapporti/pagine/`.

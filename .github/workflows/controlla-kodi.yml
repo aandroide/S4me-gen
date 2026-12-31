@@ -1,0 +1,82 @@
+name: Controlla canali con Kodi
+
+# Prova i canali dentro un Kodi vero (portable, su Windows), con S4Me preso dal ramo scelto.
+# A mano: Run workflow, con i canali da provare oppure vuoto per tutti.
+
+on:
+  schedule:
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+    inputs:
+      canali:
+        description: 'Canali da provare, separati da spazio (vuoto per tutti)'
+        required: false
+        default: ''
+      ramo:
+        description: 'Ramo di S4Me da provare'
+        type: choice
+        options: [test, master, stable]
+        default: test
+
+permissions:
+  contents: write
+
+concurrency: controlla-kodi
+
+jobs:
+  kodi:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      KODI: C:\kodi
+      VERSIONE: 21.3-Omega
+      IMPRONTA: 2c46c2bd60b38bb60eb0a5e3468bfd43e9235521eae2910b8c81455e46335c5c
+      RAMO: ${{ github.event.inputs.ramo || 'test' }}
+      CANALI: ${{ github.event.inputs.canali }}
+      PYTHONIOENCODING: utf8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fuso orario italiano
+        shell: pwsh
+        run: Set-TimeZone -Id 'W. Europe Standard Time'
+      - name: Kodi portable, italiano, InputStream e S4Me
+        shell: bash
+        run: |
+          curl -sSfL --retry 3 -o /c/kodi.exe "https://mirrors.kodi.tv/releases/windows/win64/kodi-$VERSIONE-x64.exe"
+          echo "$IMPRONTA */c/kodi.exe" | sha256sum -c
+          7z x -y -o'C:\kodi' 'C:\kodi.exe' > /dev/null
+          test -f /c/kodi/kodi.exe
+          python strumenti/kodi_vero/prepara_kodi.py
+          # con la cartella .git S4Me non si aggiorna da solo durante la prova
+          git -c core.autocrlf=false clone -q --depth 1 -b "$RAMO" https://github.com/Stream4me/addon /c/kodi/portable_data/addons/plugin.video.s4me
+          git -C /c/kodi/portable_data/addons/plugin.video.s4me log -1 --format='S4Me %h %s'
+      - name: Prova dei canali
+        shell: bash
+        run: |
+          esito=0
+          read -ra scelti <<< "$CANALI"
+          python strumenti/kodi_vero/controllo_canali.py "${scelti[@]}" || esito=$?
+          [ -f rapporti/kodi/ultimo.md ] && cat rapporti/kodi/ultimo.md >> "$GITHUB_STEP_SUMMARY"
+          # 1 = errori nuovi, sono nel rapporto; 2 = la prova non e partita
+          if [ "$esito" -gt 1 ]; then exit "$esito"; fi
+      - name: Log di Kodi, se la prova non parte
+        if: failure()
+        shell: bash
+        run: tail -n 150 /c/kodi/portable_data/kodi.log || true
+      - name: Salva il rapporto
+        shell: bash
+        run: |
+          git config user.name aandroide
+          git config user.email 14141574+aandroide@users.noreply.github.com
+          for i in 1 2 3; do
+            git fetch -q origin ${{ github.ref_name }}
+            git reset -q origin/${{ github.ref_name }}
+            git add rapporti/kodi
+            if git diff --cached --quiet; then break; fi
+            git commit -q -m "Controllo dei canali con Kodi"
+            git push -q origin HEAD:${{ github.ref_name }} && break
+            sleep 5
+          done
